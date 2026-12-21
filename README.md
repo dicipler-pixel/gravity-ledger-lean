@@ -24,7 +24,7 @@ Jeromie Beasley
 | :--- | :--- |
 | Know exactly what is **not** proved | [`LIMITATIONS.md`](LIMITATIONS.md) |
 | Check where every file came from | [`PROVENANCE.md`](PROVENANCE.md) |
-| See the statements that must be rejected | [`FalseControls/`](FalseControls/) |
+| See the statements that must be rejected | [`FalseControls/`](FalseControls/) — **four arithmetic `example`s, import-only; before the modules are built they fail at `import Gravity`, which is an infrastructure error. In the checked workflow the modules are built first, and each control is then rejected on its false arithmetic goal. They are valid negative controls for the checker, not tests of a library theorem.** |
 
 ## What the library contains
 
