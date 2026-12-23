@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/D8-neutrino-cut-checks.py", line 88, in <module>
+    text = Path('paper_part.md').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/math/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/math/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'paper_part.md'

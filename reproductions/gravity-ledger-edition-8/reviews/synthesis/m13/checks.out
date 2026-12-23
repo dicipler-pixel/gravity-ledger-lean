@@ -1,0 +1,76 @@
+DIRECTION L — SELF-CONTAINMENT / CITATION AUDIT
+Central files are read-only to this script; isolated builds live under the member .scratch directory.
+
+[1] Frozen identities
+PASS sha256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256 results/zero-citation/single-paper-expanded.md bytes=237359
+PASS sha256 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908 results/zero-citation/single-paper-expanded.pdf bytes=459565
+PASS sha256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef results/zero-citation/single-paper.md bytes=205414
+PASS sha256 fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50 results/zero-citation/single-paper.pdf bytes=407583
+PASS sha256 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9 results/zero-citation/build_single_paper.py bytes=20757
+PASS sha256 b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c results/edition8/e8.md bytes=167340
+PASS sha256 1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2 results/edition8/build_edition8.py bytes=80752
+PASS pages=103 results/zero-citation/single-paper-expanded.pdf
+PASS pages=91 results/zero-citation/single-paper.pdf
+
+[2] Isolated deterministic generator rerun (no central writes)
+wrote results/zero-citation/single-paper.md: 4368 lines, 205414 bytes
+sha256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+PASS isolated-build byte identity single-paper.md sha256=8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+wrote results/zero-citation/single-paper-expanded.md: 4855 lines, 237359 bytes
+sha256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+PASS isolated-build byte identity single-paper-expanded.md sha256=a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+
+[3] Expanded versus simplified substantive body
+PASS bodies differ only by deleting the internal Lemma 0.1 attribution; the range/kernel proof remains inline.
+INFO body-diff lines including headers/hunk markers=5; expanded prefix bytes=45300; simplified prefix bytes=13388
+NOTE an earlier raw `diff -u` invocation returned status 1 because differences were present; this is normal diff semantics, not a failed mathematical check.
+FINDING expanded-only full relative-entropy equality proof at line=411/PDF13; simplified retains nonnegativity and coincident zero only
+FINDING expanded-only repeated-direct-sum identities at line=112/PDF5-6; simplified retains unit-block/scaling cases
+NO-BREAK distinction: stationarity/no-go does not use the full equality case; no shared proof uses repeated-copy identities; Appendix A.4 additivity remains true in both
+
+[4] Citation scan and negative controls
+PASS synthetic positive controls detected: LaTeX/Pandoc/HTML citations, footnote, URL, arXiv, numbered citation, surname, comment
+PASS interval [0,1] is not counted as a numbered citation
+PASS expanded Markdown all 13 literature/citation construct counts are zero
+PASS expanded freshly extracted PDF text has the same zero counts
+INFO expanded broad word 'references' matches=2; all are forward/different/moving references, not bibliography entries
+PASS simplified Markdown all 13 literature/citation construct counts are zero
+PASS simplified freshly extracted PDF text has the same zero counts
+INFO simplified broad word 'references' matches=4; all are forward/different/moving references, not bibliography entries
+PASS generator and all nine textual generator inputs contain no scanned literature constructs; numeric bracket checks apply to assembled artifacts
+PASS comparison control: E8 has 31 numbered bibliography entries and a References heading
+
+[5] PDF actions and embedded payloads (not a visual review)
+PASS expanded: annotations=119, actions={'GoTo': 119}, external-actions={'URI': 0, 'Launch': 0, 'GoToR': 0, 'SubmitForm': 0, 'JavaScript': 0}, 0 embedded files
+PASS simplified: annotations=100, actions={'GoTo': 100}, external-actions={'URI': 0, 'Launch': 0, 'GoToR': 0, 'SubmitForm': 0, 'JavaScript': 0}, 0 embedded files
+
+[6] Exact self-containment evidence locations
+FINDING expanded line=626 pdf_pages=[18] text=For the strict fully derived standard elsewhere in the paper
+FINDING expanded line=1980 pdf_pages=[46] text=The trace of an inverse triangular Jordan block
+FINDING simplified line=158 pdf_pages=[7] text=The finite proofs use only the hypotheses
+FINDING simplified line=1482 pdf_pages=phrase-line-wrap text=**Proposition R.31
+FINDING simplified line=1493 pdf_pages=[34] text=The trace of an inverse triangular Jordan block
+FINDING simplified line=2754 pdf_pages=[59] text=No unproved external mathematical theorem is needed
+FINDING simplified line=2363 pdf_pages=phrase-line-wrap text=The resulting $O((1+s)^{-2})$ domination justifies differentiation under the integral
+FINDING simplified line=3961 pdf_pages=[81] text=their common supremum is the integral of the supremum
+FINDING simplified line=3987 pdf_pages=[82] text=Integrating increasing partial sums and then taking their supremum therefore permits termwise integration
+FINDING simplified line=1694 pdf_pages=phrase-line-wrap text=For completeness, $I=\int_{\mathbb R}e^{-z^2/2}dz$
+FINDING simplified line=4271 pdf_pages=phrase-line-wrap text=every non-algebraic evaluation and limit interchange used above is displayed
+FINDING simplified line=1341 pdf_pages=phrase-line-wrap text=With $\alpha>0$ and compatibly scaled contour and branch
+FINDING simplified removed the expanded Gap-1 proof-completion disclosure without changing the corresponding body proofs
+FINDING both zero-citation versions say only 'compatibly scaled ... branch'; repaired E8 explicitly defines L_alpha(z)=L(z/alpha)+log(alpha)
+COUNTEREXAMPLE R31 literal empty selection: K=diag(2,5), C=|z-1|=1/4 gives J=empty, P_C=0, empty sum=0, not >0; add J nonempty
+
+[7] Explicitly registered physical premises
+PASS both global ledgers retain COV-ACTION, FIELD-ENERGY, SCREEN, THERMAL, CHAIN, GAUSSIAN-REGION
+PASS screen section separately prints S1–S7; these are physical/model assumptions, not cited mathematical library facts
+PASS P7 is unconditional after P1–P6 unless Gaussian/polar and planar contour dependencies are separately closed/delimited
+
+[8] Uncovered checks
+NOT RUN central deterministic build (forbidden writes); isolated Markdown builds were run instead
+NOT RUN PDF rendering/clipping review; direction L verifies text/actions only
+NOT RUN Lean compilation or numerical scientific scripts; no Lean/coverage claim is made here
+NOT RUN external web/citation verification; no claim about literature novelty or bibliographic accuracy is made
+ALL DIRECTION-L CHECKS COMPLETED

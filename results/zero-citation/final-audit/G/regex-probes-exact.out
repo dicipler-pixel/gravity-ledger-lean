@@ -1,0 +1,10 @@
+generator_cite backslashes= 1 match= True
+generator_cite backslashes= 2 match= True
+generator_cite '\\citep{x}' match= False
+generator_cite '\\citet{x}' match= False
+generator_cite '\\citeauthor{x}' match= False
+D8_cite backslashes= 1 match= False
+D8_cite backslashes= 2 match= True
+D8_cite '\\citep{x}' match= False
+D8_cite '\\citet{x}' match= False
+D8_cite '\\citeauthor{x}' match= False

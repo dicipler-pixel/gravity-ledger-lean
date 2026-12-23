@@ -1,0 +1,38 @@
+scalar-shift residual:
+⎡0  0⎤
+⎢    ⎥
+⎣0  0⎦
+non-scalar insertion commutator C(K_lambda):
+⎡1   -λ⎤
+⎢      ⎥
+⎣-λ  -1⎦
+half squared Frobenius norm for real lambda: 1 + lambda**2
+paired complex gradients, conjugated Sigma:
+⎡2  0⎤
+⎢    ⎥
+⎣0  2⎦
+paired complex gradients, unconjugated T:
+⎡2  0 ⎤
+⎢     ⎥
+⎣0  -2⎦
+T eigenvalues: [-2, 2]
+two-sided smooth Gram matrix:
+⎡ 2    3 ⎤
+⎢t    t  ⎥
+⎢        ⎥
+⎢ 3     4⎥
+⎣t   2⋅t ⎦
+det Sigma(t) = t**6
+orders: Sigma_11 = 2, Sigma_12 = 3, Sigma_22 = 4
+unit-mode augmentation: count 2 -> 4 ; Z change = 0
+scaling H by 5: count unchanged; Z change = 2*log(5)
+H_2 matrix:
+⎡2  0  0  0⎤
+⎢          ⎥
+⎢0  2  0  0⎥
+⎢          ⎥
+⎢0  0  2  0⎥
+⎢          ⎥
+⎣0  0  0  2⎦
+H_2 count = 4 ; trace-log = 4*log(2)
+ALL EXACT B9 CHECKS PASSED

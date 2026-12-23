@@ -1,0 +1,33 @@
+path=single-paper-audited-snapshot.md
+bytes=206268 lines=4381 sha256=4029096ac121894ddc6c376537d1e0c22ba1ed5e5a7232ff161b9820103b6874
+exact_duplicate_prose_paragraphs=0
+drive_mentions=1
+  179: The optional under-specified operational-drive subsection is omitted. Numerical
+drive_content_markers=0
+remaining_decimal_lines=3
+  3238: | $a_\ell=kc_\ell$ on the contributing links | **Assumed chain identification** | Corollaries 8.10 and 8.11 |
+  3239: | One-rate and two-rate diagonal profiles | Explicitly stipulated model cases | Corollaries 8.10 and 8.11 |
+  3242: | $\|v(0)\|=1$ and forward time | Explicit hypotheses | $N\leq1$; Examples 8.18 and 8.19 |
+decimal_candidates_require_manual_review=True
+scientific_or_percent_data=0
+computational_vocabulary=4
+  189: It also proves no global oblique overlap cap or nesting, no positivity for arbitrary probes or oblique source selections, no arbitrary-positive-operator damping bound, no universal raw trace-log-area law, no nonzero area lower bound, no exact $v^4=GMa_0$ outside the idealized deep law, and no strict finite-positive-mode square-root regime. No numerical simulation is a mathematical proof or an observational confirmation. The assembly is mathematical prose with independent exact and numerical checks; it is not a Lean formalization.
+  4343: A deterministic matrix computation can verify arithmetic, exhibit a counterexample, or explore a stipulated model. It cannot supply a missing physical identification. Sampled inertia triples, wall scans, exponent fits, instrument floors, count or trace-log slopes, collapse thresholds, and trajectory maxima are not general theorems unless separately proved. Any retained numerical value requires its raw input, deterministic algorithm, tolerances, and output; a simulation is not an observation.
+  4352: Floating-point quadrature, numerical eigensystems, random tests, finite
+  4353: differences, root solving and fitted exponents are corroboration only. A script
+targeted_front_matter_locations:
+  ### Lemma 0.1: [(82, '### Lemma 0.1 — Rank and trace are locally constant on a continuous idempotent path')]
+  ### Lemma 0.2: [(95, '### Lemma 0.2 — Orthogonal overlap cap')]
+  ### Lemma 0.3: [(108, '### Lemma 0.3 — Count and trace-log have no universal volume/area relation')]
+  ### Theorem 0.4: [(114, '### Theorem 0.4 — Logical separation of the branches')]
+  ### A. Proved here: [(138, '### A. Proved here, after the indicated sections are inserted')]
+  **Lemma 4.1 (orthogonal-projector cap): [(496, '**Lemma 4.1 (orthogonal-projector cap).** If $P,R$ are orthogonal projectors and $\\operatorname{rank}P=k$, then')]
+  **Lemma 4.2 (local trace constancy: [(508, '**Lemma 4.2 (local trace constancy is automatic).** Suppose $P(t)$ is idempotent for sufficiently small $t$ and continuous at $t=0$. Then $\\operatorname{Tr}P(t)$ is the integer $\\operatorname{rank}P(t)$ and is constant near zero. In particular, differentiability at zero makes a separate equal-real-trace premise redundant.')]
+  **Theorem 4.5 (count and raw trace-log: [(1996, '**Theorem 4.5 (count and raw trace-log carry independent information).** For positive Hermitian $H\\in M_n(\\mathbb C)$ and $s>0$,')]
+  **Lemma R.27 (finite Hermitian spectral resolution): [(1365, '**Lemma R.27 (finite Hermitian spectral resolution).** If $K=K^\\dagger$, there are distinct real $\\lambda$ and orthogonal projectors $P_\\lambda$ such that')]
+  Using the finite Hermitian spectral resolution: [(2622, '*Proof.* Using the finite Hermitian spectral resolution proved in Lemma R.27, diagonalize')]
+front_label_reference_counts:
+  Lemma 0.1: 1 at [82]
+  Lemma 0.2: 1 at [95]
+  Lemma 0.3: 1 at [108]
+  Theorem 0.4: 1 at [114]

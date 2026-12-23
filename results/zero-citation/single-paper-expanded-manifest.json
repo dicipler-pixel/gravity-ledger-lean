@@ -1,0 +1,17 @@
+{
+  "output": "results/zero-citation/single-paper-expanded.md",
+  "bytes": 245071,
+  "lines": 4931,
+  "sha256": "4d9f8ab9d2cb7c476d46f0890f9f6a647260408cc74cc346a7ab9a36e636f62d",
+  "sources": {
+    "D1-paper-skeleton-paper_part.md": "05bc1452d9d13e4e74ad17ebd6b262cfe50a8476b47c0d1dd9adbcce1c42af2f",
+    "D2-operators-tangent-paper_part.md": "759fdef1115090aec9fb411a572f699a5414079dba6897b8ca82a03fe6c05d72",
+    "D3-reciprocity-wall-source-paper_part.md": "1a6c86f7ad6e5eba80ec69007db7be98e39a170b38f76e0d2c55b37ec2cc475e",
+    "D4-stress-baselines-paper_part.md": "f78372262897b19e14596351e046bdc001e1eece782686262658071e7e820faf",
+    "D5-offset-entropy-paper_part.md": "b024910d3ac49d2cb5ba3f4518278ca2831023c298cff1d877d5c88e4a720624",
+    "D6-einstein-leading-paper_part.md": "2bc200b004f98afc45c51399b80bc21fd60c104d5aa5169555ea6fe6cc4bcf69",
+    "D7-screen-model-paper_part.md": "6fed0344d9e4d95fd5f9a90b0f1ef5c69762f5698e2d0a2843cb62cb6fe92a7a",
+    "D8-neutrino-cut-paper_part.md": "d904c3d19d7b37933a63b2d51763f9ec857ba336cd016178535c654a844948b8"
+  },
+  "integration_supplements": "ed490c12f619d8f98ade800d3aaac287a08c0d7593a00a6976ae3fea8bf33764"
+}

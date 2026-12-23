@@ -1,0 +1,249 @@
+{
+  "review": "smxz9bl8j",
+  "status": "16/16 accepted; coordinated repairs applied and final gates passed",
+  "date": "2026-12-22",
+  "primary_recommendation": "E8 for citation-bearing research; expanded for audit trail; simplified for shorter optional reading",
+  "final_artifacts": [
+    {
+      "path": "results/zero-citation/single-paper.md",
+      "bytes": 212557,
+      "sha256": "a9304aabeaeb683a5ba3d2d89ec65d77ab4245e20cb8c694d02ca7f81a4fa222"
+    },
+    {
+      "path": "results/zero-citation/single-paper-expanded.md",
+      "bytes": 245071,
+      "sha256": "4d9f8ab9d2cb7c476d46f0890f9f6a647260408cc74cc346a7ab9a36e636f62d"
+    },
+    {
+      "path": "results/zero-citation/build_single_paper.py",
+      "bytes": 21967,
+      "sha256": "420d2ae0a2fedf8446fa09fc6e65319722a783f56d84a3d54f976eca85697a9a"
+    },
+    {
+      "path": "results/zero-citation/single-paper.pdf",
+      "bytes": 418430,
+      "sha256": "5cbd4dc8faab02a5fab1f9ffdb9292866e6950c03345ca9685678f07cfd73e75",
+      "pages": 93
+    },
+    {
+      "path": "results/zero-citation/single-paper-expanded.pdf",
+      "bytes": 471625,
+      "sha256": "f4f0c5258d74609d98a301c4220969fab380fd4daabc8bd84b62c5ff0e3943ad",
+      "pages": 105
+    },
+    {
+      "path": "results/zero-citation/single-paper-pdf.txt",
+      "bytes": 303715,
+      "sha256": "f95d00a6d3abc81deb8699e3297ae51fa8ca61481ac022375a4a6824e5fba58f"
+    },
+    {
+      "path": "results/zero-citation/single-paper-expanded-pdf.txt",
+      "bytes": 347568,
+      "sha256": "abedfd4b7443b8934318e698975c3477d7c3702e1042eb51926584ee8ede0350"
+    },
+    {
+      "path": "results/zero-citation/single-paper-manifest.json",
+      "bytes": 1156,
+      "sha256": "1017fd177700c7364019f3ff1880b255a1fb478c02f9101c14c93fbb9978378a"
+    },
+    {
+      "path": "results/zero-citation/single-paper-expanded-manifest.json",
+      "bytes": 1165,
+      "sha256": "c9c641a85f1f939b5abad0c13967b1607f801ceda2cac99e1146c5e9e00c5e26"
+    },
+    {
+      "path": "results/zero-citation/FINAL-STATUS.md",
+      "bytes": 6191,
+      "sha256": "c8d27e624a3676d27e2ce3f058f96206dd127c6a8c73c606c3afdb2192cfb8e6"
+    },
+    {
+      "path": "results/zero-citation/INTEGRATION-NOTES.md",
+      "bytes": 7474,
+      "sha256": "09d881b1ef7192fed6c9fe5f71b8ac3d0bb8490b2a116bb537be56f271d77332"
+    },
+    {
+      "path": "results/edition8/e8.md",
+      "bytes": 167341,
+      "sha256": "922f016185decca9b02f8573d065bd7c0918a36ea36486128c5d5809ac685b5f"
+    },
+    {
+      "path": "results/edition8/build_edition8.py",
+      "bytes": 80753,
+      "sha256": "a83f4806ccdb04821e2572979866446e3183e68d7d5b1471038c55306c10f0a8"
+    },
+    {
+      "path": "results/edition8/Gravity_Paper_Edition_8.html",
+      "bytes": 636941,
+      "sha256": "14f193bfe877cabe51a09bcebdefe371e5f6098f0acb44ae0a5348707075b4b0"
+    },
+    {
+      "path": "results/edition8/Gravity_Paper_Edition_8.pdf",
+      "bytes": 779339,
+      "sha256": "7f55969a130af11b4ca54966353aaee7c7d766f2c59acf3f3dc81e0264ec01da",
+      "pages": 43
+    },
+    {
+      "path": "results/edition8/e8_pdf.txt",
+      "bytes": 181065,
+      "sha256": "ad7f71db7718f739cd7c9a89cfe0ac4a818bc77e35e51c48b06f8520962bde94"
+    },
+    {
+      "path": "results/edition8/Gravity_Paper_Edition_8_source.zip",
+      "bytes": 301808,
+      "sha256": "33794c7150afd7df9a9fbc71cfdc78822899edfaab7c8dcc9700877ba9cf5c44"
+    },
+    {
+      "path": "results/edition8/DEPOSIT-HANDOVER.md",
+      "bytes": 8557,
+      "sha256": "5f497642b38b840c4f6d48ff12ad711c49d8fe6936fbd4d454cd217bfb449453"
+    },
+    {
+      "path": "reproductions/gravity-ledger-edition-8/README.md",
+      "bytes": 2375,
+      "sha256": "542f8e51a229b9b9d8071fb969a07556f4b7855260c7ed1a1f0c5df9d0ee3fa6"
+    },
+    {
+      "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+      "bytes": 64517,
+      "sha256": "d459ee14142b1635178c10724037cf6e9b8f8efb8d43195d31283acfb5c1fbe5"
+    }
+  ],
+  "checks": {
+    "zero_referee": {
+      "log": "results/gravity-synthesis/checks/zero-referee.out",
+      "required": "ALL REFEREE CHECKS COMPLETED",
+      "status": "PASS"
+    },
+    "zero_independent_numerical": {
+      "log": "results/gravity-synthesis/checks/independent-numerical.out",
+      "required": "SUMMARY: 79/79 checks passed; 0 failed",
+      "status": "PASS"
+    },
+    "lean_production": {
+      "log": "results/gravity-synthesis/checks/lean-verify.out",
+      "required": "OK: 38 theorems",
+      "status": "PASS"
+    },
+    "e8_closeout": {
+      "log": "results/gravity-synthesis/checks/e8-closeout.out",
+      "required": "SUMMARY: 191/191 checks passed",
+      "status": "PASS"
+    },
+    "e8_report_validation": {
+      "log": "results/gravity-synthesis/checks/e8-report-validation.out",
+      "required": "PASS report consistency",
+      "status": "PASS"
+    },
+    "e8_review_consistency": {
+      "log": "results/gravity-synthesis/checks/e8-review-consistency.out",
+      "required": "REVIEW_CONSISTENCY_STATUS PASS",
+      "status": "PASS"
+    },
+    "zero_build_simplified": {
+      "log": "results/gravity-synthesis/checks/build-simplified-1.out",
+      "required": "a9304aabeaeb683a5ba3d2d89ec65d77ab4245e20cb8c694d02ca7f81a4fa222",
+      "status": "PASS"
+    },
+    "zero_build_expanded": {
+      "log": "results/gravity-synthesis/checks/build-expanded-1.out",
+      "required": "4d9f8ab9d2cb7c476d46f0890f9f6a647260408cc74cc346a7ab9a36e636f62d",
+      "status": "PASS"
+    },
+    "leanchecker_Gravity": {
+      "log": "results/gravity-synthesis/checks/leanchecker-Gravity.out",
+      "status": "PASS"
+    },
+    "leanchecker_GravityOverlap": {
+      "log": "results/gravity-synthesis/checks/leanchecker-GravityOverlap.out",
+      "status": "PASS"
+    },
+    "leanchecker_GravityRoundTrip": {
+      "log": "results/gravity-synthesis/checks/leanchecker-GravityRoundTrip.out",
+      "status": "PASS"
+    },
+    "leanchecker_R37": {
+      "log": "results/gravity-synthesis/checks/leanchecker-R37.out",
+      "status": "PASS"
+    },
+    "leanchecker_R37Sharp": {
+      "log": "results/gravity-synthesis/checks/leanchecker-R37Sharp.out",
+      "status": "PASS"
+    }
+  },
+  "visual_navigation": {
+    "simplified": {
+      "pages": 93,
+      "headings": 100,
+      "outline": 100,
+      "links": 100,
+      "wrapped_duplicate_links": 0,
+      "outline_titles_match": true,
+      "missing_destinations": [],
+      "wrong_heading_pages": [],
+      "bad_links": [],
+      "link_sequence_matches": true,
+      "printed_toc_count": 100,
+      "printed_toc_matches": true,
+      "toc_mismatches": [],
+      "footer_anomalies": [],
+      "fonts": 11,
+      "fonts_embedded_subset_unicode": true,
+      "pass": true
+    },
+    "expanded": {
+      "pages": 105,
+      "headings": 119,
+      "outline": 119,
+      "links": 120,
+      "wrapped_duplicate_links": 1,
+      "outline_titles_match": true,
+      "missing_destinations": [],
+      "wrong_heading_pages": [],
+      "bad_links": [],
+      "link_sequence_matches": true,
+      "printed_toc_count": 119,
+      "printed_toc_matches": true,
+      "toc_mismatches": [],
+      "footer_anomalies": [],
+      "fonts": 11,
+      "fonts_embedded_subset_unicode": true,
+      "pass": true
+    }
+  },
+  "source_changes": {
+    "changed_files": [
+      "D1-paper-skeleton-paper_part.md",
+      "D2-operators-tangent-paper_part.md",
+      "D3-reciprocity-wall-source-paper_part.md",
+      "D4-stress-baselines-paper_part.md",
+      "D5-offset-entropy-paper_part.md",
+      "D6-einstein-leading-paper_part.md",
+      "D7-screen-model-paper_part.md",
+      "D8-neutrino-cut-checks.out",
+      "D8-neutrino-cut-checks.py",
+      "D8-neutrino-cut-paper_part.md",
+      "build_single_paper.py",
+      "final-audit/G/referee_audit.py",
+      "integration-supplements.md",
+      "single-paper-expanded-manifest.json",
+      "single-paper-expanded.md",
+      "single-paper-manifest.json",
+      "single-paper.md"
+    ],
+    "count": 17
+  },
+  "frozen_sources": {
+    "zero_citation": "reproductions/gravity-ledger-edition-8/reviews/synthesis/frozen-zero-citation",
+    "edition8": "reproductions/gravity-ledger-edition-8/reviews/synthesis/frozen-edition8"
+  },
+  "accepted_reviews": "reproductions/gravity-ledger-edition-8/reviews/synthesis",
+  "final_visual": "reproductions/gravity-ledger-edition-8/reviews/synthesis/final-visual",
+  "not_done": [
+    "pinned Lean 4.33.0 local rerun",
+    "raw GR/0.87/rotation/87-theorem rerun",
+    "PDF/UA certification",
+    "deterministic PDF binaries",
+    "observational validation",
+    "complete Lean formalization"
+  ]
+}

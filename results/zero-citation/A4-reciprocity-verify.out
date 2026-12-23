@@ -1,0 +1,2 @@
+PASS: determinant identities, explicit reciprocal two-level realization, and proxy completion of square
+Q = Matrix([[1, I], [I, -1]]) ; g = Matrix([[1, 0], [0, -1]]) ; det(Q), det(g) = 0 -1

@@ -1,0 +1,34 @@
+path=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+bytes=212557 lines=4440 sha256=a9304aabeaeb683a5ba3d2d89ec65d77ab4245e20cb8c694d02ca7f81a4fa222
+exact_duplicate_prose_paragraphs=0
+drive_mentions=1
+  156: The optional under-specified operational-drive subsection is omitted. Numerical
+drive_content_markers=0
+remaining_decimal_lines=4
+  85: Lemmas 4.2 and 4.1 of Part I. The full-spectrum direct-sum and scaling identities behind
+  3271: | $a_\ell=kc_\ell$ on the contributing links | **Assumed chain identification** | Corollaries 8.10 and 8.11 |
+  3272: | One-rate and two-rate diagonal profiles | Explicitly stipulated model cases | Corollaries 8.10 and 8.11 |
+  3275: | $\|v(0)\|=1$ and forward time | Explicit hypotheses | $N\leq1$; Examples 8.18 and 8.19 |
+decimal_candidates_require_manual_review=True
+scientific_or_percent_data=0
+computational_vocabulary=4
+  165: It also proves no global oblique overlap cap or nesting, no positivity for arbitrary probes or oblique source selections, no arbitrary-positive-operator damping bound, no universal raw trace-log-area law, no nonzero area lower bound, no exact $v^4=GMa_0$ outside the idealized deep law, and no strict finite-positive-mode square-root regime. No numerical simulation is a mathematical proof or an observational confirmation. The assembly is mathematical prose with independent exact and numerical checks; it is not a Lean formalization.
+  4395: A deterministic matrix computation can verify arithmetic, exhibit a counterexample, or explore a stipulated model. It cannot supply a missing physical identification. Sampled inertia triples, wall scans, exponent fits, instrument floors, count or trace-log slopes, collapse thresholds, and trajectory maxima are not general theorems unless separately proved. Any retained numerical value requires its raw input, deterministic algorithm, tolerances, and output; a simulation is not an observation.
+  4404: Floating-point quadrature, numerical eigensystems, random tests, finite
+  4405: differences, root solving and fitted exponents are corroboration only. A script
+targeted_front_matter_locations:
+  ### Lemma 0.1: []
+  ### Lemma 0.2: []
+  ### Lemma 0.3: []
+  ### Theorem 0.4: []
+  ### A. Proved here: []
+  **Lemma 4.1 (orthogonal-projector cap): [(486, '**Lemma 4.1 (orthogonal-projector cap).** If $P,R$ are orthogonal projectors and $\\operatorname{rank}P=k$, then')]
+  **Lemma 4.2 (local trace constancy: [(498, '**Lemma 4.2 (local trace constancy is automatic).** Suppose $P(t)$ is idempotent for sufficiently small $t$ and continuous at $t=0$. Then $\\operatorname{Tr}P(t)$ is the integer $\\operatorname{rank}P(t)$ and is constant near zero. In particular, differentiability at zero makes a separate equal-real-trace premise redundant.')]
+  **Theorem 4.5 (count and raw trace-log: [(2017, "**Theorem 4.5 (count and raw trace-log carry independent information).** For positive Hermitian $H\\in M_n(\\mathbb C)$, $H'\\in M_{n'}(\\mathbb C)$, and $s>0$,")]
+  **Lemma R.27 (finite Hermitian spectral resolution): [(1371, '**Lemma R.27 (finite Hermitian spectral resolution).** If $K=K^\\dagger$, there are distinct real $\\lambda$ and orthogonal projectors $P_\\lambda$ such that')]
+  Using the finite Hermitian spectral resolution: [(2648, '*Proof.* Using the finite Hermitian spectral resolution proved in Lemma R.27, diagonalize')]
+front_label_reference_counts:
+  Lemma 0.1: 0 at []
+  Lemma 0.2: 0 at []
+  Lemma 0.3: 0 at []
+  Theorem 0.4: 0 at []

@@ -1,0 +1,20 @@
+PASS: orthogonal-base family idempotent
+PASS: orthogonal-base family trace
+PASS: orthogonal base
+PASS: negative tangent
+PASS: two-sided cap excess
+PASS: full neutral Gram
+PASS: restricted non-neutral Gram
+PASS: reciprocal model premises
+PASS: single-partner determinants
+PASS: moving-wall metric
+PASS: moving-wall determinant
+PASS: moving-wall determinant signs
+PASS: Gamma strictly positive
+PASS: positive-operator Gamma counterexample
+PASS: off-block Gamma hypothesis fails
+PASS: oblique non-nesting family
+PASS: oblique source response
+PASS: non-Hermitian cut values
+PASS: negative-damping exponential identity
+ALL EXACT COUNTEREXAMPLE CHECKS PASSED

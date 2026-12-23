@@ -1,0 +1,7 @@
+proof.md bytes: 19767
+energy mixed Hessian: 1/5
+full log-det mixed Hessian: -1/25
+selected log mixed Hessian: -1/50 + sqrt(5)/50
+selected numerical: 0.02472135954999579
+block Frobenius/q identities: exact symbolic checks passed
+No Lean was used; all checks above are symbolic.

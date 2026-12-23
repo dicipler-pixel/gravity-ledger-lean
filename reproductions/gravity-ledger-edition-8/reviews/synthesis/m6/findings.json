@@ -1,0 +1,2983 @@
+{
+  "schema_version": 1,
+  "review_id": "smxz9bl8j",
+  "captured_utc": "2026-12-22T23:37:53Z",
+  "identity_manifest": "artifact_identities.json",
+  "reports": [
+    {
+      "direction": "A",
+      "member": "m3",
+      "report_path": ".ultramath/smxz9bl8j/m3/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m3/checks.out",
+      "report_sha256": "54fb27bf1a495727feb2fb87781a37994303e6e05eadc5cab705dbd390966b27",
+      "checks_sha256": "365b614069741c44d571e4355a87e9778ed82988ff0576162cdc8dda6c1cf64f",
+      "status": "complete",
+      "covered": [
+        "Frozen identities, file/package inventory, exact copies, generator architecture and isolated deterministic Markdown builds",
+        "Old-audit target map and expanded/simplified top-level identity",
+        "104/104 identity, 41/41 rebuild, 76/76 audit-map and 11/11 packaging assertions; 232/232 aggregate"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No scientific numerical suites, Lean compilation, rendered-page inspection, or deterministic PDF/HTML rebuild was performed.",
+        "The original 199490-byte draft is absent, so initial-to-final textual transfer cannot be claimed for reports targeting only that draft."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "B",
+      "member": "m4",
+      "report_path": ".ultramath/smxz9bl8j/m4/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m4/checks.out",
+      "report_sha256": "525e74409cd17d5094a30ed0297b4735205575588ba58bfb9a5fb39706d2533a",
+      "checks_sha256": "d026a70f64d547269d43a85cdbe0d11adf1bb1c41ca33c461d689638896da499",
+      "status": "complete",
+      "covered": [
+        "Every expanded/simplified line, declaration, display, Part-0 outline entry, reference and downstream dependency",
+        "4200 body lines per version with one intended replacement; 173 body declarations and 546 displays aligned; 141 prose equation-tag occurrences resolve",
+        "Actual PDF-text part/finding page map and sequential candidate-patch tests"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No deterministic builds, numerical suite, Lean, full mathematical specialist audit, or rendered-page visual review.",
+        "Candidate patches target generated simplified output for review and must be transferred to unique generator inputs before any accepted rebuild."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "C",
+      "member": "m8",
+      "report_path": ".ultramath/smxz9bl8j/m8/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m8/checks.out",
+      "report_sha256": "ccb9e70a1d19d08c43e4e7492f0b13fc9d741514a1bdfcc89e89be6277291141",
+      "checks_sha256": "9edfe0a0d55cb8b5332748182c11315a8e1c1ab7f6786eef32201a186566e7eb",
+      "status": "complete",
+      "review_state": "accepted",
+      "covered": [
+        "Complete Part 0 roadmap and line-by-line Part I operator/Riesz/tangent/inertia/overlap proofs in both versions",
+        "61/61 exact/numerical checks plus full scoped source/PDF navigation",
+        "C-01 through C-06 local findings and unapplied candidate patch dry run"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No deterministic rebuild, new Lean/axiom audit, rendered visual review, observational or institutional assessment.",
+        "Other Part 0 summarized physical claims and Parts II-VII bodies were not all re-derived; contour topology remains compressed."
+      ]
+    },
+    {
+      "direction": "D",
+      "member": "m5",
+      "report_path": ".ultramath/smxz9bl8j/m5/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m5/checks.out",
+      "report_sha256": "89ba51cc9eba1bda8db9a0058f1e3a1795a35db5cebbdfe9ce6b26916d18f495",
+      "checks_sha256": "04b0ff2f07e978d635ed4aa22a642f9d2037d7d7dd077fd7b51a04ba79dd5a29",
+      "status": "complete",
+      "review_state": "accepted",
+      "covered": [
+        "All 39 Part II declarations/proofs/premises in byte-identical expanded/simplified extracts and corresponding E8 map",
+        "47/47 exact/numerical checks including three negative controls and the R.31 empty-selection counterexample; repeat byte-identical",
+        "New nonnormal Jordan response control, both contour radii, transported-log clarification and retained development failures"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No other parts, rendered visual review, external literature, deterministic builds, old numerical scripts or Lean.",
+        "Quadratures are finite-node corroboration; explicit independent Gaussian integration was one-dimensional while the general argument was reconstructed algebraically."
+      ]
+    },
+    {
+      "direction": "E",
+      "member": "m12",
+      "report_path": ".ultramath/smxz9bl8j/m12/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m12/checks.out",
+      "report_sha256": "e0ebf7ed4115c8b7acfabf107b279248a5ea525df5a30fbfe26d9b7288d07abd",
+      "checks_sha256": "cbee99e60757ff2625ff34bc9eeee7a26f3f0391b929164aef36999de502456e",
+      "status": "complete",
+      "review_state": "accepted",
+      "covered": [
+        "All Part III and offset/entropy Part IV statements/proofs in byte-identical bodies plus E8 mapping",
+        "3088/3088 deterministic assertions with exact counterexamples, retained development failures and byte-identical rerun",
+        "Relative-entropy and repeated-direct-sum Part 0 reductions independently cross-checked",
+        "Combined expanded-summary n>0-plus-integrability candidate and deliverable validator 43/43"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No whole-manuscript verdict, other-part comprehensive audit, Lean, full generator rebuild, candidate PDF rerender, visual or external/observational assessment.",
+        "Candidate integrability patch was tested only on an own-directory fragment and not integrated."
+      ]
+    },
+    {
+      "direction": "F",
+      "member": "m10",
+      "report_path": ".ultramath/smxz9bl8j/m10/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m10/checks.out",
+      "report_sha256": "09590abaf13e1b31c8f403fd053fe028e8ddfed08f61a13ac3013e4bb9122673",
+      "checks_sha256": "8e17364748746f6b8f18b6ca4d2b58b5c9c1f895a405b041d4d6482a00409c31",
+      "status": "complete",
+      "covered": [
+        "Every Part V cut/link/forward norm-loss/speed/equality/saturation proof and Examples 8.16-8.19, plus expanded Part 0 summary and E8 section 23",
+        "Independent exact/random/RK4 checks: 21 passes, one intentional XFAIL, zero unexpected failures",
+        "Candidate dual-source patch and isolated dual-mode deterministic rebuilds with only intended replacements"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No Lean, original S8/D8/final-audit suite, or full rendered-page review in this direction.",
+        "Infinite-chain validity rests on the written bounded/extended-sum proof; physical transport and observation were not tested."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "G",
+      "member": "m7",
+      "report_path": ".ultramath/smxz9bl8j/m7/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m7/checks.out",
+      "report_sha256": "5a5f62918470b76724ef9a25820368caadd9c76805e6a8f31d53d2ddbd5e5203",
+      "checks_sha256": "4ab05293fe537dea11bfdbfeb0370fc7b2d5246f292c4b952f632473b907189e",
+      "status": "complete",
+      "covered": [
+        "Every definition, theorem, proof, counterexample and premise/scope list in Parts VI-VII, with E8 comparison",
+        "Independent tensor/symbolic/quadrature/root checks and public-source convention fidelity",
+        "Exact expanded/simplified Part VI-VII byte identity and actual PDF body-page mapping"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No rendered-page visual review, whole-manuscript build, Lean audit, or review of other parts.",
+        "Physical screen premises, observational RAR material, and external papers stability claims were not independently validated."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "H",
+      "member": "m1",
+      "report_path": ".ultramath/smxz9bl8j/m1/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m1/checks.out",
+      "report_sha256": "017df37581a84a0aa6886fd9833bfc7cda26dc790468b0ca0f08ed260e369550",
+      "checks_sha256": "ea9809e38ebdf8416bf22a9b2c58af2174e70e038cd8c2001477eab9247c901c",
+      "status": "complete",
+      "review_state": "accepted",
+      "covered": [
+        "Both Appendices A-B, Part-0 ledgers/dispositions, every local premise/scope list, five integration supplements and E8 operational comparators",
+        "Canonical S8 14/14 and D8 exact reruns in the pinned environment",
+        "Independent operational Sambe/phase and transported-scale/singular controls"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No full mathematical audit, deterministic manuscript build, rendered visual review, Lean, historical Floquet/raw protocols, original author scientific programs or observational analysis.",
+        "Successful artifact hashes prove reproduction only; the build manifest is not a standalone computational bundle."
+      ]
+    },
+    {
+      "direction": "I",
+      "member": "m9",
+      "report_path": ".ultramath/smxz9bl8j/m9/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m9/checks.out",
+      "report_sha256": "ede7d121f97eef7bf658c510a21cf0acc55eb3a2e56fe022fd65e7542e63ec97",
+      "checks_sha256": "1c81ae1df15cca831b943a57099e1f72bed00f689498e16b4c7183119cf65e56",
+      "status": "complete",
+      "covered": [
+        "Every D93/D94 repair row with expanded/simplified/E8 locations and quantifier-aware verdicts",
+        "58 source/identity/PDF/structure checks, 38 computed controls plus four exact derivations, and five intentional refuted overbroad claims",
+        "Transported branch, inverse scope, forward time, clock/shift, arc length, inertia, deep ratio, curvature and omission classes"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "Scoped cross-repair review, not a new proof audit of every section; no deterministic build, Lean, visual review or external citation verification.",
+        "Historical N1-N4/raw Appendix D experiments omitted from the zero-citation text were not reproduced.",
+        "Candidate fixture passed but no candidate manuscript rebuild was run."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "J",
+      "member": "m14",
+      "report_path": ".ultramath/smxz9bl8j/m14/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m14/checks.out",
+      "report_sha256": "c1b992407f8b5ffb80edd538b0b59b3cbbd2feb11ff1cd25f04fcd9fde244593",
+      "checks_sha256": "f331ed678575abc2bc7f25d1c71d8408eee56f978443499cd72a4444a9740591",
+      "status": "complete",
+      "covered": [
+        "All 38 E8 stable results and all 130 zero-citation result-like labels per version",
+        "14 fresh local Lean 4.35.0 compilations, 13 leanchecker passes, 106 axiom reports over 101 unique declarations, five false-control files/six false assertions rejected",
+        "Inherited 30 and integrated 38 production declarations plus separate Gram/R13/R37/R4 packages and exact statement-fidelity scopes"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "Pinned Lean/Mathlib 4.33.0, historical remote CI and separate 87-theorem repository were not run.",
+        "No numerical, observational, physical-model or source-citation verdict; PDF text was not visual inspection.",
+        "Prior optional aggregate leanchecker Paper exit-137 attempts were not repeated."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "K",
+      "member": "m11",
+      "report_path": ".ultramath/smxz9bl8j/m11/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m11/checks.out",
+      "report_sha256": "844e04ccaf71bee0c764fd62eac57c8ede7fe235fbda179fbde5de54d20cc4d2",
+      "checks_sha256": "d87f27a7c83bee0dea2344f92294a483845c8daf1bb39873a1f89cd113128562",
+      "status": "complete",
+      "covered": [
+        "Fresh S8 14/14 and D8, all final-audit A-F/H processes, E8 exponent/bridge and unified m14 suites",
+        "Independent 79/79 checks with deterministic repeat, mutation and initial harness failure retained",
+        "Clean dual builds plus six generator and six D8 citation negative controls; central ledger unchanged"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No 19 historical scientific programs, external trajectories, original-author scientific scripts, observational analysis, Lean, or rendered-page inspection.",
+        "Historical restricted-inertia matrices and missing raw protocols remain unreproduced; RAR checks are from printed functions, not literature/observational validation."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "L",
+      "member": "m13",
+      "report_path": ".ultramath/smxz9bl8j/m13/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m13/checks.out",
+      "report_sha256": "4f767b05e3360603ca2c55afc21c43c718109abd50a7675514024c6981acc1fd",
+      "checks_sha256": "b55b458a53ee9b47e12bc8b34b31477cff88616c168d28a5b6ccf6621a261274",
+      "status": "complete",
+      "covered": [
+        "All manuscript parts for citation constructs, proof dependency and physical/model premise language",
+        "Markdown, generator inputs, fresh PDF text and PDF actions; isolated deterministic dual builds",
+        "Targeted basis-free determinant/contour, nilpotent, log-derivative, transported-scale and geometric-tail candidate controls"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No web/bibliographic verification, rendered-page review, Lean, original scientific scripts, or formal proof of every line.",
+        "Candidate proof/disclosure patches are local and unintegrated; strict self-containment is not established."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "M",
+      "member": "m2",
+      "report_path": ".ultramath/smxz9bl8j/m2/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m2/checks.out",
+      "report_sha256": "125afbedf774983f1ea97e3e315bfdf7f98b0f74b8e527ce24c82a894ba8a162",
+      "checks_sha256": "e8043c8e0409d4511135f275713af535fb89548e4628a901d90be0329be4b049",
+      "status": "complete",
+      "review_state": "accepted",
+      "covered": [
+        "All 103 expanded pages rendered at 120 dpi, positioned text/fonts/links/TOC/tables and targeted 300 dpi pages/crops",
+        "Empirical original 11 pt rebuild pixel-identical on all 103 pages and candidate dual rebuilds",
+        "36 expected outcomes with zero unexpected failures; rejected patch variants and Ghostscript failures retained"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "Computational rendered-page inspection, not a separate human/PDF-UA/screen-reader pass; file is untagged.",
+        "No mathematical, Lean or citation judgment; simplified received only targeted page-91 checking here.",
+        "Ghostscript validation failed in this direction and is not claimed; Poppler/mutool succeeded."
+      ]
+    },
+    {
+      "direction": "N",
+      "member": "m15",
+      "report_path": ".ultramath/smxz9bl8j/m15/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m15/checks.out",
+      "report_sha256": "11fd4cfdc332a67147d81f9019cdec9f76a93c05d4c7a33abca6c39dd90decd6",
+      "checks_sha256": "056bd06af6845de0dd4c46fc8774e08dc53342414e55200f347ed44211781c9f",
+      "status": "complete",
+      "review_state": "accepted",
+      "covered": [
+        "All 91 simplified pages and all 103 expanded comparison pages rendered, with changed/flagged-page rasters and contact sheets",
+        "TOC/links/footers/fonts/tables/extraction, all-page Ghostscript boxes and empirical pixel-identical dual rebuild",
+        "Independent alternative margin patches with zero Overfull warnings and unchanged 91/103 pages"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No mathematical, source-completeness, hidden-assumption, citation, numerical/Lean or E8-layout/content audit.",
+        "No interactive viewer/OCR, PDF-UA accessibility or human screen-reader certification; simplified PDF is untagged."
+      ]
+    },
+    {
+      "direction": "O",
+      "member": "m16",
+      "report_path": ".ultramath/smxz9bl8j/m16/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m16/checks.out",
+      "report_sha256": "3739682c5b453a5bead101dbb63292056e68c4a92e419914725fccc6e74d9273",
+      "checks_sha256": "ece9c74ba8174a5b901edba0eb150ecfd62883b861c238e7e1128d7aaf3b5b8d",
+      "status": "complete",
+      "covered": [
+        "Every main-body statement/proof through exact cross-version identity plus targeted adversarial reconstruction",
+        "41/41 independent mathematical/numerical checks, 22/22 source/PDF-text checks, 3/3 intended stronger-reading violations",
+        "Expanded front-matter counterexamples and editorial/status review"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "No Lean, original numerical suites, deterministic builds, or rendered-page visual judgment.",
+        "Contour topology remains a prose sketch; infinite-dimensional, singular-boundary, continuum, physical and observational extensions were not established.",
+        "E8 received targeted comparison, not a full fresh audit."
+      ],
+      "review_state": "accepted"
+    },
+    {
+      "direction": "P",
+      "member": "m6",
+      "report_path": ".ultramath/smxz9bl8j/m6/REPORT.md",
+      "checks_path": ".ultramath/smxz9bl8j/m6/checks.out",
+      "report_sha256": "c91488b4d8b376d71733063fa40ceccf1ab0564b0459e83f470af0d62ef0896d",
+      "status": "complete",
+      "covered": [
+        "Frozen and supporting artifact identity/manifest interface",
+        "Normalized 16-direction report and 33-finding evidence set with hash/location/acceptance validation",
+        "Cross-direction deduplication, repair-order analysis and purpose-specific recommendation rubric",
+        "Targeted current-status consistency check of the unified E8 review"
+      ],
+      "uncovered": [],
+      "limitations": [
+        "Schema and hash validation does not independently establish mathematical, numerical, Lean, source-fidelity, or visual correctness.",
+        "No central source was edited and no deterministic manuscript rebuild or rendered-page inspection is claimed by direction P."
+      ],
+      "review_state": "pending"
+    }
+  ],
+  "findings": [
+    {
+      "id": "P-001",
+      "direction": "P",
+      "member": "m6",
+      "title": "Unified E8 review retains three stale statement-level Lean counts",
+      "targets": [
+        {
+          "artifact": "e8_review",
+          "sha256": "dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f"
+        }
+      ],
+      "locations": [
+        {
+          "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+          "line_start": 115,
+          "line_end": 115,
+          "section": "5. Lean status"
+        },
+        {
+          "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+          "line_start": 162,
+          "line_end": 162,
+          "section": "6. External assumptions"
+        },
+        {
+          "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+          "line_start": 208,
+          "line_end": 208,
+          "section": "6. External assumptions"
+        }
+      ],
+      "severity": "editorial",
+      "kind": "consistency",
+      "status": "resolved-by-candidate",
+      "claim": "The current summary, final closeout, and statement table credit five statement-level proofs (R4, R8, R9, R21, R37), but these three current-status narrative sentences still say three. This is internally inconsistent even though the underlying 5/38 coverage count is unchanged.",
+      "evidence": {
+        "summary": "A targeted parser found exactly the five expected proved table rows and failed exactly the three stale narrative checks (5/8 pass). The three-line patch applied cleanly to an isolated copy, after which all 8/8 targeted checks passed.",
+        "records": [
+          {
+            "summary": "Original unified review: 5 passes and the 3 documented stale-narrative failures; expected nonzero status retained.",
+            "path": ".ultramath/smxz9bl8j/m6/check_review_consistency.py",
+            "command": "python3 check_review_consistency.py",
+            "exit_code": 1,
+            "expected_exit_code": 1
+          },
+          {
+            "summary": "Three-line unified diff; dry-run against the project input and actual application to an isolated copy both succeeded.",
+            "path": ".ultramath/smxz9bl8j/m6/candidate-e8-review-consistency.patch",
+            "sha256": "79738bbe8baa39aa3b4ed318bb267d9991cac20180f50b59911a1d04d86b49a0",
+            "command": "patch --dry-run -p1 -d PROJECT_ROOT < candidate-e8-review-consistency.patch",
+            "exit_code": 0,
+            "expected_exit_code": 0
+          },
+          {
+            "summary": "The exact run log preserves both the original failure and the isolated patched-copy pass.",
+            "path": ".ultramath/smxz9bl8j/m6/checks.out",
+            "command": "bash run_checks.sh",
+            "exit_code": 1,
+            "expected_exit_code": 1
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m6/candidate-e8-review-consistency.patch",
+        "summary": "Replace only 'three' with 'five' in the three stale sentences and name R4/R8/R9/R21/R37 in the first; no table, theorem, proof, manuscript, or coverage change.",
+        "applies_to": [
+          {
+            "artifact": "e8_review",
+            "sha256": "dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f"
+          }
+        ]
+      },
+      "limitations": [
+        "This is an editorial inconsistency in the old unified review, not a mathematical defect in E8 and not an expansion of formal coverage.",
+        "The candidate was tested on an isolated copy only; no central source was edited."
+      ],
+      "related": [
+        "A-001"
+      ]
+    },
+    {
+      "id": "A-001",
+      "direction": "A",
+      "member": "m3",
+      "title": "Unified E8 README points to superseded identity section",
+      "targets": [
+        {
+          "artifact": "e8_review_readme",
+          "sha256": "d63559af7c2ec838358814b49eb97906c88f1c438b4d1e66757a8bb7a44ee159"
+        },
+        {
+          "artifact": "e8_review",
+          "sha256": "dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f"
+        }
+      ],
+      "locations": [
+        {
+          "path": "reproductions/gravity-ledger-edition-8/README.md",
+          "line_start": 16,
+          "line_end": 16
+        },
+        {
+          "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+          "line_start": 299,
+          "section": "9. Major-fix stage closeout"
+        },
+        {
+          "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+          "line_start": 381,
+          "line_end": 390,
+          "section": "10. Open-parts closeout"
+        }
+      ],
+      "severity": "editorial",
+      "kind": "consistency",
+      "status": "resolved-by-candidate",
+      "claim": "README line 16 sends readers to REPORT section 9 for final identities although section 9 is explicitly superseded and section 10 lines 381-390 contains the current identities.",
+      "evidence": {
+        "summary": "Direction A audit_packaging checks the exact stale reference and in-memory section-10 replacement; the final A suite passes 232/232 assertions.",
+        "records": [
+          {
+            "summary": "A consolidated final log; packaging checks 11/11 and aggregate 232/232.",
+            "path": ".ultramath/smxz9bl8j/m3/checks.out",
+            "sha256": "365b614069741c44d571e4355a87e9778ed82988ff0576162cdc8dda6c1cf64f"
+          },
+          {
+            "summary": "Exact one-line README candidate diff.",
+            "path": ".ultramath/smxz9bl8j/m3/candidate-patches.md",
+            "sha256": "8498c71272c7307a20bc9b884f4a0a47612fb30e1113c2b580823c27e283fe24"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m3/candidate-patches.md",
+        "summary": "Change only REPORT.md section 9 to section 10 in README line 16.",
+        "applies_to": [
+          {
+            "artifact": "e8_review_readme",
+            "sha256": "d63559af7c2ec838358814b49eb97906c88f1c438b4d1e66757a8bb7a44ee159"
+          }
+        ]
+      },
+      "limitations": [
+        "Editorial navigation only; no manuscript or formal-coverage change.",
+        "Candidate replacement was checked in memory, not applied centrally."
+      ],
+      "related": [
+        "P-001"
+      ]
+    },
+    {
+      "id": "A-002",
+      "direction": "A",
+      "member": "m3",
+      "title": "E8 source ZIP is not generator-self-contained",
+      "targets": [
+        {
+          "artifact": "e8_source_zip",
+          "sha256": "a2bd8e22a696e04874db4fc5c3f04c00328307d6bc983d4d431e3c14b2a8a3b9"
+        },
+        {
+          "artifact": "e8_generator",
+          "sha256": "1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2"
+        },
+        {
+          "artifact": "e8_handover",
+          "sha256": "e61f3b1cb968d2a23137b552b39198fbf0fb07ec563084c669b546060d14293b"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/edition8/build_edition8.py",
+          "line_start": 5,
+          "line_end": 7
+        },
+        {
+          "path": "results/edition8/DEPOSIT-HANDOVER.md",
+          "line_start": 16,
+          "line_end": 18
+        },
+        {
+          "path": "results/edition8/e8.md",
+          "line_start": 973,
+          "section": "21. Reproducibility"
+        }
+      ],
+      "severity": "limitation",
+      "kind": "build",
+      "status": "resolved-by-candidate",
+      "claim": "The accurate nine-member ZIP omits the Edition 7 export required by its bundled generator. ZIP-alone default regeneration exits 1 with FileNotFoundError for .scratch/e8/e7_figs.md; adding the exact 119799-byte base permits byte-identical Markdown regeneration.",
+      "evidence": {
+        "summary": "Direction A retained the expected ZIP-alone failure and a successful isolated one-file repair. Adding the base is sufficient technically, but the minimal documentation patch preserves all accurate nine-member claims.",
+        "records": [
+          {
+            "summary": "Rebuild log includes ZIP-alone exit 1 and ZIP-plus-base exit 0; 41/41 rebuild assertions pass.",
+            "path": ".ultramath/smxz9bl8j/m3/checks.out",
+            "sha256": "365b614069741c44d571e4355a87e9778ed82988ff0576162cdc8dda6c1cf64f"
+          },
+          {
+            "summary": "Documentation-only prerequisite/hash patch and alternative one-file package test.",
+            "path": ".ultramath/smxz9bl8j/m3/candidate-patches.md",
+            "sha256": "8498c71272c7307a20bc9b884f4a0a47612fb30e1113c2b580823c27e283fe24"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m3/candidate-patches.md",
+        "summary": "Document the external .scratch/e8/e7_figs.md prerequisite, exact hash, and Markdown-only regeneration command in DEPOSIT-HANDOVER; do not silently alter the nine-member ZIP.",
+        "applies_to": [
+          {
+            "artifact": "e8_handover",
+            "sha256": "e61f3b1cb968d2a23137b552b39198fbf0fb07ec563084c669b546060d14293b"
+          }
+        ]
+      },
+      "limitations": [
+        "This is package reproducibility, not a mathematical refutation; the nine-member inventory itself is accurate.",
+        "No self-contained ZIP was promoted or built centrally; changing membership would require synchronized hash and inventory updates."
+      ]
+    },
+    {
+      "id": "A-003",
+      "direction": "A",
+      "member": "m3",
+      "title": "Primary records lack executable PDF/HTML rendering recipes",
+      "targets": [
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        },
+        {
+          "artifact": "expanded_pdf",
+          "sha256": "8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908"
+        },
+        {
+          "artifact": "simplified_pdf",
+          "sha256": "fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50"
+        },
+        {
+          "artifact": "zero_final_status",
+          "sha256": "9549662922ac95e4585f43d9c49470f72f61b65832704736871053f2720e0202"
+        },
+        {
+          "artifact": "e8_generator",
+          "sha256": "1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2"
+        },
+        {
+          "artifact": "e8_pdf",
+          "sha256": "7b469062da560fd0312ed2ea047459a1f883faaca0bcbb9fb4c8aebb78133e30"
+        },
+        {
+          "artifact": "e8_html",
+          "sha256": "8c4f38e7b0365fa1778fadc918e0ccc650141f1a10742076bb107cdc5b301e39"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/FINAL-STATUS.md",
+          "line_start": 10,
+          "line_end": 12
+        },
+        {
+          "path": "results/zero-citation/build_single_paper.py",
+          "line_start": 17,
+          "line_end": 22
+        },
+        {
+          "path": "results/zero-citation/build_single_paper.py",
+          "line_start": 381,
+          "line_end": 395
+        },
+        {
+          "path": "results/edition8/build_edition8.py",
+          "line_start": 5,
+          "line_end": 7
+        }
+      ],
+      "severity": "limitation",
+      "kind": "build",
+      "status": "resolved-by-candidate",
+      "claim": "Both generators reproduce Markdown, but neither implements PDF rendering and no executable zero-citation PDF recipe or primary-record E8 HTML/PDF recipe was found. Frozen hashes and text extraction do not establish deterministic rendering.",
+      "evidence": {
+        "summary": "Direction A source inspection and recipe search distinguish Markdown determinism from unrecovered rendering commands; its candidate adds a narrow scope note.",
+        "records": [
+          {
+            "summary": "Identity and build logs prove Markdown reproducibility while package checks confirm missing rendering recipes.",
+            "path": ".ultramath/smxz9bl8j/m3/checks.out",
+            "sha256": "365b614069741c44d571e4355a87e9778ed82988ff0576162cdc8dda6c1cf64f"
+          },
+          {
+            "summary": "Candidate FINAL-STATUS scope note for Markdown-only regeneration.",
+            "path": ".ultramath/smxz9bl8j/m3/candidate-patches.md",
+            "sha256": "8498c71272c7307a20bc9b884f4a0a47612fb30e1113c2b580823c27e283fe24"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m3/candidate-patches.md",
+        "summary": "State after FINAL-STATUS line 12 that listed commands regenerate only Markdown/manifests and deterministic PDF regeneration is not claimed without a recovered recipe.",
+        "applies_to": [
+          {
+            "artifact": "zero_final_status",
+            "sha256": "9549662922ac95e4585f43d9c49470f72f61b65832704736871053f2720e0202"
+          }
+        ]
+      },
+      "limitations": [
+        "Absence of a recovered primary-record recipe is not proof that no historical command existed.",
+        "No PDF/HTML rebuild was performed or claimed.",
+        "Later M/N independently recovered and verified an exact 11pt visual PDF recipe; A-003 remains a primary-record/package limitation, not a current inability to reproduce zero-citation PDFs visually."
+      ],
+      "related": [
+        "M-003"
+      ]
+    },
+    {
+      "id": "A-004",
+      "direction": "A",
+      "member": "m3",
+      "title": "Old 8/8 audit acceptance is not an end-to-end review of the frozen variants",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "zero_final_status",
+          "sha256": "9549662922ac95e4585f43d9c49470f72f61b65832704736871053f2720e0202"
+        },
+        {
+          "artifact": "zero_integration_notes",
+          "sha256": "347714ee63d032629acefc2ee3062dac17214d274d86a7513107f94045c02705"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/FINAL-STATUS.md",
+          "line_start": 20,
+          "line_end": 22
+        },
+        {
+          "path": "results/zero-citation/final-audit/D/REPORT.md",
+          "line_start": 7,
+          "line_end": 7
+        },
+        {
+          "path": "results/zero-citation/INTEGRATION-NOTES.md",
+          "line_start": 77,
+          "line_end": 78
+        }
+      ],
+      "severity": "limitation",
+      "kind": "coverage",
+      "status": "confirmed",
+      "claim": "Most old A-H reports targeted superseded drafts. The original 199490-byte draft is absent, direction D expressly left G0/G1 byte identity unresolved, and expanded-only Part 0 lacked a final A-H end-to-end review. Historical acceptance therefore cannot replace current frozen-text review.",
+      "evidence": {
+        "summary": "Direction A exact audit map retains the H snapshot and identifiable diffs but cannot recover the original draft; current A-O reviews are the remedy.",
+        "records": [
+          {
+            "summary": "Audit-map suite 76/76; includes explicit original-draft-absence and exact stage-diff checks.",
+            "path": ".ultramath/smxz9bl8j/m3/checks.out",
+            "sha256": "365b614069741c44d571e4355a87e9778ed82988ff0576162cdc8dda6c1cf64f"
+          },
+          {
+            "summary": "Machine-readable old-audit target and transfer map.",
+            "path": ".ultramath/smxz9bl8j/m3/audit-map.json"
+          }
+        ]
+      },
+      "minimal_patch": null,
+      "limitations": [
+        "This is an evidence-coverage boundary, not a new mathematical defect.",
+        "Identifiable repairs can be mapped, but an exact initial-to-final transfer cannot be claimed for reports naming only the missing draft."
+      ]
+    },
+    {
+      "id": "G-001",
+      "direction": "G",
+      "member": "m7",
+      "title": "Missing logarithm normalization makes G0.15 and the G0.5 background value false as written",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d6_source",
+          "sha256": "a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/D6-einstein-leading-paper_part.md",
+          "line_start": 90,
+          "line_end": 90,
+          "section": "G0.1 fixed contour and branch"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 3817,
+          "section": "Definition G0.5"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 4126,
+          "line_end": 4167,
+          "section": "Theorem G0.4 equation G0.15 and Theorem G0.5"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 3330,
+          "section": "Definition G0.5"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 3639,
+          "line_end": 3680,
+          "section": "Theorem G0.4 equation G0.15 and Theorem G0.5"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 87,
+          "section": "G0.15/G0.5"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 75,
+          "section": "G0.15/G0.5"
+        }
+      ],
+      "severity": "major",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Definition G0.5 permits ell(z)=Log(z)+2πi. For K_a(0)=I_11 this gives Z_C=22πi rather than 0; in one sector -Z_C=βR-2πi+O(β²), contradicting G0.15. Both versions share the defect because Parts VI-VII are byte-identical.",
+      "evidence": {
+        "summary": "Direction G derives the exact branch counterexamples, independently checks all other reviewed G0/G1 statements, and supplies a one-paragraph source patch requiring analytic-at-1 log1=0 branches and the same branch in the full-contour comparison.",
+        "records": [
+          {
+            "summary": "Exact final G log with intentional DEFECT REPRODUCED lines, positive tensor/numerical checks, and patch dry-run.",
+            "path": ".ultramath/smxz9bl8j/m7/checks.out",
+            "sha256": "4ab05293fe537dea11bfdbfeb0370fc7b2d5246f292c4b952f632473b907189e"
+          },
+          {
+            "summary": "Independent symbolic/tensor/quadrature/root and branch-counterexample script.",
+            "path": ".ultramath/smxz9bl8j/m7/verify_part_g.py"
+          },
+          {
+            "summary": "One-paragraph D6 candidate; SHA-256 8c5eac1799de0509559ab96dfc2c388436d8476e660816c09bbfbb45b4cf4d03.",
+            "path": ".ultramath/smxz9bl8j/m7/candidate-D6-log-branch.patch",
+            "sha256": "8c5eac1799de0509559ab96dfc2c388436d8476e660816c09bbfbb45b4cf4d03"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m7/candidate-D6-log-branch.patch",
+        "summary": "Require each relevant fixed branch to be analytic at 1 with log1=0, use that same branch in Z_all and Tr log K, and apply the same normalization in Theorem G0.5.",
+        "applies_to": [
+          {
+            "artifact": "d6_source",
+            "sha256": "a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c"
+          }
+        ]
+      },
+      "limitations": [
+        "The patch was dry-run and previewed only; central sources/PDFs were not edited and no patched manuscript was rebuilt.",
+        "The defect is local and does not refute the independently checked sector coefficients or conditional screen asymptotics; physical premises remain unvalidated."
+      ]
+    },
+    {
+      "id": "F-001",
+      "direction": "F",
+      "member": "m10",
+      "title": "Example 8.19 prints a path that does not solve its stated Hamiltonian evolution",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d8_source",
+          "sha256": "a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/D8-neutrino-cut-paper_part.md",
+          "line_start": 441,
+          "line_end": 441,
+          "section": "Example 8.19"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 3695,
+          "section": "Example 8.19"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 3208,
+          "section": "Example 8.19"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 79,
+          "section": "Example 8.19"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 67,
+          "section": "Example 8.19"
+        }
+      ],
+      "severity": "major",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "The printed vector uses Qu although Qu=0, leaving residual ||v_dot+iHv||²=4 and N=4cos²t instead of the required constant N=4. Replacing Qu by QHu gives the exact unitary trajectory and preserves all intended scalar counterexample values.",
+      "evidence": {
+        "summary": "Direction F retains the intentional failing ODE control, verifies the one-character repair exactly, and rebuilds both candidate modes twice with only the intended one/two textual replacements.",
+        "records": [
+          {
+            "summary": "21 passes, one intentional XFAIL, zero unexpected failures; printed residual norm²=4 and corrected residual 0.",
+            "path": ".ultramath/smxz9bl8j/m10/checks.out",
+            "sha256": "8e17364748746f6b8f18b6ca4d2b58b5c9c1f895a405b041d4d6482a00409c31"
+          },
+          {
+            "summary": "Accepted minimal D8/D1 source patch.",
+            "path": ".ultramath/smxz9bl8j/m10/candidate-patches/part-v-minimal-source-fixes.patch",
+            "sha256": "7593d464f4ef226d72c8ce31ffc911c1e634f490ccc6e57486f32d4d4af8ffd2"
+          },
+          {
+            "summary": "Candidate isolated dual-build validation; predicted candidate hashes are not current identities.",
+            "path": ".ultramath/smxz9bl8j/m10/evidence/candidate-build-validation.out",
+            "sha256": "dbd6a19ebdac425cadb6d12bf03a8d5d1c7ded37f93fc740d462689037134cdd"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m10/candidate-patches/part-v-minimal-source-fixes.patch",
+        "summary": "In D8 Example 8.19 replace only Q u by QHu; no theorem or downstream scalar value changes.",
+        "applies_to": [
+          {
+            "artifact": "d8_source",
+            "sha256": "a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509"
+          }
+        ]
+      },
+      "limitations": [
+        "The old D8 checker does not test this displayed vector and its pass does not cover the defect.",
+        "Candidate PDFs were not built; patched Markdown hashes are prospective only, and frozen sources remain unchanged."
+      ]
+    },
+    {
+      "id": "F-002",
+      "direction": "F",
+      "member": "m10",
+      "title": "Expanded front summary uses undefined lowercase gamma for damping",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+          "line_start": 451,
+          "line_end": 451,
+          "section": "Theorem 8.3 summary"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 465,
+          "section": "Theorem 8.3 summary"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 14,
+          "section": "Theorem 8.3 summary"
+        }
+      ],
+      "severity": "minor",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "The summary prints dot N=-2 gamma||Qv||² although its premise names Gamma(t). Simplified omits this duplicate summary and both detailed body proofs correctly use Gamma; this is an expanded-only typo. Directions F, I and O independently report the same defect.",
+      "evidence": {
+        "summary": "Direction F candidate changes Gamma notation and candidate-build validation confirms only intended replacements; directions I and O independently localize the same line.",
+        "records": [
+          {
+            "summary": "F source check distinguishes expanded-only lowercase gamma from correct body notation.",
+            "path": ".ultramath/smxz9bl8j/m10/checks.out",
+            "sha256": "8e17364748746f6b8f18b6ca4d2b58b5c9c1f895a405b041d4d6482a00409c31"
+          },
+          {
+            "summary": "I complete ledger check independently confirms the same expanded-only typo.",
+            "path": ".ultramath/smxz9bl8j/m9/checks.out",
+            "sha256": "1c81ae1df15cca831b943a57099e1f72bed00f689498e16b4c7183119cf65e56"
+          },
+          {
+            "summary": "O source check independently confirms bare gamma and correct detailed-body Gamma.",
+            "path": ".ultramath/smxz9bl8j/m16/checks.out",
+            "sha256": "ece9c74ba8174a5b901edba0eb150ecfd62883b861c238e7e1128d7aaf3b5b8d"
+          },
+          {
+            "summary": "Accepted minimal D8/D1 source patch.",
+            "path": ".ultramath/smxz9bl8j/m10/candidate-patches/part-v-minimal-source-fixes.patch",
+            "sha256": "7593d464f4ef226d72c8ce31ffc911c1e634f490ccc6e57486f32d4d4af8ffd2"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m10/candidate-patches/part-v-minimal-source-fixes.patch",
+        "summary": "In D1 replace bare gamma by Gamma in the norm-loss summary; no detailed proof changes.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          }
+        ]
+      },
+      "limitations": [
+        "Notation-only expanded front defect; forward-time body theorem is unaffected.",
+        "Candidate PDF was not built and no central source changed."
+      ]
+    },
+    {
+      "id": "O-001",
+      "direction": "O",
+      "member": "m16",
+      "title": "Expanded exponent summary omits the positive-order domain",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+          "line_start": 317,
+          "line_end": 317,
+          "section": "Theorem 6.3 summary"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 331,
+          "line_end": 334,
+          "section": "Theorem 6.3 summary"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 11,
+          "section": "Theorem 6.3 summary"
+        }
+      ],
+      "severity": "major",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Without an n domain, n=-4 and lambda(t_*-tau)=tau^-4 satisfy the printed asymptotic premise but make L(d)=∫0^d tau^-2 dt=+infinity rather than the displayed power law. Adding n>0 restores the intended formula; simplified omits the defective duplicate summary and the detailed body has positive integer order. Positivity alone is still insufficient for a defined integral; E independently supplies nonmeasurable examples and a combined D1 candidate requiring both n>0 and one-sided local integrability.",
+      "evidence": {
+        "summary": "Direction O symbolically evaluates the divergent n=-4 counterexample and an n=2 positive witness; 41/41 adversarial checks and 22/22 source checks pass with this intended violation retained.",
+        "records": [
+          {
+            "summary": "Exact n=-4 divergence and n=2 restored-law witness.",
+            "path": ".ultramath/smxz9bl8j/m16/checks.numeric.out",
+            "sha256": "c72d39d3b966a9fa1b84be49d45ebc6bbc0e543ee2e3a4a1c33501ab1db370c9"
+          },
+          {
+            "summary": "Combined 41/41 math plus 22/22 source checks.",
+            "path": ".ultramath/smxz9bl8j/m16/checks.out",
+            "sha256": "ece9c74ba8174a5b901edba0eb150ecfd62883b861c238e7e1128d7aaf3b5b8d"
+          },
+          {
+            "summary": "Candidate adds n>0 to the source premise.",
+            "path": ".ultramath/smxz9bl8j/m16/candidate-patches.md",
+            "sha256": "a63dd6ea63a1f2b135bb4ed96c2a0ee2a066d889027ea09f9a6b001c6e659fbb"
+          },
+          {
+            "summary": "C independently evaluates the same n=-4 divergent-length counterexample as check 61.",
+            "path": ".ultramath/smxz9bl8j/m8/audit_partI.out",
+            "sha256": "b36bb64aad8f002cb67b815da6d254d136bdcd4fa3ea600950ed3ab8ad97a76e"
+          },
+          {
+            "summary": "E combined n>0 plus integrability D1 candidate, addressing both independent counterexamples.",
+            "path": ".ultramath/smxz9bl8j/m12/candidate-expanded-summary-integrability.patch",
+            "sha256": "5c235159469da1bca2f9a3d6c850e5867c4bee37559505855fb56e884f7a3742"
+          },
+          {
+            "summary": "Validation of combined summary patch dry-run/application.",
+            "path": ".ultramath/smxz9bl8j/m12/summary-patch-validation.out"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m12/candidate-expanded-summary-integrability.patch",
+        "summary": "Use E combined D1 candidate: require n>0 and local one-sided Lebesgue integrability of sqrt(lambda), not positivity alone; the separate shared D4 corollary uses E-001 patch.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          }
+        ],
+        "contributed_by": "m12"
+      },
+      "limitations": [
+        "Expanded-only front-summary defect; no propagation to the guarded detailed body or simplified version.",
+        "Candidate is unapplied and not rebuilt centrally.",
+        "O/C n>0-only candidate is superseded for durable integration by E combined n>0-plus-integrability candidate."
+      ],
+      "related": [
+        "E-001"
+      ]
+    },
+    {
+      "id": "O-003",
+      "direction": "O",
+      "member": "m16",
+      "title": "Logical-separation wording overclaims metalogical non-implication",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 114,
+          "line_end": 118,
+          "section": "Theorem 0.4 logical separation"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 90,
+          "line_end": 94,
+          "section": "Unnumbered logical-separation statement"
+        },
+        {
+          "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+          "line_start": 102,
+          "line_end": 104
+        },
+        {
+          "path": "results/zero-citation/build_single_paper.py",
+          "line_start": 120,
+          "line_end": 120
+        }
+      ],
+      "severity": "minor",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "The premise inventory shows that this manuscript supplies no derivation between physical branches, but different postulates alone do not prove absolute metalogical non-implication. The wording should claim only the demonstrated dependency separation.",
+      "evidence": {
+        "summary": "Direction O source checks identify the shared absolute wording and verify a minimal source/generator-synchronized reformulation.",
+        "records": [
+          {
+            "summary": "Source checks 22/22 include the absolute wording and well-formed minimal patch anchors.",
+            "path": ".ultramath/smxz9bl8j/m16/checks.out",
+            "sha256": "ece9c74ba8174a5b901edba0eb150ecfd62883b861c238e7e1128d7aaf3b5b8d"
+          },
+          {
+            "summary": "Candidate says this manuscript derives neither branch and no argument in this manuscript derives either premise set from the other.",
+            "path": ".ultramath/smxz9bl8j/m16/candidate-patches.md",
+            "sha256": "a63dd6ea63a1f2b135bb4ed96c2a0ee2a066d889027ea09f9a6b001c6e659fbb"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m16/candidate-patches.md",
+        "summary": "Replace absolute non-implication with manuscript-scoped non-derivation in D1 and both generator replacement strings, preserving unique-marker matching.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          },
+          {
+            "artifact": "zero_generator",
+            "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+          }
+        ]
+      },
+      "limitations": [
+        "This is a scope/wording defect, not a counterexample to the dependency architecture.",
+        "No independence theorem is asserted after the candidate; no candidate build was run."
+      ]
+    },
+    {
+      "id": "O-004",
+      "direction": "O",
+      "member": "m16",
+      "title": "Expanded assembly-gap note uses stale pre-assembly tense",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+          "line_start": 614,
+          "line_end": 616,
+          "section": "Gap 2"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 628,
+          "line_end": 630,
+          "section": "Gap 2"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 19,
+          "section": "Gap 2"
+        }
+      ],
+      "severity": "editorial",
+      "kind": "consistency",
+      "status": "resolved-by-candidate",
+      "claim": "Expanded says local proof numbering is not yet a manuscript and the final assembler must renumber globally although the document is assembled with an explicitly local-numbering convention. Simplified omits the stale note.",
+      "evidence": {
+        "summary": "Direction O identifies the stale status language and supplies a present-tense editorial replacement without changing mathematical content.",
+        "records": [
+          {
+            "summary": "Combined source/PDF-text checks and exact locations.",
+            "path": ".ultramath/smxz9bl8j/m16/checks.out",
+            "sha256": "ece9c74ba8174a5b901edba0eb150ecfd62883b861c238e7e1128d7aaf3b5b8d"
+          },
+          {
+            "summary": "Candidate replaces the Gap-2 heading and pre-assembly instruction with an editorial local-scope note.",
+            "path": ".ultramath/smxz9bl8j/m16/candidate-patches.md",
+            "sha256": "a63dd6ea63a1f2b135bb4ed96c2a0ee2a066d889027ea09f9a6b001c6e659fbb"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m16/candidate-patches.md",
+        "summary": "Rename Gap 2 to an editorial note and describe the existing local numbering/symbol scopes instead of demanding future global renumbering.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          }
+        ]
+      },
+      "limitations": [
+        "Editorial only; no mathematical statement depends on it.",
+        "Candidate unapplied and not rebuilt."
+      ]
+    },
+    {
+      "id": "B-001",
+      "direction": "B",
+      "member": "m4",
+      "title": "Simplified loses the full quantum relative-entropy equality characterization",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 406,
+          "line_end": 411,
+          "section": "Part 0 outline Theorem 7.4"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 13,
+          "section": "Theorem 7.4 outline"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 2602,
+          "line_end": 2636,
+          "section": "Part IV Theorem 3"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 56,
+          "section": "Part IV Theorem 3"
+        }
+      ],
+      "severity": "major",
+      "kind": "structure",
+      "status": "resolved-by-candidate",
+      "claim": "Expanded proves D(rho||sigma)=0 iff rho=sigma; simplified/shared body retains nonnegativity and D(rho||rho)=0 but omits the converse equality characterization. This violates strictly duplicate-only simplification, although downstream no-go/stationarity arguments do not use the missing converse.",
+      "evidence": {
+        "summary": "Direction B maps all 45 outline entries and identifies Theorem 7.4 as the sole strengthened result without full body retention. The candidate restores exactly the equality statement/proof from nonnegative summands and the basis property.",
+        "records": [
+          {
+            "summary": "Exact structural and dependency checks; Theorem 7.4 is the sole strengthened outline result not fully retained.",
+            "path": ".ultramath/smxz9bl8j/m4/checks.out",
+            "sha256": "d026a70f64d547269d43a85cdbe0d11adf1bb1c41ca33c461d689638896da499"
+          },
+          {
+            "summary": "Minimal equality-case statement/proof patch.",
+            "path": ".ultramath/smxz9bl8j/m4/candidate-relative-entropy-equality.patch",
+            "sha256": "75b6b451086e80eb39d36b065c79154be742c5cc94dd419615db83379a1b83cb"
+          },
+          {
+            "summary": "Sequential candidate patch tests and retained initial malformed-patch/line-count harness failures.",
+            "path": ".ultramath/smxz9bl8j/m4/patch-checks.out",
+            "sha256": "5d37796757af3d34835d4a4b85913fa739bddb3999f5a1ffc99038549b81e298"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m4/candidate-relative-entropy-equality.patch",
+        "summary": "Add the zero-relative-entropy equality characterization and its termwise/basis proof to simplified Part IV Theorem 3; transfer to the unique generator input before rebuilding.",
+        "applies_to": [
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "Substantive content loss, not a broken downstream theorem or a false retained proof.",
+        "Candidate patched output is prospective only; no central source or frozen PDF changed."
+      ]
+    },
+    {
+      "id": "B-002",
+      "direction": "B",
+      "member": "m4",
+      "title": "Simplified omits repeated-copy identities and leaves Appendix A.4 additivity implicit",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 108,
+          "line_end": 112,
+          "section": "Lemma 0.3"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 5,
+          "section": "Lemma 0.3"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1982,
+          "line_end": 1991,
+          "section": "Part III Theorem 4.5"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 4320,
+          "section": "Appendix A.4"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 4807,
+          "section": "Appendix A.4"
+        }
+      ],
+      "severity": "minor",
+      "kind": "structure",
+      "status": "resolved-by-candidate",
+      "claim": "Expanded explicitly gives N_m=mN and Z_m=mZ; simplified retains only unit-block append/scaling identities, while both appendices assert general direct-sum additivity without displaying it. No shared proof cites the deleted repeated-copy formula.",
+      "evidence": {
+        "summary": "Direction B exact removed-equation census and downstream map identify this smaller non-duplicate loss. The candidate proves general additivity from the eigenvalue union and derives repeated copies by induction.",
+        "records": [
+          {
+            "summary": "Structural/reference/parity checks pass; 76 removed displays are mapped.",
+            "path": ".ultramath/smxz9bl8j/m4/checks.out",
+            "sha256": "d026a70f64d547269d43a85cdbe0d11adf1bb1c41ca33c461d689638896da499"
+          },
+          {
+            "summary": "Minimal general-additivity/repeated-copy candidate.",
+            "path": ".ultramath/smxz9bl8j/m4/candidate-direct-sum-additivity.patch",
+            "sha256": "238407b6db1c0056b38e6ac6bbc2a76cd823c5999a90d5bca14bb51ab647c139"
+          },
+          {
+            "summary": "Candidate patch validation log.",
+            "path": ".ultramath/smxz9bl8j/m4/patch-checks.out",
+            "sha256": "5d37796757af3d34835d4a4b85913fa739bddb3999f5a1ffc99038549b81e298"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m4/candidate-direct-sum-additivity.patch",
+        "summary": "For full-spectrum records, display/prove N(H⊕H′)=N(H)+N(H′) and Z(H⊕H′)=Z(H)+Z(H′), then derive repeated copies; integration must also retain C-002 compatible-selection guard.",
+        "applies_to": [
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "Small explicit-identity loss, not an erroneous main theorem or dangling dependency.",
+        "Candidate is generated-output review only and needs durable source/generator transfer.",
+        "Direction C independently shows that arbitrary independently selected clusters are not additive; apply the C-002 qualifier alongside this content-restoration candidate."
+      ],
+      "related": [
+        "C-002"
+      ]
+    },
+    {
+      "id": "I-001",
+      "direction": "I",
+      "member": "m9",
+      "title": "Transported-logarithm and inverse scope are implicit in both zero-citation versions",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        },
+        {
+          "artifact": "integration_supplements",
+          "sha256": "3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/integration-supplements.md",
+          "line_start": 24,
+          "line_end": 30,
+          "section": "SCALE"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 1822,
+          "line_end": 1834,
+          "section": "Proposition R.26A"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1335,
+          "line_end": 1347,
+          "section": "Proposition R.26A"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 43,
+          "section": "Proposition R.26A"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 31,
+          "section": "Proposition R.26A"
+        },
+        {
+          "path": "results/edition8/e8.md",
+          "line_start": 841,
+          "line_end": 861,
+          "section": "Proposition 30 repaired branch/inverse scope"
+        }
+      ],
+      "severity": "minor",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Both versions say compatibly scaled contour/branch without defining ell_alpha(z)=ell(z/alpha)+log alpha or showing the contour change, and R.26A directly scales K^-1 without restating invertibility for its new K(q) family. Independent branches can shift the record by 2πik; a singular selected record can exist without K^-1. Standing hypotheses make a charitable valid reading, so this is scope hardening rather than a false-theorem verdict. Directions H/I/L independently identify it.",
+      "evidence": {
+        "summary": "Direction I transported 16384-node quadrature passes and an independently shifted branch gives 2πi residual; singular mu=0 has a selected record but no K inverse. L independently compares repaired E8 Proposition 30 and supplies an explicit transport proof.",
+        "records": [
+          {
+            "summary": "58 source checks and 38 computed controls; transported/independent branch and singular inverse controls included.",
+            "path": ".ultramath/smxz9bl8j/m9/checks.out",
+            "sha256": "1c81ae1df15cca831b943a57099e1f72bed00f689498e16b4c7183119cf65e56"
+          },
+          {
+            "summary": "L P6 restores the transported definition and short contour-substitution proof independently.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+            "sha256": "04e1d2e9c1e5a94dffc9586b9a876104b22c25386a0997577cddaebc093eb315"
+          },
+          {
+            "summary": "Four-line candidate including transported branch and explicit inverse scope; no candidate rebuild.",
+            "path": ".ultramath/smxz9bl8j/m9/candidate-changes.diff",
+            "sha256": "c8d93f8ccef92d1c441195bd3669ff5b9e72fead663e81ae1a380c90ef08a449"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m9/candidate-changes.diff",
+        "summary": "Define the transported branch in expanded front/body scale statements and require invertible K(q) for the inverse-based response assertion, matching repaired E8 scope.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          },
+          {
+            "artifact": "integration_supplements",
+            "sha256": "3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41"
+          }
+        ]
+      },
+      "limitations": [
+        "No candidate rebuild; no central source changed.",
+        "Definition R.22 standing invertibility and a transported reading preserve the conclusions; the patch makes those premises explicit rather than changing the formula."
+      ]
+    },
+    {
+      "id": "I-002",
+      "direction": "I",
+      "member": "m9",
+      "title": "Numerical/provenance repairs are omitted from zero-citation scope rather than reproduced",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "e8_md",
+          "sha256": "b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 638,
+          "section": "Gap 4 numerical threshold warning"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 4336,
+          "line_end": 4368,
+          "section": "Appendix B"
+        },
+        {
+          "path": "results/edition8/e8.md",
+          "line_start": 332,
+          "line_end": 343,
+          "section": "N3 method-sensitive wall spread"
+        }
+      ],
+      "severity": "limitation",
+      "kind": "coverage",
+      "status": "confirmed",
+      "claim": "N1/N2/N3 protocols and spreads, nineteen-wall count, Appendix D census, governing-source dates, thin-film identification, citation callouts and package/creator inventories are absent from both zero-citation versions. These are omissions, not false reintroductions, and prevent replacing E8 for those purposes.",
+      "evidence": {
+        "summary": "Direction I complete repair ledger marks 11 explicit omission classes and confirms that expanded kappa_* text is only a do-not-promote warning.",
+        "records": [
+          {
+            "summary": "Complete source ledger: 58 checks, two warnings, one typo and 11 omission classes.",
+            "path": ".ultramath/smxz9bl8j/m9/checks.out",
+            "sha256": "1c81ae1df15cca831b943a57099e1f72bed00f689498e16b4c7183119cf65e56"
+          },
+          {
+            "summary": "Full row-by-row D93/D94 repair map and omission verdicts.",
+            "path": ".ultramath/smxz9bl8j/m9/REPORT.md",
+            "sha256": "ede7d121f97eef7bf658c510a21cf0acc55eb3a2e56fe022fd65e7542e63ec97"
+          }
+        ]
+      },
+      "minimal_patch": null,
+      "limitations": [
+        "Omitted evidence was not independently reproduced by this finding and is not declared false.",
+        "No manuscript patch is implied; use E8 for numerical/provenance/Appendix D functions."
+      ]
+    },
+    {
+      "id": "J-001",
+      "direction": "J",
+      "member": "m14",
+      "title": "E8 formal-provenance sentence still says two relevant Lean modules",
+      "targets": [
+        {
+          "artifact": "e8_md",
+          "sha256": "b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c"
+        },
+        {
+          "artifact": "e8_generator",
+          "sha256": "1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/edition8/e8.md",
+          "line_start": 573,
+          "line_end": 573,
+          "section": "11. Lean status"
+        },
+        {
+          "path": "results/edition8/Gravity_Paper_Edition_8.pdf",
+          "page": 17,
+          "section": "11. Lean status"
+        },
+        {
+          "path": "results/edition8/build_edition8.py",
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "severity": "editorial",
+      "kind": "provenance",
+      "status": "resolved-by-candidate",
+      "claim": "E8 says There are two relevant Lean modules although the section discusses several separately authored supplements. The prior integration patch intended two inherited Lean modules but that wording did not land in current E8/generator.",
+      "evidence": {
+        "summary": "Direction J static checks confirm exactly one replacement in each file and preserve the historical old_gravity_scope anchor. The candidate was generated in memory only.",
+        "records": [
+          {
+            "summary": "Frozen-anchor/static candidate validation.",
+            "path": ".ultramath/smxz9bl8j/m14/candidate-patch-check.out",
+            "sha256": "23d0b2662c602e97d6bd447d217eedad675fab08ca22c5fdcf8df52b28ae44ba"
+          },
+          {
+            "summary": "Minimal two-file relevant-to-inherited patch.",
+            "path": ".ultramath/smxz9bl8j/m14/candidate-e8-formal-provenance.patch",
+            "sha256": "10046f09aafdca01b67ea028131d08b2ec0d9f0fd6e8413cb4fed763a64a603d"
+          },
+          {
+            "summary": "Fresh Lean main gate; no proof defect found.",
+            "path": ".ultramath/smxz9bl8j/m14/checks.out",
+            "sha256": "f331ed678575abc2bc7f25d1c71d8408eee56f978443499cd72a4444a9740591"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m14/candidate-e8-formal-provenance.patch",
+        "summary": "Change relevant to inherited in E8 section 11 and generator new_gravity_scope only; keep the historical old anchor unchanged.",
+        "applies_to": [
+          {
+            "artifact": "e8_md",
+            "sha256": "b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c"
+          },
+          {
+            "artifact": "e8_generator",
+            "sha256": "1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2"
+          }
+        ]
+      },
+      "limitations": [
+        "Editorial provenance scope, not a Lean proof defect or coverage change.",
+        "Generator/PDF were not run after the candidate; any acceptance requires normal identity/build gates."
+      ]
+    },
+    {
+      "id": "J-002",
+      "direction": "J",
+      "member": "m14",
+      "title": "Exact formal coverage is five E8 results but one full zero-citation label among 130",
+      "targets": [
+        {
+          "artifact": "e8_md",
+          "sha256": "b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c"
+        },
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/edition8/e8.md",
+          "line_start": 573,
+          "section": "11. Lean status"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 3633,
+          "section": "Proposition 8.15"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 3146,
+          "section": "Proposition 8.15"
+        },
+        {
+          "path": ".ultramath/smxz9bl8j/m14/zero-citation-coverage.csv",
+          "line_start": 1,
+          "section": "130-row exhaustive map"
+        }
+      ],
+      "severity": "info",
+      "kind": "lean",
+      "status": "confirmed",
+      "claim": "E8 statement-level coverage is 5/38 (R4/R8/R9/R21/R37), with R13 partial. Each zero-citation body has 130 result-like labels: 28 have a positive project-specific link, one (Proposition 8.15) is full at zero scope, and 102 have no positive link including one negative R13 scope control. The count is not 5/130 and helpers are not completed theorems.",
+      "evidence": {
+        "summary": "Fresh local 4.35.0 gate compiles 14 modules, kernel-checks 13 oleans, and reports only standard axioms for 106 requested/101 unique declarations. The full CSV maps every label and exact scope.",
+        "records": [
+          {
+            "summary": "Main fresh Lean gate and exact counts.",
+            "path": ".ultramath/smxz9bl8j/m14/checks.out",
+            "sha256": "f331ed678575abc2bc7f25d1c71d8408eee56f978443499cd72a4444a9740591"
+          },
+          {
+            "summary": "Exhaustive 130-row zero-citation label/declaration/scope map.",
+            "path": ".ultramath/smxz9bl8j/m14/zero-citation-coverage.csv"
+          },
+          {
+            "summary": "All 38 stable E8 results and zero-citation counterparts.",
+            "path": ".ultramath/smxz9bl8j/m14/e8-stable-crosswalk.csv"
+          },
+          {
+            "summary": "Inherited 23/23 and selected-trace regression 7/7 standard-only axiom reports and checker passes.",
+            "path": ".ultramath/smxz9bl8j/m14/auxiliary-checks.out"
+          }
+        ]
+      },
+      "minimal_patch": null,
+      "limitations": [
+        "Local 4.35.0 is not the distinct pinned 4.33.0 workflow; remote CI and the 87-theorem repository were not rebuilt.",
+        "Formal absence is not a written-proof refutation; no mathematical defect was found in the checked declarations.",
+        "Zero Lemma 4.2 point continuity does not directly instantiate R13Rank global-domain Continuous P; zero Theorem 4.3 remains partial, not an unpacked E8 alias."
+      ]
+    },
+    {
+      "id": "K-001",
+      "direction": "K",
+      "member": "m11",
+      "title": "Final-audit G driver has an obsolete pre-hardening citation-regex anchor",
+      "targets": [
+        {
+          "artifact": "final_audit_g_referee",
+          "sha256": "5127205bc3bfe4d5b8f8b003188ff255a5577f9041c9be8b072d16410ef526a9"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/final-audit/G/referee_audit.py",
+          "line_start": 85,
+          "line_end": 89
+        }
+      ],
+      "severity": "minor",
+      "kind": "build",
+      "status": "resolved-by-candidate",
+      "claim": "The old referee driver exits 1 at line 88 because it expects the pre-hardening generator citation regex. The current generator and D8 checker themselves pass clean builds and reject all fresh citation injections; this is an audit-harness defect, not a manuscript defect.",
+      "evidence": {
+        "summary": "Direction K preserves the original G failure, applies a version-aware patch only to its copy, and obtains a successful referee driver. Current generator and D8 each reject 6/6 injected citation forms.",
+        "records": [
+          {
+            "summary": "Consolidated rerun log including original G failure, patched-current success and 12 negative controls.",
+            "path": ".ultramath/smxz9bl8j/m11/checks.out",
+            "sha256": "d87f27a7c83bee0dea2344f92294a483845c8daf1bb39873a1f89cd113128562"
+          },
+          {
+            "summary": "Minimal tested version-aware referee-driver patch.",
+            "path": ".ultramath/smxz9bl8j/m11/referee_audit_current.patch",
+            "sha256": "8c8374751490ebd0368b2f74bd2ec4943a400a4b593aea3432b883c3e9990a2e"
+          },
+          {
+            "summary": "Patched driver output exiting successfully after all referee checks.",
+            "path": ".ultramath/smxz9bl8j/m11/reruns/final-audit/G/patched-current.out"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m11/referee_audit_current.patch",
+        "summary": "Update the referee harness to recognize the current hardened citation pattern rather than asserting only the old anchor; no manuscript/generator algorithm change.",
+        "applies_to": [
+          {
+            "artifact": "final_audit_g_referee",
+            "sha256": "5127205bc3bfe4d5b8f8b003188ff255a5577f9041c9be8b072d16410ef526a9"
+          }
+        ]
+      },
+      "limitations": [
+        "Patch was applied only to a member copy, not central audit code.",
+        "A passing patched harness does not add mathematical or observational coverage."
+      ]
+    },
+    {
+      "id": "K-002",
+      "direction": "K",
+      "member": "m11",
+      "title": "F05 wall-spread method sensitivity remains an exact retained numerical limitation",
+      "targets": [
+        {
+          "artifact": "e8_md",
+          "sha256": "b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/edition8/e8.md",
+          "line_start": 332,
+          "line_end": 343,
+          "section": "Finite-difference/contour method comparison"
+        },
+        {
+          "path": "results/edition8/Gravity_Paper_Edition_8.pdf",
+          "page": 10,
+          "section": "Fixed-base method table"
+        }
+      ],
+      "severity": "limitation",
+      "kind": "numerical",
+      "status": "confirmed",
+      "claim": "Right-eigenvector projectors give wall spread 1.73949954440644e-9 while the contour implementation gives 1.20944587678196e-9. The unified independent inventory remains 152/153; both meet the substantive 1e-6 gate but exact floating-point spread is method-sensitive and must not be hidden.",
+      "evidence": {
+        "summary": "Direction K fresh fixed-base suite is 23/24 with only F05, F06 follow-up passes, and E8 explicitly records both values. Main/exponent/fixed totals remain 111/111,18/18,23/24 = 152/153.",
+        "records": [
+          {
+            "summary": "Fresh rerun/status ledger with F05 mismatch and stored/fresh JSON comparisons.",
+            "path": ".ultramath/smxz9bl8j/m11/checks.out",
+            "sha256": "d87f27a7c83bee0dea2344f92294a483845c8daf1bb39873a1f89cd113128562"
+          },
+          {
+            "summary": "Fresh fixed-base numerical comparisons including the retained F05 mismatch.",
+            "path": ".ultramath/smxz9bl8j/m11/reruns/e8-m14/fixed_base_check.out"
+          }
+        ]
+      },
+      "minimal_patch": null,
+      "limitations": [
+        "Method sensitivity is not a new manuscript contradiction or a disagreement about the analytic wall.",
+        "No universal floating-point constant or observational claim follows; historical raw protocols remain unreproduced."
+      ]
+    },
+    {
+      "id": "L-001",
+      "direction": "L",
+      "member": "m13",
+      "title": "Simplified removes an applicable proof-completion warning while strengthening self-contained language",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 622,
+          "line_end": 626,
+          "section": "Part 0 Gap 1"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 18,
+          "section": "Gap 1"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 153,
+          "line_end": 159,
+          "section": "Part 0 editorial disposition"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 2754,
+          "section": "Part IV self-containment assertion"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 7,
+          "section": "Part 0 editorial disposition"
+        }
+      ],
+      "severity": "major",
+      "kind": "structure",
+      "status": "resolved-by-candidate",
+      "claim": "Expanded expressly lists unfinished proof expansions; simplified replaces that warning with a general finite-proofs/printed-hypotheses assertion while retaining the same substantive proofs and residual mathematical dependencies. This is a real status/disclosure loss, not a counterexample to a theorem.",
+      "evidence": {
+        "summary": "Direction L exact body comparison shows no corresponding proof change, while targeted Jordan/analytic/contour dependencies remain. Candidate P7 restores an explicit mathematical-library note and qualifies the subtitle if proofs are not completed.",
+        "records": [
+          {
+            "summary": "Exact body/citation/PDF-action checks and precise warning/dependency locations.",
+            "path": ".ultramath/smxz9bl8j/m13/checks.out",
+            "sha256": "b55b458a53ee9b47e12bc8b34b31477cff88616c168d28a5b6ccf6621a261274"
+          },
+          {
+            "summary": "P7 minimal status/disclosure candidate; P1-P6 offer proof repairs for named dependencies.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+            "sha256": "04e1d2e9c1e5a94dffc9586b9a876104b22c25386a0997577cddaebc093eb315"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+        "summary": "Restore a precise residual-library disclosure in simplified (P7), or complete the named proofs before using strict self-contained wording; durable repair must be made in generator inputs.",
+        "applies_to": [
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "Candidate is unintegrated and does not by itself complete the proofs.",
+        "Some old Gap-1 items were strengthened; the finding relies on remaining named dependencies, not a blanket repetition of the old checklist."
+      ],
+      "related": [
+        "B-001"
+      ]
+    },
+    {
+      "id": "L-002",
+      "direction": "L",
+      "member": "m13",
+      "title": "Triangular Jordan form remains an unproved mathematical-library dependency",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1482,
+          "line_end": 1493,
+          "section": "Proposition R.31"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 1969,
+          "line_end": 1980,
+          "section": "Proposition R.31"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 276,
+          "line_end": 282,
+          "section": "Lemma 1.5A"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 763,
+          "line_end": 769,
+          "section": "Lemma 1.5A"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 34,
+          "section": "Proposition R.31"
+        }
+      ],
+      "severity": "minor",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Proposition R.31 uses an inverse triangular Jordan block without proving triangularization, and Lemma 1.5A has an analogous nilpotent-trace dependency. The scalar identities are not disproved, but strict self-contained proof language is unwarranted while the library step is hidden.",
+      "evidence": {
+        "summary": "Direction L P1 derives R.31 from the characteristic polynomial/resolvent trace and scalar residues without a Jordan basis; P2 proves nilpotent traces using polynomial determinants. Exact oblique/Jordan/non-triangular controls pass.",
+        "records": [
+          {
+            "summary": "P1 determinant/contour replacement and P2 polynomial-determinant replacement.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+            "sha256": "04e1d2e9c1e5a94dffc9586b9a876104b22c25386a0997577cddaebc093eb315"
+          },
+          {
+            "summary": "Exact R.31, Jordan block and non-triangular nilpotent controls pass.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate-checks.out",
+            "sha256": "e5d788853f9f3447d368caf6d1a973f75b6380f7c2d8417f7d5bbad44c8396db"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+        "summary": "Replace only the R.31 triangular-Jordan proof by the determinant/resolvent argument (P1) and the Lemma 1.5A nilpotent step by polynomial determinants (P2).",
+        "applies_to": [
+          {
+            "artifact": "expanded_md",
+            "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+          },
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "Candidates have exact controls but are not integrated into generator inputs or rebuilt.",
+        "This is a self-containment/proof-dependency issue, not a new numerical error in the trace values."
+      ]
+    },
+    {
+      "id": "L-003",
+      "direction": "L",
+      "member": "m13",
+      "title": "Standard analytic integration and contour facts remain outside the strict internal proof standard",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 2363,
+          "section": "Part IV Lemma 1 differentiation under improper integral"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 3961,
+          "section": "Lemma G1.3 monotone integration"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 3987,
+          "section": "Lemma G1.4 termwise integration"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1675,
+          "line_end": 1694,
+          "section": "Gaussian/polar normalization"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 204,
+          "line_end": 231,
+          "section": "Planar contour toolkit"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 52,
+          "section": "Part IV Lemma 1"
+        }
+      ],
+      "severity": "minor",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Both versions invoke dominated differentiation, monotone termwise integration, Gaussian/polar integration and planar contour deformation/winding facts without deriving them under their strict self-contained standard. These are standard mathematical dependencies, distinct from the explicit physical premises and not newly falsified numerical formulas.",
+      "evidence": {
+        "summary": "Direction L supplies finite-contour resolvent replacement P3 and elementary tail arguments P4-P5 with exact controls; P7 discloses the remaining Gaussian/contour library assumptions if they are not internally expanded.",
+        "records": [
+          {
+            "summary": "P3-P5 proof replacements and P7 residual-library disclosure.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+            "sha256": "04e1d2e9c1e5a94dffc9586b9a876104b22c25386a0997577cddaebc093eb315"
+          },
+          {
+            "summary": "Noncommuting log-derivative and geometric-tail controls pass.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate-checks.out",
+            "sha256": "e5d788853f9f3447d368caf6d1a973f75b6380f7c2d8417f7d5bbad44c8396db"
+          },
+          {
+            "summary": "Exact source/PDF locations and physical-premise distinction.",
+            "path": ".ultramath/smxz9bl8j/m13/checks.out",
+            "sha256": "b55b458a53ee9b47e12bc8b34b31477cff88616c168d28a5b6ccf6621a261274"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+        "summary": "Use P3-P5 for the three main analytic invocations and either internally expand or explicitly register Gaussian/polar and planar contour toolkit assumptions (P7).",
+        "applies_to": [
+          {
+            "artifact": "expanded_md",
+            "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+          },
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "No candidate is integrated; P7 honest disclosure is not the same as strict self-containment.",
+        "Contour topology and Gaussian integration remain only sketched unless additional durable proof text is accepted."
+      ]
+    },
+    {
+      "id": "L-005",
+      "direction": "L",
+      "member": "m13",
+      "title": "Proposition R.31 strict positivity needs a nonempty selected index set",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1482,
+          "line_end": 1493,
+          "section": "Proposition R.31"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 1969,
+          "line_end": 1980,
+          "section": "Proposition R.31"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 34,
+          "section": "Proposition R.31"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 46,
+          "section": "Proposition R.31"
+        }
+      ],
+      "severity": "major",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Definition R.22 does not require J nonempty. For K=diag(2,5) and a small contour around 1, every other premise holds but J is empty; P_C=Z_C=0 and the displayed sum/positive-response trace is the empty sum 0, contradicting the stated strict >0 conclusion. The equality survives and nonempty J restores positivity for positive selected eigenvalues.",
+      "evidence": {
+        "summary": "Direction L exact empty-selection control is independently accepted by the judge. Candidate P1 now adds the nonempty-J clause as well as replacing the triangular-Jordan proof.",
+        "records": [
+          {
+            "summary": "Exact K=diag(2,5), empty-contour selection and candidate nonempty-J controls; coordinator rerun was byte-identical.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate-checks.out"
+          },
+          {
+            "summary": "Candidate P1 adds the J-nonempty strict-positivity clause and basis-free proof.",
+            "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md"
+          },
+          {
+            "summary": "D independently incorporates the same empty-selection control after judge correction; its revised suite is 47/47 with three negative controls.",
+            "path": ".ultramath/smxz9bl8j/m5/checks.out"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m13/candidate_patches.md",
+        "summary": "State strict positivity only when J is nonempty (with positive selected eigenvalues); keep the zero/empty-selection equality unchanged and use the basis-free P1 proof.",
+        "applies_to": [
+          {
+            "artifact": "expanded_md",
+            "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+          },
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "The candidate is unintegrated and no central manuscript/PDF was rebuilt.",
+        "This is a literal strict-inequality counterexample, separate from the Jordan-form dependency L-002; it does not refute the displayed trace equality."
+      ],
+      "related": [
+        "L-002"
+      ]
+    },
+    {
+      "id": "C-002",
+      "direction": "C",
+      "member": "m8",
+      "title": "Direct-sum record additivity requires full-spectrum or compatible selections",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 4807,
+          "section": "Appendix A.4"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 4320,
+          "section": "Appendix A.4"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 84,
+          "line_end": 87,
+          "section": "Part 0 forward signpost"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 102,
+          "section": "Appendix A.4"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 90,
+          "section": "Appendix A.4"
+        }
+      ],
+      "severity": "major",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Arbitrary independently selected clusters are not additive: H1=diag(1,2) selects 1 and H2=diag(3,4) selects 3, giving sums N=2,Z=log3, while an admissible selection of 4 in H1⊕H2 gives N=1,Z=log4. Full-spectrum or union-compatible direct-sum selections remain additive; simplified also overattributes general direct sums to Theorem 4.5.",
+      "evidence": {
+        "summary": "Direction C check 60 evaluates the incompatible selections and check 59 confirms full-spectrum additivity. The candidate adds the compatible-contour/branch qualifier and changes the simplified signpost to unit-block/scaling identities.",
+        "records": [
+          {
+            "summary": "61/61 mathematical checks including full-versus-incompatible direct-sum selections.",
+            "path": ".ultramath/smxz9bl8j/m8/audit_partI.out",
+            "sha256": "b36bb64aad8f002cb67b815da6d254d136bdcd4fa3ea600950ed3ab8ad97a76e"
+          },
+          {
+            "summary": "Candidate Appendix A.4 scope guard and simplified unit-block attribution repair.",
+            "path": ".ultramath/smxz9bl8j/m8/candidate-fixes.patch",
+            "sha256": "c654877ace689a02928dbac702a515ba9e8e741298d3da8acbe853337cb0306c"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m8/candidate-fixes.patch",
+        "summary": "Qualify additivity to full-spectrum records or a direct-sum contour/branch selecting precisely the union of compatible summand clusters; print the eigenvalue-union reason and change the simplified signpost to unit-block/scaling.",
+        "applies_to": [
+          {
+            "artifact": "expanded_md",
+            "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+          },
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "The narrower full-spectrum/unit-block claims and no-automatic-area-law conclusion survive.",
+        "Candidate patches generated outputs only and must be transferred to durable generator inputs; B-002s general display must not be integrated without this guard."
+      ],
+      "related": [
+        "B-002"
+      ]
+    },
+    {
+      "id": "C-003",
+      "direction": "C",
+      "member": "m8",
+      "title": "Expanded roadmap uses ten stale theorem numbers for actual Part I targets",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 131,
+          "line_end": 205,
+          "section": "Part 0 roadmap"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 6,
+          "section": "Part 0 roadmap begins"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 628,
+          "line_end": 630,
+          "section": "Gap 2 local numbering"
+        }
+      ],
+      "severity": "minor",
+      "kind": "structure",
+      "status": "resolved-by-candidate",
+      "claim": "Ten expanded roadmap labels (Definition 1.1, Theorem 1.2/1.3, nilpotent Lemma 1.4, Theorems 2.1/2.2/2.3, Counterexample 2.4, Theorem 3.1 and Corollary 3.2) do not identify the actual Part I declarations; a following cross-reference to Theorem 2.3 is also stale. Simplified removes this fragment-local roadmap and its forward references resolve.",
+      "evidence": {
+        "summary": "Direction C fresh source/PDF alignment maps every stale label to its actual target, and the candidate qualifies all ten plus the following reference.",
+        "records": [
+          {
+            "summary": "Scoped navigation and source/PDF checks; two initial harness failures retained.",
+            "path": ".ultramath/smxz9bl8j/m8/checks.out",
+            "sha256": "9edfe0a0d55cb8b5332748182c11315a8e1c1ab7f6786eef32201a186566e7eb"
+          },
+          {
+            "summary": "Exact roadmap/body source and PDF target map.",
+            "path": ".ultramath/smxz9bl8j/m8/navigation-map.json"
+          },
+          {
+            "summary": "Candidate stale-roadmap target corrections.",
+            "path": ".ultramath/smxz9bl8j/m8/candidate-fixes.patch",
+            "sha256": "c654877ace689a02928dbac702a515ba9e8e741298d3da8acbe853337cb0306c"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m8/candidate-fixes.patch",
+        "summary": "Replace the ten expanded roadmap labels with their actual Part I targets (or explicitly declare them fragment-local nonreferences) and fix the following Theorem 2.3 sentence.",
+        "applies_to": [
+          {
+            "artifact": "expanded_md",
+            "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+          },
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          }
+        ]
+      },
+      "limitations": [
+        "Expanded-only navigation/assembly defect; no body theorem substitution.",
+        "Candidate output/source patch is unapplied and needs normal generator-source integration."
+      ],
+      "related": [
+        "O-004"
+      ]
+    },
+    {
+      "id": "H-002",
+      "direction": "H",
+      "member": "m1",
+      "title": "Late integration supplements are absent from local proved-result recaps",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 563,
+          "section": "Part I proved recap"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1730,
+          "line_end": 1739,
+          "section": "R.9 proved recap"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 276,
+          "section": "Lemma 1.5A supplement"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1335,
+          "section": "Proposition R.26A supplement"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1696,
+          "line_end": 1724,
+          "section": "Propositions R.37-R.38 supplements"
+        },
+        {
+          "path": "results/zero-citation/build_single_paper.py",
+          "line_start": 350,
+          "line_end": 363,
+          "section": "Supplement insertion"
+        }
+      ],
+      "severity": "minor",
+      "kind": "coverage",
+      "status": "resolved-by-candidate",
+      "claim": "Lemma 1.5A, R.26A, R.37-R.38, 4.12A and Theorem 0.1A body proofs are inserted immediately before recaps, but those recaps omit them. This is documentary incompleteness rather than missing body proofs.",
+      "evidence": {
+        "summary": "Direction H scans all five integration supplements and local recaps, identifying exactly which statements need small additions in D1-D5 sources.",
+        "records": [
+          {
+            "summary": "Consolidated ledger/source scan and final successful rerun status.",
+            "path": ".ultramath/smxz9bl8j/m1/checks.out",
+            "sha256": "ea9809e38ebdf8416bf22a9b2c58af2174e70e038cd8c2001477eab9247c901c"
+          },
+          {
+            "summary": "H3 candidate itemized source additions for all five late supplements.",
+            "path": ".ultramath/smxz9bl8j/m1/candidate-fixes.md",
+            "sha256": "826a6802d11b5dccd77b6a9bc440df7fd21d162b66387f8b5e27bd1ac1b6913e"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m1/candidate-fixes.md",
+        "summary": "Add the five named supplements to their respective D1-D5 proved-result recaps without changing body proofs.",
+        "applies_to": [
+          {
+            "artifact": "expanded_md",
+            "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+          },
+          {
+            "artifact": "simplified_md",
+            "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+          }
+        ]
+      },
+      "limitations": [
+        "Documentation/navigation only; no mathematical proof gap is inferred from a missing recap entry.",
+        "Candidate source edits are unapplied and require dual regeneration."
+      ]
+    },
+    {
+      "id": "H-003",
+      "direction": "H",
+      "member": "m1",
+      "title": "Response-implementation premises are absent from the global and local registers",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1696,
+          "line_end": 1724,
+          "section": "Proposition R.38 stipulated retained/hidden dynamics"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1746,
+          "section": "R.9 operational calibrated-probe premise"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 2183,
+          "line_end": 2211,
+          "section": "Proposition R.38"
+        },
+        {
+          "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+          "line_start": 590,
+          "section": "Global modelling register region"
+        }
+      ],
+      "severity": "minor",
+      "kind": "coverage",
+      "status": "resolved-by-candidate",
+      "claim": "R.38 stipulates exact finite retained/hidden model equations and R.9 requires realizable calibrated probes for operational tomography, but neither premise appears in the global modelling register or R.9 assumptions recap. The algebraic identities do not secretly depend on physical realization.",
+      "evidence": {
+        "summary": "Direction H independently checks the local statements and proposes one RESPONSE-IMPLEMENTATION entry plus numbering-compatible generator handling that preserves simplified DRIVE removal.",
+        "records": [
+          {
+            "summary": "Frozen ledger scan and premise-coverage checks.",
+            "path": ".ultramath/smxz9bl8j/m1/checks.out",
+            "sha256": "ea9809e38ebdf8416bf22a9b2c58af2174e70e038cd8c2001477eab9247c901c"
+          },
+          {
+            "summary": "H4 RESPONSE-IMPLEMENTATION text and D1/D3/generator numbering instructions.",
+            "path": ".ultramath/smxz9bl8j/m1/candidate-fixes.md",
+            "sha256": "826a6802d11b5dccd77b6a9bc440df7fd21d162b66387f8b5e27bd1ac1b6913e"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m1/candidate-fixes.md",
+        "summary": "Register calibrated-probe access and stipulated memory equations in D1 and D3; renumber expanded DRIVE/DATA and update the simplified DRIVE-removal replacement together.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          },
+          {
+            "artifact": "zero_generator",
+            "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+          }
+        ]
+      },
+      "limitations": [
+        "Ledger completeness only; local physical conditionality is already honest.",
+        "Candidate requires coordinated D1/D3/generator edits, not output-only renumbering."
+      ]
+    },
+    {
+      "id": "H-004",
+      "direction": "H",
+      "member": "m1",
+      "title": "Screen comparison and scale-conversion labels need reader-facing qualification",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/screen_check.py",
+          "line_start": 29,
+          "line_end": 45
+        },
+        {
+          "path": "results/zero-citation/screen_check.py",
+          "line_start": 53,
+          "line_end": 61
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 4336,
+          "line_end": 4368,
+          "section": "Appendix B"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 4823,
+          "line_end": 4855,
+          "section": "Appendix B"
+        }
+      ],
+      "severity": "minor",
+      "kind": "provenance",
+      "status": "resolved-by-candidate",
+      "claim": "The screen script prints an undefined-in-manuscript RAR comparison and says Exact constants although it uses a separately stipulated comparison function, physical a0 input and truncated printed hbar. The linked S8 ledger has the correct conditional labels, but Appendix B should say them reader-facing.",
+      "evidence": {
+        "summary": "Direction H verifies no numerical discrepancy and proposes two generator VERIFICATION sentences rather than editing the self-hashing script and cascading script/output/runner hashes.",
+        "records": [
+          {
+            "summary": "Computational-label and quarantine-aware numerical scan.",
+            "path": ".ultramath/smxz9bl8j/m1/checks.out",
+            "sha256": "ea9809e38ebdf8416bf22a9b2c58af2174e70e038cd8c2001477eab9247c901c"
+          },
+          {
+            "summary": "H2 candidate conditional R(X) and scale-conversion paragraph.",
+            "path": ".ultramath/smxz9bl8j/m1/candidate-fixes.md",
+            "sha256": "826a6802d11b5dccd77b6a9bc440df7fd21d162b66387f8b5e27bd1ac1b6913e"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m1/candidate-fixes.md",
+        "summary": "In shared Appendix B generator text define R(X)=X/(1-e^-sqrt(X)) as a stipulated function comparison and label a0/hbar conversions conditional numerical substitutions, not exact predictions.",
+        "applies_to": [
+          {
+            "artifact": "zero_generator",
+            "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+          }
+        ]
+      },
+      "limitations": [
+        "Evidence-label clarification only; no numerical value changes or observational validation.",
+        "Do not edit the self-hashing script merely for labels without cascading all pinned hashes."
+      ]
+    },
+    {
+      "id": "H-005",
+      "direction": "H",
+      "member": "m1",
+      "title": "Standalone manuscripts are not standalone computational bundles",
+      "targets": [
+        {
+          "artifact": "expanded_manifest",
+          "sha256": "9fad7454fd48f0209792cadc4d22c4259d4aefd8cd020300450e32d65c6ba7bb"
+        },
+        {
+          "artifact": "simplified_manifest",
+          "sha256": "24e3776554416d1250c5dc0a07d71efc4dd7ef9f143870f3f801ae703896e378"
+        },
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-manifest.json",
+          "line_start": 1,
+          "line_end": 17
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded-manifest.json",
+          "line_start": 1,
+          "line_end": 17
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 4336,
+          "line_end": 4368,
+          "section": "Appendix B reproduction commands"
+        }
+      ],
+      "severity": "limitation",
+      "kind": "build",
+      "status": "confirmed",
+      "claim": "Build manifests list the eight section sources and integration supplement, not the S8 runner/checklist, D8 script or stored outputs. Those verification artifacts exist in the repository and rerun successfully, but a lone PDF/Markdown is not a self-contained computational distribution.",
+      "evidence": {
+        "summary": "Direction H canonical runner produced 14/14 S8 scripts and exact D8 output while the manifest inventory confirms the separate distribution scope.",
+        "records": [
+          {
+            "summary": "S8/D8 exact rerun and central identity/ledger checks.",
+            "path": ".ultramath/smxz9bl8j/m1/checks.out",
+            "sha256": "ea9809e38ebdf8416bf22a9b2c58af2174e70e038cd8c2001477eab9247c901c"
+          },
+          {
+            "summary": "14/14 S8 scripts and all pinned script/output hashes accepted.",
+            "path": ".ultramath/smxz9bl8j/m1/check-artifacts/s8-checks.out"
+          }
+        ]
+      },
+      "minimal_patch": null,
+      "limitations": [
+        "The build manifest was not necessarily intended as a verification bundle manifest; this is distribution scope, not a failed reproduction.",
+        "Use repository verification artifacts or a separately frozen bundle; hashes alone are not theorem or physics certificates."
+      ]
+    },
+    {
+      "id": "E-001",
+      "direction": "E",
+      "member": "m12",
+      "title": "Corollary 4.4.1 lacks an integrability premise for its displayed arc-length integral",
+      "targets": [
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "d4_source",
+          "sha256": "d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/D4-stress-baselines-paper_part.md",
+          "line_start": 198,
+          "line_end": 212,
+          "section": "Corollary 4.4.1"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 2443,
+          "line_end": 2456,
+          "section": "Corollary 4.4.1"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 1956,
+          "line_end": 1969,
+          "section": "Corollary 4.4.1"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 55,
+          "section": "Corollary 4.4.1"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 43,
+          "section": "Corollary 4.4.1"
+        }
+      ],
+      "severity": "major",
+      "kind": "mathematics",
+      "status": "resolved-by-candidate",
+      "claim": "Lemma 4.3 supplies pointwise finite-order asymptotics but not measurability/integrability, so the corollary integral need not exist. A nonmeasurable-set construction satisfies lambda(t)=t²+o(|t|²) while sqrt(lambda) is nonmeasurable on every (-d,0). Adding local Lebesgue integrability restores the displayed asymptotic without changing exponent or downstream algebra.",
+      "evidence": {
+        "summary": "Direction E gives the explicit nonmeasurable counterexample and error bound after adding integrability; its one-paragraph D4 patch dry-runs and changes exactly one paragraph on an own copy. The broader deterministic suite passes 3088/3088.",
+        "records": [
+          {
+            "summary": "Explicit nonmeasurable integrability counterexample and nearby false controls.",
+            "path": ".ultramath/smxz9bl8j/m12/COUNTEREXAMPLES.md"
+          },
+          {
+            "summary": "Minimal one-paragraph D4 integrability patch.",
+            "path": ".ultramath/smxz9bl8j/m12/candidate-integrability.patch",
+            "sha256": "1b2dcec5f7b6f16a471b6375f56556ee49bde919b09745e15b170c4a77272e24"
+          },
+          {
+            "summary": "Patch dry-run/application and exactly-one-paragraph validation.",
+            "path": ".ultramath/smxz9bl8j/m12/patch-validation.out",
+            "sha256": "4583b97e4e754405c41bcf09524e2db0c8c335676b22fce8d6845bc5453ede56"
+          },
+          {
+            "summary": "3088/3088 assertions with retained development failures.",
+            "path": ".ultramath/smxz9bl8j/m12/checks.out",
+            "sha256": "cbee99e60757ff2625ff34bc9eeee7a26f3f0391b929164aef36999de502456e"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m12/candidate-integrability.patch",
+        "summary": "Assume sqrt(lambda) is Lebesgue integrable on [-d0,0] for some d0>0 and define L(d) for 0<d≤d0; retain the rest of the corollary.",
+        "applies_to": [
+          {
+            "artifact": "d4_source",
+            "sha256": "d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec"
+          }
+        ]
+      },
+      "limitations": [
+        "Local well-definedness/rigour defect, not a wrong exponent or fatal regional/offset/entropy result.",
+        "Candidate is not integrated or rebuilt; no central file or PDF changed."
+      ],
+      "related": [
+        "O-001"
+      ]
+    },
+    {
+      "id": "M-001",
+      "direction": "M",
+      "member": "m2",
+      "title": "Expanded page 19 has a real right-margin numerical-threshold overflow",
+      "targets": [
+        {
+          "artifact": "expanded_pdf",
+          "sha256": "8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908"
+        },
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "d1_source",
+          "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 19,
+          "section": "Gap 4"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 638,
+          "section": "Gap 4"
+        },
+        {
+          "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+          "line_start": 624,
+          "section": "Gap 4"
+        }
+      ],
+      "severity": "minor",
+      "kind": "visual",
+      "status": "resolved-by-candidate",
+      "claim": "Expanded p19 reaches xMax=554.99473 pt, 14.99473 pt beyond the nominal text edge (540 pt), at the fixed-probe threshold. It is not physically clipped; right ink clearance remains positive. Simplified omits this front passage.",
+      "evidence": {
+        "summary": "M all-page positioned-glyph/raster review and N independent XeLaTeX/Ghostscript/raster review confirm the same line. M variant-D source patch and N hard-break alternative each remove the overflow without changing page count.",
+        "records": [
+          {
+            "summary": "36 expected outcomes, zero unexpected failures; all-page expanded geometry and targeted crop checks.",
+            "path": ".ultramath/smxz9bl8j/m2/checks.out",
+            "sha256": "e8043c8e0409d4511135f275713af535fb89548e4628a901d90be0329be4b049"
+          },
+          {
+            "summary": "Independent simplified/expanded all-page layout and rebuild checks.",
+            "path": ".ultramath/smxz9bl8j/m15/checks.out",
+            "sha256": "056bd06af6845de0dd4c46fc8774e08dc53342414e55200f347ed44211781c9f"
+          },
+          {
+            "summary": "Recommended D1/generator variant-D layout source patch.",
+            "path": ".ultramath/smxz9bl8j/m2/candidate/layout-source.patch",
+            "sha256": "58197bb0363981961b9bedd2a7b076fdbc5c2ce80964ae32a2b4a1c1f1202ca9"
+          },
+          {
+            "summary": "Alternative hard-break candidate: zero Overfull, unchanged page counts, only intended pages change.",
+            "path": ".ultramath/smxz9bl8j/m15/evidence/candidate-checks.out",
+            "sha256": "6ab54ee653a1410e7a41fb3aaa10d08a3cf51cc4d2ec01dd740e84a57e4c2742"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m2/candidate/layout-source.patch",
+        "summary": "Split the D1 Do-not-promote sentence before the long threshold math to permit a safe line break; coordinator should choose this integrated variant or N hard-break alternative, not stack both.",
+        "applies_to": [
+          {
+            "artifact": "d1_source",
+            "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521"
+          }
+        ]
+      },
+      "limitations": [
+        "Presentation only; no glyphs missing and no mathematical content change.",
+        "Candidate PDFs/hashes are member-local and not promoted frozen identities; original remains unmodified."
+      ],
+      "related": [
+        "M-002"
+      ]
+    },
+    {
+      "id": "M-002",
+      "direction": "M",
+      "member": "m2",
+      "title": "Shared Appendix B filename produces right-margin overflow on expanded p103 and simplified p91",
+      "targets": [
+        {
+          "artifact": "expanded_pdf",
+          "sha256": "8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908"
+        },
+        {
+          "artifact": "simplified_pdf",
+          "sha256": "fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50"
+        },
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": "results/zero-citation/single-paper-expanded.pdf",
+          "page": 103,
+          "section": "Appendix B"
+        },
+        {
+          "path": "results/zero-citation/single-paper.pdf",
+          "page": 91,
+          "section": "Appendix B"
+        },
+        {
+          "path": "results/zero-citation/single-paper-expanded.md",
+          "line_start": 4836,
+          "line_end": 4837,
+          "section": "Appendix B"
+        },
+        {
+          "path": "results/zero-citation/single-paper.md",
+          "line_start": 4349,
+          "line_end": 4350,
+          "section": "Appendix B"
+        },
+        {
+          "path": "results/zero-citation/build_single_paper.py",
+          "line_start": 326,
+          "line_end": 327,
+          "section": "VERIFICATION"
+        }
+      ],
+      "severity": "minor",
+      "kind": "visual",
+      "status": "resolved-by-candidate",
+      "claim": "The S8 ledger filename line reaches xMax=591.34873 pt, 51.34873 pt beyond the nominal text edge, on expanded p103 and simplified p91. XeLaTeX reports 49.4063 pt Overfull; physical glyphs are not clipped, but remaining margin is narrow and layout is not clean.",
+      "evidence": {
+        "summary": "M and N independently reproduce the same coordinates and TeX warning, render every page, and validate alternative source repairs. M variant-D leaves only expanded pp19/103 and simplified p91 changed; N hard-break patch yields zero Overfull and unchanged page counts.",
+        "records": [
+          {
+            "summary": "All-page expanded layout plus targeted simplified p91 and candidate validation.",
+            "path": ".ultramath/smxz9bl8j/m2/checks.out",
+            "sha256": "e8043c8e0409d4511135f275713af535fb89548e4628a901d90be0329be4b049"
+          },
+          {
+            "summary": "All-page simplified/expanded independent confirmation.",
+            "path": ".ultramath/smxz9bl8j/m15/checks.out",
+            "sha256": "056bd06af6845de0dd4c46fc8774e08dc53342414e55200f347ed44211781c9f"
+          },
+          {
+            "summary": "Generator paragraph-split repair combined with D1 p19 repair.",
+            "path": ".ultramath/smxz9bl8j/m2/candidate/layout-source.patch",
+            "sha256": "58197bb0363981961b9bedd2a7b076fdbc5c2ce80964ae32a2b4a1c1f1202ca9"
+          },
+          {
+            "summary": "Alternative generator hard-break candidate with zero Overfull.",
+            "path": ".ultramath/smxz9bl8j/m15/evidence/candidate-checks.out",
+            "sha256": "6ab54ee653a1410e7a41fb3aaa10d08a3cf51cc4d2ec01dd740e84a57e4c2742"
+          }
+        ]
+      },
+      "minimal_patch": {
+        "path": ".ultramath/smxz9bl8j/m2/candidate/layout-source.patch",
+        "summary": "End the generator runner sentence after S8-verify-all.sh and place the ledger filename in a separate paragraph; alternatively use N two-space hard break. Select one coordinated source patch.",
+        "applies_to": [
+          {
+            "artifact": "zero_generator",
+            "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+          }
+        ]
+      },
+      "limitations": [
+        "Presentation only; no missing text, physical clipping or verification-command change.",
+        "Candidate binaries are local, PDF timestamps/subset prefixes prevent a binary-determinism claim, and central PDFs were not changed."
+      ],
+      "related": [
+        "M-001"
+      ]
+    },
+    {
+      "id": "M-003",
+      "direction": "M",
+      "member": "m2",
+      "title": "M/N empirically recover an exact visual zero-citation PDF recipe despite no checked-in primary recipe",
+      "targets": [
+        {
+          "artifact": "expanded_pdf",
+          "sha256": "8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908"
+        },
+        {
+          "artifact": "simplified_pdf",
+          "sha256": "fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50"
+        },
+        {
+          "artifact": "expanded_md",
+          "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256"
+        },
+        {
+          "artifact": "simplified_md",
+          "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef"
+        },
+        {
+          "artifact": "zero_generator",
+          "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9"
+        }
+      ],
+      "locations": [
+        {
+          "path": ".ultramath/smxz9bl8j/m2/REPORT.md",
+          "section": "5. Independent build reproduction"
+        },
+        {
+          "path": ".ultramath/smxz9bl8j/m15/REPORT.md",
+          "section": "2. Independent method"
+        }
+      ],
+      "severity": "info",
+      "kind": "build",
+      "status": "confirmed",
+      "claim": "Pandoc/XeLaTeX with --toc, 1in geometry, 11pt and colorlinks rebuilds expanded/simplified with unchanged 103/91 pages, byte-identical extracted text and zero different RGB pixels on every page. M also verifies toc-depth=3 and identical positioned-line count. This narrows A-003: the recipe was not checked in, but exact visual reproduction is now independently available; binary PDF timestamps/font prefixes are not stable.",
+      "evidence": {
+        "summary": "M original expanded rebuild is pixel-identical on all 103 pages; N independently reproduces both all-page sets and reports zero different RGB pixels. Default 10pt geometry was rejected as a mismatch.",
+        "records": [
+          {
+            "summary": "Empirical original/candidate build and all-page validation.",
+            "path": ".ultramath/smxz9bl8j/m2/checks.out",
+            "sha256": "e8043c8e0409d4511135f275713af535fb89548e4628a901d90be0329be4b049"
+          },
+          {
+            "summary": "Independent dual visual-rebuild evidence.",
+            "path": ".ultramath/smxz9bl8j/m15/checks.out",
+            "sha256": "056bd06af6845de0dd4c46fc8774e08dc53342414e55200f347ed44211781c9f"
+          },
+          {
+            "summary": "Rejected default-10pt 90-page geometry control.",
+            "path": ".ultramath/smxz9bl8j/m2/candidate/rebuild-original-10pt-geometry-failure.log"
+          }
+        ]
+      },
+      "minimal_patch": null,
+      "limitations": [
+        "This does not recover an E8 HTML/PDF recipe or place the zero-citation recipe into primary records.",
+        "Visual/text/raster identity is not binary PDF determinism, mathematical correctness or accessibility certification."
+      ],
+      "related": [
+        "A-003"
+      ]
+    }
+  ]
+}

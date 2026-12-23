@@ -1,0 +1,10 @@
+PASS statement-table proved rows :: ['R4', 'R8', 'R9', 'R21', 'R37']
+PASS top summary names five statement-level results
+PASS 33/38 unformalized boundary retained
+PASS R13 final status remains partial
+PASS local 4.35.0 versus pin 4.33.0 distinction retained
+PASS line 115 current Lean narrative :: old_count=0 replacement_count=1; old='The three credited statement-level results are R8, R9 and R21.'
+PASS line 162 external-axiom narrative :: old_count=0 replacement_count=1; old='No external Lean axiom is declared** for the three credited results,'
+PASS line 208 external-dependency narrative :: old_count=0 replacement_count=1; old='the three formal results use no E axiom,'
+REVIEW_CONSISTENCY_SUMMARY file=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/reproductions/gravity-ledger-edition-8/REPORT.md checks=8 passed=8 failed=0
+REVIEW_CONSISTENCY_STATUS PASS (targeted narrative checks only)

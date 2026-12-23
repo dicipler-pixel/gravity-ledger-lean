@@ -1,0 +1,247 @@
+{
+  "description": "m7 closeout decision template. Pending is not a pass. Change a row only after checking its member report and independent evidence.",
+  "formal_partial": {
+    "R13": {
+      "axiom_report": ".ultramath/smxz023i9/m13/R13Audit.out",
+      "blockers": [
+        "closed-contour Cauchy",
+        "C^r",
+        "full-trace equivalence",
+        "infinite-dimensional"
+      ],
+      "declarations": 41,
+      "evidence": ".ultramath/smxz023i9/m13/checks.out",
+      "member_directory": ".ultramath/smxz023i9/m13",
+      "modules": [
+        "R13Rank.lean",
+        "R13Contour.lean",
+        "R13FiniteContour.lean",
+        "R13Count.lean",
+        "R13Derivative.lean",
+        "R13ScopeControls.lean"
+      ]
+    }
+  },
+  "formal_statement_level": {
+    "R21": {
+      "declarations": [
+        "GravityReview.spectralGradientGram_posSemidef"
+      ],
+      "module": "reproductions/gravity-ledger-edition-8/lean/Paper/Gram.lean"
+    },
+    "R37": {
+      "additional_modules": [
+        "R37Sharp.lean"
+      ],
+      "declarations": [
+        "GravityReview.kept_population_speed_limit_forward_frobenius",
+        "GravityReview.twoLevel_speed_limit_saturated"
+      ],
+      "independent_audit": "reproductions/gravity-ledger-edition-8/open-parts-r37-independent-audit.json",
+      "module": "R37.lean"
+    },
+    "R4": {
+      "declarations": [
+        "Gravity.hermitian_round_trip"
+      ],
+      "independent_audit": ".ultramath/smxz023i9/m7/.scratch/rerun_m3/observed.json",
+      "module": ".ultramath/smxz023i9/m3/GravityRoundTrip.lean"
+    },
+    "R8": {
+      "declarations": [
+        "GravityOverlap.overlap_quadratic_limit"
+      ],
+      "module": "GravityOverlap.lean"
+    },
+    "R9": {
+      "declarations": [
+        "GravityOverlap.negative_direction_exceeds_cap",
+        "GravityOverlap.local_cap_requires_nonnegative"
+      ],
+      "module": "GravityOverlap.lean"
+    }
+  },
+  "issues": {
+    "M12-01": {
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "M1": {
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "L-01": {
+      "evidence": [
+        ".ultramath/smxz023i9/m4/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m4/observed.json"
+      ],
+      "outcome": "repaired"
+    },
+    "I-M9-01": {
+      "evidence": [
+        ".ultramath/smxz023i9/m11/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m11/check_results.json"
+      ],
+      "outcome": "repaired"
+    },
+    "I-M9-02": {
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I-01": {
+      "evidence": [
+        ".ultramath/smxz023i9/m11/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m11/check_results.json"
+      ],
+      "outcome": "repaired"
+    },
+    "I-02/M2-I2": {
+      "evidence": [
+        ".ultramath/smxz023i9/m15/checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m15/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I-04/I-M10-01": {
+      "evidence": [
+        ".ultramath/smxz023i9/m2/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m2/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I-07": {
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I5": {
+      "evidence": [
+        ".ultramath/smxz023i9/m8/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I6": {
+      "evidence": [
+        ".ultramath/smxz023i9/m8/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I7": {
+      "evidence": [
+        ".ultramath/smxz023i9/m6/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m6/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I10": {
+      "evidence": [
+        ".ultramath/smxz023i9/m6/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m6/checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "M6-01/N1": {
+      "evidence": [
+        ".ultramath/smxz023i9/m9/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m9_checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m10/validation.out"
+      ],
+      "outcome": "repaired"
+    },
+    "M2-I1": {
+      "evidence": [
+        ".ultramath/smxz023i9/m12/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m12_checks.out"
+      ],
+      "outcome": "repaired"
+    },
+    "N2": {
+      "evidence": [
+        ".ultramath/smxz023i9/m12/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m12_checks.out"
+      ],
+      "outcome": "narrowed"
+    },
+    "N3": {
+      "evidence": [
+        ".ultramath/smxz023i9/m10/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m10/checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m10/validation.out"
+      ],
+      "outcome": "repaired"
+    },
+    "I-06": {
+      "evidence": [
+        ".ultramath/smxz023i9/m15/checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m15/checks.out"
+      ],
+      "outcome": "clarified"
+    },
+    "I-M10-02": {
+      "evidence": [
+        ".ultramath/smxz023i9/m2/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m2/checks.out"
+      ],
+      "outcome": "resolved"
+    },
+    "I8": {
+      "evidence": [
+        ".ultramath/smxz023i9/m8/evidence/reconciliation.json",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ],
+      "outcome": "resolved"
+    },
+    "I9": {
+      "evidence": [
+        ".ultramath/smxz023i9/m8/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ],
+      "outcome": "narrowed"
+    }
+  },
+  "n4": {
+    "independent_coverage": [
+      {
+        "evidence": ".ultramath/smxz023i9/m14/checks.out",
+        "name": "Appendix D independent reproduction",
+        "report_tokens": [
+          "238/248",
+          "149/149",
+          "23/23",
+          "0.999877989"
+        ]
+      },
+      {
+        "evidence": ".ultramath/smxz023i9/m16/checks.out",
+        "name": "external-neutrino printed-input arithmetic",
+        "report_tokens": [
+          "71/71",
+          "28/28",
+          "1.1102107016965947"
+        ]
+      }
+    ],
+    "missing": [
+      "roughly-120-point extended rotation search",
+      "raw GR trajectories/restart arrays",
+      "0.87",
+      "87-theorem"
+    ],
+    "outcome": "partial"
+  },
+  "numerical_evidence": [],
+  "schema": 1
+}

@@ -1,0 +1,27 @@
+m10 independent Part V audit; no original verification/scientific script executed
+python=3.12.14 numpy=2.5.3 sympy=1.14.0
+numeric tolerance: cut/link max error < 1e-10; trajectory excess <= 2e-8
+PASS frozen_hash_expanded | a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS frozen_hash_simplified | 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS frozen_hash_e8 | b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS expanded_simplified_Part_V_byte_identical_after_heading | characters=21341
+PASS Example_8.19_defect_in_both_frozen_sources | expanded=1 simplified=1; E8 does not contain Example 8.19
+PASS Part_0_lowercase_gamma_only_in_expanded | expanded=1 simplified=0
+PASS E8_has_the_three_core_neutrino_statements | Propositions 34=cut, 35=link, 36=kept-population bound
+PASS exact_cut_identity_chain | seven expressions equal a^2+b^2
+PASS exact_cut_zero_iff_eigenvector | C vanishes when residual a-I*b vanishes; symbolic E is not identically zero
+PASS exact_angular_orthonormality_recurrences_coefficients | c0^2=1/3 c1^2=4/15
+PASS exact_extended_link_sum_finite_four_state_model | imaginary diagonal cancels; only three links contribute
+PASS random_cut_identities_72_cases | max_error=1.598721e-14
+PASS random_link_identities_70_cases | max_error=1.421085e-14
+PASS exact_two_level_saturation_all_times | dot(A)^2-4*omega^2*A*(1-A)=0
+PASS nondegenerate_equality_conditions_are_sufficient | equality_error=2.220e-16 N-1=-2.220e-16
+PASS Example_8.16_exact_arithmetic | E_B=0 dotA(0)=-1 dotN(0)=-2; proposed 1<=0 fails
+PASS Example_8.17_exact_seven_values | values=[4, 0, 2, 0, 0, 0, 0]
+PASS Example_8.18_exact_exponential_and_sign | A=exp(2*pi/sqrt(3))>1, dotA=0, final RHS<0
+XFAIL Example_8.19_printed_vector_satisfies_stated_ODE | intentional failing control; Qu=0; residual_norm^2=4; printed path also has N=4*cos(t)**2, not unitary N=4
+PASS Example_8.19_one_character_QHu_repair | corrected residual=0; v(t)=(2cos(t),-2i*sin(t))^T
+PASS Example_8.19_scalar_counterexample_values_survive_repair | at pi/4: A=2 dotA=-4 dotA^2=16 RHS=-8
+PASS fresh_forward_trajectory_bounds_3_paths | samples=6003 strong_excess=0.000e+00 final_excess=0.000e+00 N-1_excess=2.220e-15 A-range_excess=0.000e+00 derivative_identity_error=0.000e+00
+SUMMARY passed=21 expected_failures=1 unexpected_failures=0
+AUDIT RESULT: core Part V identities/proofs pass these checks; Example 8.19 printed-vector defect reproduced; one-character QHu repair passes.

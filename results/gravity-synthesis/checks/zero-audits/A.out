@@ -1,0 +1,5 @@
+f(delta) = (1/2 - delta)*log(1 - 2*delta) + (delta + 1/2)*log(2*delta + 1)
+Taylor expansion: 2*delta**2 + O(delta**4)
+delta^2 = |y|/16, hence f(y) = |y|/8 + O(y^2).
+Therefore (f(y)-f(0))/y tends to +1/8 from the right and -1/8 from the left.
+PASS: the standing 'full-rank density-matrix path' wording alone does not imply f is differentiable.

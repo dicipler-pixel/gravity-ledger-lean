@@ -1,0 +1,14 @@
+file=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+bytes=205414 lines=4368
+declarations=173 tags=104 unique_tags=104
+duplicate_tags=
+missing_prefixed_named_targets=[]
+duplicate_declarations={('Premise', 'S1'): [2282, 3801]}
+citation_or_source_residue=[]
+targeted_stale_notation_and_references:
+87: Part III, with exact volume scaling in Example 4.8. These forward references
+94: **Proof.** Parts I–V use only their stated operator, contour, lattice, and real-analysis hypotheses. Part VI additionally postulates a Lorentzian manifold, a form-space curvature operator, an action, a measure, and a calibration. Part VII instead postulates screen, thermal, inertial, cutoff, and orbital laws. Those postulates are not among the conclusions of Parts I–V, and the two sets do not imply one another. The explicit moving wall in Part II only computes a two-parameter matrix family; it supplies neither set of physical premises. $\square$
+99: geometry and overlap); Part II (reciprocity, moving wall and source response);
+100: Part III (stress, baselines and regional records); Part IV (offset and relative
+597: # Part II — Reciprocity, moving wall, and source response
+1759: # Part III — Stress, scalar baselines, and logarithmic records

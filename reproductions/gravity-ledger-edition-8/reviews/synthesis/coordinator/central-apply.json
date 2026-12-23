@@ -1,0 +1,22 @@
+{
+  "changed_files": [
+    "D1-paper-skeleton-paper_part.md",
+    "D2-operators-tangent-paper_part.md",
+    "D3-reciprocity-wall-source-paper_part.md",
+    "D4-stress-baselines-paper_part.md",
+    "D5-offset-entropy-paper_part.md",
+    "D6-einstein-leading-paper_part.md",
+    "D7-screen-model-paper_part.md",
+    "D8-neutrino-cut-checks.out",
+    "D8-neutrino-cut-checks.py",
+    "D8-neutrino-cut-paper_part.md",
+    "build_single_paper.py",
+    "final-audit/G/referee_audit.py",
+    "integration-supplements.md",
+    "single-paper-expanded-manifest.json",
+    "single-paper-expanded.md",
+    "single-paper-manifest.json",
+    "single-paper.md"
+  ],
+  "count": 17
+}

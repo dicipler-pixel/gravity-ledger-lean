@@ -1,0 +1,199 @@
+=== ENVIRONMENT ===
+3.12.14 (main, Sep  2 2026, 23:27:36) [GCC 15.3.0]
+numpy 2.5.3
+sympy 1.14.0
+scipy 1.18.1
+mpmath 1.3.0
+
+=== FROZEN IDENTITIES ===
+a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.pdf
+8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.pdf
+99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/build_single_paper.py
+b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/e8.md
+1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/build_edition8.py
+
+PDF page counts and sizes:
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.pdf
+Pages:           103
+File size:       459565 bytes
+PDF version:     1.7
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.pdf
+Pages:           91
+File size:       407583 bytes
+PDF version:     1.7
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/Gravity_Paper_Edition_8.pdf
+Pages:           43
+File size:       779347 bytes
+PDF version:     1.7
+
+=== PRESERVED EXPECTED-FAILURE CHECK ===
+v1_exit=1 (expected 1: quarantined threshold was initially treated as promoted evidence)
+AssertionError: ('expanded', {'0.6271277514757786': [638]})
+Full failed log retained at /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/audit_ledger-initial-failure.out
+
+=== STRUCTURAL/PREMISE AUDIT ===
+FROZEN_IDENTITY: PASS expanded bytes=237359 lines=4855 sha256=a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+FROZEN_IDENTITY: PASS simplified bytes=205414 lines=4368 sha256=8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+FROZEN_IDENTITY: PASS E8 bytes=167340 lines=1316 sha256=b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+APPENDICES_A_B_IDENTICAL: PASS
+  shared_appendix_tail_sha256=a2510f22e30471f9feb0398bff5daf50c862aa61120dfd85a119e7466f1d52c1
+DRIVE_DISPOSITION: PASS
+  expanded DRIVE register lines=[617]; Gap3 lines=[632]
+  simplified omission lines=[155]
+  E8 operational formula lines=[1183]
+  no operational proof exists in either zero-citation manuscript
+BODY_ALIGNMENT: PASS 4200 lines each; one deliberate replacement
+  expanded absolute line=983; simplified absolute line=496; simplified removes duplicate Lemma0.1 reference
+FINDING MASTER_A_SCALE: R.26A's scale corollary is absent from simplified master proved-result list
+FINDING MASTER_C_MEMORY: no explicit memory entry
+FINDING MASTER_C_PROBE: no explicit calibrated probe entry
+  stipulated memory model lines=[1701]
+  operational calibrated-probe premise lines=[1746]
+FINDING PART_I_RECAP missing=['1.5A', 'nilpotent']
+FINDING PART_II_RECAP missing=['R.26A', 'R.37', 'R.38']
+FINDING PART_III_RECAP missing=['4.12A', 'phase']
+FINDING PART_IV_RECAP missing=['0.1A', 'Schur']
+FINDING R26A_EXPANDED: transported branch formula and standalone inverse scope absent
+  proposition lines=[1822]; K^-1 proof lines=[1834]
+FINDING R26A_SIMPLIFIED: transported branch formula and standalone inverse scope absent
+  proposition lines=[1335]; K^-1 proof lines=[1347]
+  expanded front Lemma0.3 scale lines=[112]
+  repaired E8 transported-branch lines=[841]
+  repaired E8 explicit-inverse lines=[854]
+LEGACY_UNSUPPORTED_NUMERICS_EXPANDED: PASS unpromoted_hits=0 quarantined_hits=[('0.6271277514757786', 638)]
+LEGACY_UNSUPPORTED_NUMERICS_SIMPLIFIED: PASS unpromoted_hits=0 quarantined_hits=[]
+FINDING SCREEN_COMPARISON_LABEL: RAR appears only in script/output; manuscript does not define the stipulated comparison
+  code defines R=X/(1-exp(-sqrt(X))); S8 ledger labels it separately stipulated and not data
+FINDING SCREEN_SCALE_COMMENT: legacy script comment says Exact constants despite stipulated a0 and truncated hbar
+  Appendix B already says physical inputs/unit conversions remain inputs; S8 checklist supplies the correct qualification
+  minimal non-cascading repair: clarify both points in Appendix B rather than changing self-hashing pinned script
+DECIMAL_REVIEW_EXPANDED: candidate_lines=[624, 638, 3712, 3713, 3716]; scientific_or_percent_hits=0
+  candidates manually classified as cross-references, assembly quarantine, or software versions; no retained numerical result
+DECIMAL_REVIEW_SIMPLIFIED: candidate_lines=[85, 3225, 3226, 3229]; scientific_or_percent_hits=0
+  candidates manually classified as cross-references, assembly quarantine, or software versions; no retained numerical result
+APPENDIX_B_DEPENDENCY: PRESENT S8-verify-all.sh in_build_manifest=False sha256=8e1e185894d26d8344f22c25b5bfe5581e4877b844fb17fe6bf1365b39051763
+APPENDIX_B_DEPENDENCY: PRESENT S8-verification-checklist-simplify.md in_build_manifest=False sha256=ecd99795a95d8e6aade4db18cc8055031518560c029394b937cf4b1825ad9077
+APPENDIX_B_DEPENDENCY: PRESENT D8-neutrino-cut-checks.py in_build_manifest=False sha256=afa235d906b15865039572b670b2155738b4d7d53d78c9f344aef83c27ec7d8f
+APPENDIX_B_DEPENDENCY: PRESENT D8-neutrino-cut-checks.out in_build_manifest=False sha256=c360c14c8e0c7a257e659ad56cc19365909643669893f1334c7bcdf0b807566c
+STANDALONE_COMPUTATION_BUNDLE: LIMITATION PDF/Markdown alone does not include Appendix-B dependencies
+AUDIT_COMPLETE_WITH_DOCUMENTED_FINDINGS
+
+=== R.26A EXACT CONTROLS ===
+BRANCH_CONTROL: PASS
+  original: K=-1, alpha=2, L(-1)=i*pi
+  independently valid scaled branch: L_tilde(-2)=log(2)-i*pi
+  Z_scaled-Z_original-k*log(alpha) = 0-6.2831853071795862i
+  frozen target: -2*pi*i; abs tolerance 1e-14
+TRANSPORTED_BRANCH_REPAIR: PASS
+  transported-branch residual = 0j
+SINGULAR_CONTROL: PASS
+  K=diag(1,0), lambda=1, mu=0, B=diag(2,3); det(K)=0
+  dZ_C(K+tB)|_0 = 2
+  dZ_alphaC(alpha*K+tB)|_0 = 1
+  scaling identity holds by direct substitution, but printed K^{-1} proof is undefined
+ALL R.26A DIAGNOSTIC CONTROLS PASSED
+
+=== E8 OPERATIONAL EXACT ALGEBRA ===
+QUASIENERGY_ALGEBRA: PASS
+  second-order c = A*B/4 * (1/(Delta-omega)+1/(Delta+omega))
+  implicit-characteristic-polynomial residual at eps^2: 0
+  scope: exact three-state Sambe algebra, not full Floquet convergence
+CONJUGATE_ARM_ALGEBRA: PASS
+  |A+C|^2-|A-C|^2 = 4 Re(exp(-i*phi)*A*B)
+  = 4*|Delta|^2*Re(exp(i*(arg(Delta^2)-phi))*Q)
+  phase choice phi=arg(Delta^2) selects Re(Q)
+ALL OPERATIONAL ALGEBRA CONTROLS PASSED
+
+=== FRESH PDF TEXT AND PAGE MAP ===
+All three fresh text extractions match their stored text byte-for-byte.
+PDF_TEXT /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/simplified-current.txt pages=91
+  Lemma 1.5A: [10]
+  5. Premises list and scope: [1, 16]
+  Proposition R.26A: [31]
+  Proposition R.37: [37]
+  Proposition R.38: [37]
+  R.9 Premises list and exact scope: [1, 38]
+  Proposition 4.12A: [48]
+  4.8. Premises list: [2, 48]
+  Theorem 0.1A: [51]
+  7. PREMISES LIST: [2, 58]
+  Appendix B. Reproducibility: [3, 91]
+  0.4 Editorial disposition: [1, 7]
+PDF_TEXT /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/expanded-current.txt pages=103
+  Lemma 1.5A: [22]
+  5. Premises list and scope: [1, 29]
+  Proposition R.26A: [43]
+  Proposition R.37: [49]
+  Proposition R.38: [49]
+  R.9 Premises list and exact scope: [2, 50]
+  Proposition 4.12A: [60]
+  4.8. Premises list: [2, 60]
+  Theorem 0.1A: [63]
+  7. PREMISES LIST: [2, 70]
+  Appendix B. Reproducibility: [3, 103]
+  Gap 3 — Optional: [1, 19]
+PDF_TEXT /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/e8-current.txt pages=43
+  Appendix B. Reproducibility: [2, 37]
+  Proposition 30: [26]
+  transported logarithm branch: [26]
+  21. Fresh reproduction: [2, 29]
+  Appendix A. The first deposit: [2, 36]
+  second-order quasienergy: [36]
+
+=== PERMITTED S8 RERUN ===
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/A4-reciprocity-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/A4-reciprocity-verify.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/A5-moving-wall-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/A5-moving-wall-verification.txt: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/B4-source_check.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/B4-source_check.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/B8-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/B8-verify.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/B9-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/B9-verify.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/audit.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/audit.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/check_b7.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/check_b7.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/checks.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/checks.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/independent_audit.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/independent_audit.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/screen_check.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/screen_check.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/verify_b5.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/verify_b5.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/verify_exact.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/exact_output.txt: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/verify_overlap.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/verify_overlap.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/wall_check.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/s8-rerun/wall_check.out: OK
+ALL 14 SCRIPTS EXITED 0; ALL SCRIPT/OUTPUT HASHES MATCHED.
+S8 output file count: 14
+
+=== PERMITTED D8 RERUN ===
+D8 script exit=0; stored-output cmp=0; stderr bytes=0
+maximum cut-identity discrepancy: 1.421e-14
+maximum link-sum discrepancy: 1.421e-14
+angular coefficients: c0^2 = 1/3, c1^2 = 4/15 (exact)
+one-rate and two-rate substitutions: exact
+saturation identity and counterexample arithmetic: exact
+citation/placeholder/display-delimiter scan: passed (28808 characters)
+ALL CHECKS PASSED
+afa235d906b15865039572b670b2155738b4d7d53d78c9f344aef83c27ec7d8f  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/D8-neutrino-cut-checks.py
+c360c14c8e0c7a257e659ad56cc19365909643669893f1334c7bcdf0b807566c  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/D8-neutrino-cut-checks.out
+c360c14c8e0c7a257e659ad56cc19365909643669893f1334c7bcdf0b807566c  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/check-artifacts/d8-rerun.out
+
+=== LOCAL SCRIPT IDENTITIES ===
+3ec87fff42f1a946dafc13daac047e426bb4e1784628e29adb4d975009672e4c  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/audit_ledger.py
+8ed27442b1b238e064a327ab8f32e075c104b491b222a84e0950c37123cd5088  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/audit_scale.py
+8aaf0a2c163bd82bb9b878792538dc5b956dcafa810e74c0146b29bd08ef27d4  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/audit_operational.py
+011561fac73783135834eb142e4ea419e24322b084e44128bffa361dd0e216cf  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/page_map.py
+e90cb8660b9892dd2db38dd41335981ca020dd6e4cd914f1ce93e024bd15d4a4  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m1/run_checks.sh
+
+No Lean command, historical author scientific program, build, or observational analysis was run.
+Direction-H commands completed; FINDING and LIMITATION records above are not blanket passes.
+RUN_CHECKS_EXIT_STATUS=0

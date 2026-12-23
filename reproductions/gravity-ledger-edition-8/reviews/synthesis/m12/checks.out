@@ -1,0 +1,36 @@
+Independent Part III/offset audit; NumPy 2.5.3, SymPy 1.14.0, seed 1200316
+PASS sha256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256 /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+PASS sha256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+PASS sha256 b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/e8.md
+PASS identical scoped extracts: expanded 2246-3254, simplified 1759-2767, sha256 ad92e94f4eaec08e27cb522938a1afccb7cb7afd694f4b1f677f01a502fb13af
+PASS all six E8 comparison anchors present
+PASS two expanded-only Part 0 content distinctions confirmed
+COUNT test_identity_and_structure: 16
+INFO Gram eigenvalue series: x**4 + O(x**5)
+INFO Gram eigenvalue series: x**2 + x**4 + O(x**5)
+PASS exact commutator, Gram, integrated-length and entropy coefficients
+COUNT test_symbolic_examples: 12
+PASS scalar shifts and raw count/trace-log identities
+COUNT test_scalar_and_raw_records: 48
+PASS conjugated Gram geometry and scalar entropy/fluctuation bounds
+COUNT test_gram_and_scalar_entropy: 231
+PASS regional compression, entropy, trace-norm, rank and count bounds
+COUNT test_regional: 734
+PASS lattice sphere, cube layer and finite-range controls
+COUNT test_lattice_and_finite_range: 400
+PASS general phase wrap and clock-shift special cases
+COUNT test_phase_wrap: 85
+PASS general/balanced Schur identities and trace-log derivative
+COUNT test_schur: 128
+PASS general offset, norm, unitary-speed and equality-generator identities
+COUNT test_offset: 600
+PASS one-accessible-mode defect and equality cases
+COUNT test_one_mode_defect: 80
+PASS exact unitary saturation families
+COUNT test_saturation: 384
+PASS noncommuting positivity, overlap formula and coincident stationarity
+COUNT test_relative_entropy: 364
+PASS five intentional nearby-false-statement controls
+COUNT test_negative_controls: 6
+ALL CHECKS PASSED: 3088 assertions, including intentional negative controls
+ANALYTIC LIMITATION: numerical checks corroborate but do not replace the written derivations.

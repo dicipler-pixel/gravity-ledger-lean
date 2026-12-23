@@ -1,0 +1,14 @@
+FINAL-SNAPSHOT UNPATCHED CITEP BUILD EXIT 0
+wrote results/zero-citation/single-paper.md: 4383 lines, 206294 bytes
+sha256 017db5fe6eef39f527bd357526071b69200deaabaab201701867477ea9797eb0
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+unpatched generator emitted injected citation: CONFIRMED
+PATCHED CLEAN BUILD EXIT 0
+patched clean manuscript byte-identical: PASS
+PATCHED CITEP BUILD EXIT 1
+patched generator rejects citation: PASS
+
+PATCHED D8 EXIT 0
+patched D8 output byte-identical: PASS
+all seven citation-form probes rejected by patched regex: PASS
+FIX VALIDATION COMPLETED

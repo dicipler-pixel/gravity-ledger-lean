@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "description": "m7 closeout decision template. Pending is not a pass. Change a row only after checking its member report and independent evidence.",
+  "issues": {
+    "M12-01": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ]
+    },
+    "M1": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ]
+    },
+    "L-01": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m4/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m4/observed.json"
+      ]
+    },
+    "I-M9-01": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m11/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m11/check_results.json"
+      ]
+    },
+    "I-M9-02": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ]
+    },
+    "I-01": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m11/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m11/check_results.json"
+      ]
+    },
+    "I-02/M2-I2": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m15/checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m15/checks.out"
+      ]
+    },
+    "I-04/I-M10-01": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m2/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m2/checks.out"
+      ]
+    },
+    "I-07": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m1/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out"
+      ]
+    },
+    "I5": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m8/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ]
+    },
+    "I6": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m8/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ]
+    },
+    "I7": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m6/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m6/checks.out"
+      ]
+    },
+    "I10": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m6/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m6/checks.out"
+      ]
+    },
+    "M6-01/N1": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m9/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m9_checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m10/validation.out"
+      ]
+    },
+    "M2-I1": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m12/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m12_checks.out"
+      ]
+    },
+    "N2": {
+      "outcome": "narrowed",
+      "evidence": [
+        ".ultramath/smxz023i9/m12/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m12_checks.out"
+      ]
+    },
+    "N3": {
+      "outcome": "repaired",
+      "evidence": [
+        ".ultramath/smxz023i9/m10/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m10/checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m10/validation.out"
+      ]
+    },
+    "I-06": {
+      "outcome": "clarified",
+      "evidence": [
+        ".ultramath/smxz023i9/m15/checks.out",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m15/checks.out"
+      ]
+    },
+    "I-M10-02": {
+      "outcome": "resolved",
+      "evidence": [
+        ".ultramath/smxz023i9/m2/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m2/checks.out"
+      ]
+    },
+    "I8": {
+      "outcome": "resolved",
+      "evidence": [
+        ".ultramath/smxz023i9/m8/evidence/reconciliation.json",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ]
+    },
+    "I9": {
+      "outcome": "narrowed",
+      "evidence": [
+        ".ultramath/smxz023i9/m8/REPORT.md",
+        ".ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out"
+      ]
+    }
+  },
+  "formal_statement_level": {
+    "R4": {
+      "module": ".ultramath/smxz023i9/m3/GravityRoundTrip.lean",
+      "declarations": [
+        "Gravity.hermitian_round_trip"
+      ],
+      "independent_audit": ".ultramath/smxz023i9/m7/.scratch/rerun_m3/observed.json"
+    },
+    "R8": {
+      "module": "GravityOverlap.lean",
+      "declarations": [
+        "GravityOverlap.overlap_quadratic_limit"
+      ]
+    },
+    "R9": {
+      "module": "GravityOverlap.lean",
+      "declarations": [
+        "GravityOverlap.negative_direction_exceeds_cap",
+        "GravityOverlap.local_cap_requires_nonnegative"
+      ]
+    },
+    "R21": {
+      "module": "reproductions/gravity-ledger-edition-8/lean/Paper/Gram.lean",
+      "declarations": [
+        "GravityReview.spectralGradientGram_posSemidef"
+      ]
+    },
+    "R37": {
+      "module": ".ultramath/smxz023i9/m5/R37.lean",
+      "declarations": [
+        "GravityReview.kept_population_speed_limit_forward_frobenius",
+        "GravityReview.twoLevel_speed_limit_saturated"
+      ],
+      "independent_audit": ".ultramath/smxz023i9/m7/.scratch/rerun_m5/evidence.json",
+      "additional_modules": [
+        ".ultramath/smxz023i9/m5/R37Sharp.lean"
+      ]
+    }
+  },
+  "formal_partial": {
+    "R13": {
+      "scope": "Six finite component/control modules; candidate Riesz idempotence remains a premise, so Theorem 13 is not formalized as a whole.",
+      "modules": [
+        "R13Rank.lean",
+        "R13Contour.lean",
+        "R13FiniteContour.lean",
+        "R13Count.lean",
+        "R13Derivative.lean",
+        "R13ScopeControls.lean"
+      ],
+      "member_directory": ".ultramath/smxz023i9/m13",
+      "evidence": ".ultramath/smxz023i9/m7/.scratch/rerun_m13_driver.out",
+      "axiom_report": ".ultramath/smxz023i9/m7/.scratch/rerun_m13/R13Audit.out",
+      "declarations": 41,
+      "blockers": [
+        "closed-contour Cauchy idempotence",
+        "full C^r/analytic inheritance",
+        "finite full-trace equivalence",
+        "infinite-dimensional selected-trace continuation"
+      ]
+    }
+  },
+  "numerical_evidence": [],
+  "n4": {
+    "outcome": "partial",
+    "independent_coverage": [
+      {
+        "name": "Appendix D independent reproduction",
+        "evidence": ".ultramath/smxz023i9/m7/.scratch/rerun_m14/checks.out",
+        "report_tokens": [
+          "238/248",
+          "149/149",
+          "23/23",
+          "0.999877989"
+        ]
+      },
+      {
+        "name": "external-neutrino printed-input arithmetic",
+        "evidence": ".ultramath/smxz023i9/m7/.scratch/rerun_m16_checks.out",
+        "report_tokens": [
+          "71/71",
+          "28/28",
+          "1.1102107016965947"
+        ]
+      }
+    ],
+    "missing": [
+      "roughly-120-point extended rotation search",
+      "raw GR trajectories/restart arrays",
+      "0.87",
+      "87-theorem"
+    ]
+  }
+}

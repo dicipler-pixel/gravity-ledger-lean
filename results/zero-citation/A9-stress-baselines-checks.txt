@@ -1,0 +1,5 @@
+max ||C-C^2-BB^dagger|| = 1.3424846949847787e-15
+max residual in S<=sqrt(2)||B||_1 and F<=||B||_1 = 9.240212723035716e-14
+max residual in ||B||_1<=kappa = 5.551115123125783e-17
+l1-sphere formula: exact for d=1..4, k=1..5
+all random projector controls passed

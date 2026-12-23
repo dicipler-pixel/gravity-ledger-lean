@@ -1,0 +1,261 @@
+PART 0 / PART I AUDIT — COMPLETE CHECK LOG
+
+===== FROZEN IDENTITIES =====
+$ sha256sum frozen Markdown/PDF/generators
+a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.pdf
+8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.pdf
+99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/build_single_paper.py
+b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/e8.md
+1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/build_edition8.py
+$ pdfinfo expanded simplified E8 | selected fields
+FILE /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.pdf
+Producer:        xdvipdfmx (20250410)
+CreationDate:    Mon Dec 21 13:37:21 2026 UTC
+Pages:           103
+Page size:       612 x 792 pts (letter)
+PDF version:     1.7
+FILE /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.pdf
+Producer:        xdvipdfmx (20250410)
+CreationDate:    Mon Dec 21 13:37:15 2026 UTC
+Pages:           91
+Page size:       612 x 792 pts (letter)
+PDF version:     1.7
+FILE /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/Gravity_Paper_Edition_8.pdf
+Producer:        pdfTeX-1.40.28
+CreationDate:    Tue Dec 22 19:44:54 2026 UTC
+Pages:           43
+Page size:       612 x 792 pts (letter)
+PDF version:     1.7
+
+===== INITIAL NUMERICAL/SYMBOLIC RUN (FAILED TEST HARNESS; RETAINED) =====
+$ python3 audit_partI.py
+== Frozen identities ==
+PASS 01: single-paper-expanded.md SHA-256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS 02: single-paper-expanded.pdf SHA-256 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS 03: single-paper.md SHA-256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS 04: single-paper.pdf SHA-256 fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS 05: build_single_paper.py SHA-256 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS 06: E8 source identity
+PASS 07: Part I bodies differ only in the Lemma 4.2 proof sentence (one replacement)
+PASS 08: expanded Lemma 4.2 calls the duplicate Part 0 lemma
+PASS 09: simplified Lemma 4.2 inlines the same argument
+Part I diff retained at partI-source.diff
+
+== Exact counterexample and tangent arithmetic ==
+PASS 10: P_- is exactly idempotent
+PASS 11: P_- has trace 1 and determinant 0
+PASS 12: P_- overlap formula
+PASS 13: P_- base tangent q value
+PASS 14: P_- normalized excess limit is -q
+PASS 15: P_0 is exactly idempotent
+PASS 16: P_0 has trace 1 and determinant 0
+PASS 17: P_0 overlap formula
+PASS 18: P_0 base tangent q value
+PASS 19: P_0 normalized excess limit is -q
+PASS 20: P_0+ is exactly idempotent
+PASS 21: P_0+ has trace 1 and determinant 0
+PASS 22: P_0+ overlap formula
+PASS 23: P_0+ base tangent q value
+PASS 24: P_0+ normalized excess limit is -q
+PASS 25: R is exactly idempotent
+PASS 26: R has trace 1 and determinant 0
+PASS 27: R overlap formula
+PASS 28: R base tangent q value
+PASS 29: R normalized excess limit is -q
+PASS 30: P_+ is exactly idempotent
+PASS 31: P_+ has trace 1 and determinant 0
+PASS 32: P_+ overlap formula
+PASS 33: P_+ base tangent q value
+PASS 34: P_+ normalized excess limit is -q
+PASS 35: P_+ cap holds exactly for |t|<=1
+PASS 36: non-nesting family P_s is idempotent
+PASS 37: non-nesting overlap is 1+s
+PASS 38: four-direction full tangent Gram matrix
+PASS 39: nonzero injective null tangent
+PASS 40: non-Hermitian tangent can be positive
+PASS 41: q=||U||_F^2-||V||_F^2 with non-Hermitian X,Y
+PASS 42: U,V inverse coordinate formulas
+PASS 43: orthogonal-slice generator is skew-Hermitian
+PASS 44: unitary-path derivative [A_X,P]=D_X
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m8/audit_partI.py", line 204, in <module>
+    main()
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m8/audit_partI.py", line 146, in main
+    check(qform(DX) == sp.trace(X12*X12.H), "orthogonal-slice q=||X||_F^2")
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m8/audit_partI.py", line 34, in check
+    raise AssertionError(label)
+AssertionError: orthogonal-slice q=||X||_F^2
+exit_status=1
+Diagnosis: SymPy structural comparison at check 45 compared simplified 6 to an unsimplified but equal expression. Fixed the harness, not a manuscript.
+
+===== FINAL NUMERICAL/SYMBOLIC RUN =====
+$ python3 audit_partI.py
+== Frozen identities ==
+PASS 01: single-paper-expanded.md SHA-256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS 02: single-paper-expanded.pdf SHA-256 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS 03: single-paper.md SHA-256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS 04: single-paper.pdf SHA-256 fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS 05: build_single_paper.py SHA-256 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS 06: E8 source identity
+PASS 07: Part I bodies differ only in the Lemma 4.2 proof sentence (one replacement)
+PASS 08: expanded Lemma 4.2 calls the duplicate Part 0 lemma
+PASS 09: simplified Lemma 4.2 inlines the same argument
+Part I diff retained at partI-source.diff
+
+== Exact counterexample and tangent arithmetic ==
+PASS 10: P_- is exactly idempotent
+PASS 11: P_- has trace 1 and determinant 0
+PASS 12: P_- overlap formula
+PASS 13: P_- base tangent q value
+PASS 14: P_- normalized excess limit is -q
+PASS 15: P_0 is exactly idempotent
+PASS 16: P_0 has trace 1 and determinant 0
+PASS 17: P_0 overlap formula
+PASS 18: P_0 base tangent q value
+PASS 19: P_0 normalized excess limit is -q
+PASS 20: P_0+ is exactly idempotent
+PASS 21: P_0+ has trace 1 and determinant 0
+PASS 22: P_0+ overlap formula
+PASS 23: P_0+ base tangent q value
+PASS 24: P_0+ normalized excess limit is -q
+PASS 25: R is exactly idempotent
+PASS 26: R has trace 1 and determinant 0
+PASS 27: R overlap formula
+PASS 28: R base tangent q value
+PASS 29: R normalized excess limit is -q
+PASS 30: P_+ is exactly idempotent
+PASS 31: P_+ has trace 1 and determinant 0
+PASS 32: P_+ overlap formula
+PASS 33: P_+ base tangent q value
+PASS 34: P_+ normalized excess limit is -q
+PASS 35: P_+ cap holds exactly for |t|<=1
+PASS 36: non-nesting family P_s is idempotent
+PASS 37: non-nesting overlap is 1+s
+PASS 38: four-direction full tangent Gram matrix
+PASS 39: nonzero injective null tangent
+PASS 40: non-Hermitian tangent can be positive
+PASS 41: q=||U||_F^2-||V||_F^2 with non-Hermitian X,Y
+PASS 42: U,V inverse coordinate formulas
+PASS 43: orthogonal-slice generator is skew-Hermitian
+PASS 44: unitary-path derivative [A_X,P]=D_X
+PASS 45: orthogonal-slice q=||X||_F^2
+
+== Riesz contour checks (independent quadrature) ==
+PASS 46: Jordan-block Riesz projector matches selected block
+PASS 47: Riesz idempotence and commutation
+PASS 48: algebraic count is 2 despite nilpotent block
+PASS 49: trace-log is 2 log(2), independent of nilpotent entry
+PASS 50: nilpotent block exponential formula
+PASS 51: nilpotent block trace uses matrix dimension
+PASS 52: interior B_z sign: (zI-H)B_z=P-I
+PASS 53: exterior B_z sign: (zI-H)B_z=P
+PASS 54: fixed-contour derivative formula (max error 4.864e-11)
+
+== General exact overlap and falsification controls ==
+PASS 55: exact overlap identity for noncommuting oblique rank-one idempotents
+PASS 56: falsification control: dropping idempotency breaks the overlap identity
+PASS 57: symbolic nonzero nilpotent control
+PASS 58: determinant-polynomial nilpotent-trace argument
+PASS 59: full-spectrum direct-sum count and trace-log are additive
+PASS 60: incompatible direct-sum selections refute unqualified selected-record additivity
+PASS 61: expanded Theorem 6.3 counterexample: n=-4 gives divergent integrated length
+
+ALL 61 CHECKS PASSED
+Scope: exact/numerical checks support, but do not replace, the written proof audit.
+exit_status=0
+
+===== INITIAL NAVIGATION RUN (FAILED PDF LIGATURE LOOKUP; RETAINED) =====
+$ python3 audit_navigation.py
+== Expanded Part 0 roadmap -> actual target ==
+Definition 1.1: line 131, PDF [6] -> Definitions 1.1/1.3: line 678, PDF [20]
+Theorem 1.2: line 133, PDF [6] -> Part I Theorem 1.5: line 720, PDF [21]
+Theorem 1.3: line 140, PDF [6] -> Part I Theorem 1.6: line 771, PDF [22]
+Lemma 1.4 (nilpotent summary): line 150, PDF [7] -> Part I Lemma 1.5A: line 763, PDF [22]
+Theorem 2.1: line 159, PDF [7] -> Part I Lemmas 2.2/2.3: line 835, PDF [24]
+Theorem 2.2: line 168, PDF [7] -> Part I Theorem 2.4: line 856, PDF [24]
+Theorem 2.3: line 178, PDF [7] -> Part I Theorems 3.3/3.5/3.6: line 933, PDF [26]
+Counterexample 2.4: line 185, PDF [] -> Part I Example 3.4/Counterexample 3.7: line 953, PDF [27]
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m8/audit_navigation.py", line 133, in <module>
+    main()
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m8/audit_navigation.py", line 96, in main
+    assert sl < 656 and tl >= 656 and sp and tp
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+exit_status=1
+Diagnosis: pdftotext emitted insuﬀicient with an ffi ligature; added a unique heading-prefix fallback.
+
+===== FINAL NAVIGATION RUN =====
+$ python3 audit_navigation.py
+== Expanded Part 0 roadmap -> actual target ==
+Definition 1.1: line 131, PDF [6] -> Definitions 1.1/1.3: line 678, PDF [20]
+Theorem 1.2: line 133, PDF [6] -> Part I Theorem 1.5: line 720, PDF [21]
+Theorem 1.3: line 140, PDF [6] -> Part I Theorem 1.6: line 771, PDF [22]
+Lemma 1.4 (nilpotent summary): line 150, PDF [7] -> Part I Lemma 1.5A: line 763, PDF [22]
+Theorem 2.1: line 159, PDF [7] -> Part I Lemmas 2.2/2.3: line 835, PDF [24]
+Theorem 2.2: line 168, PDF [7] -> Part I Theorem 2.4: line 856, PDF [24]
+Theorem 2.3: line 178, PDF [7] -> Part I Theorems 3.3/3.5/3.6: line 933, PDF [26]
+Counterexample 2.4: line 185, PDF [8] -> Part I Example 3.4/Counterexample 3.7: line 953, PDF [27]
+Theorem 3.1: line 189, PDF [8] -> Part I Theorem 4.3: line 985, PDF [27]
+Corollary 3.2: line 205, PDF [8] -> Part I Theorem 4.3 (same result): line 985, PDF [27]
+
+== single-paper-expanded actual Part I body ==
+scalar contour: line 691, PDF [20]
+Riesz idempotent: line 720, PDF [21]
+nilpotent traces: line 763, PDF [22]
+continuation: line 771, PDF [22]
+actual tangency: line 835, PDF [24]
+neutral signature: line 856, PDF [24]
+restricted inertia: line 895, PDF [25]
+Hermitian positivity: line 921, PDF [26]
+orthogonal slice: line 933, PDF [26]
+negative tangent: line 953, PDF [27]
+orthogonal cap: line 969, PDF [27]
+trace constancy: line 981, PDF [27]
+overlap: line 985, PDF [27]
+overlap counterexamples: line 1017, PDF [28]
+non-nesting: line 1042, PDF [28]
+
+== single-paper actual Part I body ==
+scalar contour: line 204, PDF [8]
+Riesz idempotent: line 233, PDF [9]
+nilpotent traces: line 276, PDF [10]
+continuation: line 284, PDF [10]
+actual tangency: line 348, PDF [12]
+neutral signature: line 369, PDF [12]
+restricted inertia: line 408, PDF [13]
+Hermitian positivity: line 434, PDF [14]
+orthogonal slice: line 446, PDF [14]
+negative tangent: line 466, PDF [14]
+orthogonal cap: line 482, PDF [15]
+trace constancy: line 494, PDF [15]
+overlap: line 498, PDF [15]
+overlap counterexamples: line 530, PDF [16]
+non-nesting: line 555, PDF [16]
+
+== Current E8 counterparts ==
+orthogonal cap: line 57, PDF [4]
+Hermitian positivity: line 69, PDF [4]
+off-diagonal tangent: line 110, PDF [5]
+neutral signature: line 126, PDF [5]
+restricted inertia: line 155, PDF [6]
+overlap: line 165, PDF [6]
+local cap: line 188, PDF [7]
+
+Simplified Part 0 forward-reference targets: PASS
+Wrote navigation-map.json; all scoped source/PDF targets resolved.
+exit_status=0
+
+===== CANDIDATE PATCH GENERATION AND DRY RUN =====
+$ python3 make_candidate_patch.py
+wrote candidate-fixes.patch (171 lines); central sources unchanged
+expanded roadmap replacements: 11
+shared proof/wording replacements: 4 per manuscript
+simplified forward-reference replacement: 1
+expanded summary premise/notation replacements: 2
+$ patch --dry-run -p1 -d PROJECT_ROOT < candidate-fixes.patch
+checking file results/zero-citation/single-paper-expanded.md
+checking file results/zero-citation/single-paper.md
+exit_status=0

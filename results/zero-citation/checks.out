@@ -1,0 +1,7 @@
+C1 D = [[0, -2], [1, 0]] ; q(D) = -2
+C2 PC K^-1 = [[1/2, -3/2], [0, 0]] ; response = -1
+C3 [H,P] = [[0, -I], [-I, 0]] ; upper-B formula = [[0, I], [I, 0]] ; cut-B formula = [[0, -I], [-I, 0]]
+wall finite-step excess = 25000/7980973 = 0.00313245014110435
+constant-curvature expansion through beta^2 = 17*R**2*beta**2/24 + 3*R*beta
+speed-limit worst sampled ratio = 0.643411732782 (200 generators, two norms)
+ALL EXACT AND NUMERICAL CHECKS PASSED

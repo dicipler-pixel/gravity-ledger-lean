@@ -1,0 +1,7 @@
+PAPER /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+LINES 4381 BYTES 206268
+SHA256 4029096ac121894ddc6c376537d1e0c22ba1ed5e5a7232ff161b9820103b6874
+EXPLICIT_CITATION_HITS 0
+UNREDUCED_NAMED_RESULT_HITS 1
+Fubini 234: *Proof.* For a rectangle $R$, Fubini's theorem and the one-variable fundamental theorem give
+NOTE Riesz, Jordan, Gauss-Bonnet, Einstein-Hilbert, Ricci, Riemann, Newton, Planck and Boltzmann were reviewed manually as terminology or internally developed/stipulated material, not counted mechanically as citations.

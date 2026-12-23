@@ -1,0 +1,169 @@
+== Frozen identities ==
+PASS sha256.single-paper-expanded.md.ero-citation: results/zero-citation/single-paper-expanded.md = a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS sha256.single-paper.md.ero-citation: results/zero-citation/single-paper.md = 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS sha256.e8.md.lts/edition8: results/edition8/e8.md = b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS sha256.single-paper-expanded.pdf.ero-citation: results/zero-citation/single-paper-expanded.pdf = 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS sha256.single-paper.pdf.ero-citation: results/zero-citation/single-paper.pdf = fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS sha256.build_single_paper.py.ero-citation: results/zero-citation/build_single_paper.py = 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS sha256.build_edition8.py.lts/edition8: results/edition8/build_edition8.py = 1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2
+PASS sha256.Gravity_Paper_Edition_8.pdf.lts/edition8: results/edition8/Gravity_Paper_Edition_8.pdf = 7b469062da560fd0312ed2ea047459a1f883faaca0bcbb9fb4c8aebb78133e30
+
+== Fresh PDF metadata and extraction ==
+PASS pdfinfo.single-paper-expanded.pdf: 103 pages
+PASS pdftotext.single-paper-expanded.pdf: fresh extraction split into 103 nonempty page records
+PASS pdfinfo.single-paper.pdf: 91 pages
+PASS pdftotext.single-paper.pdf: fresh extraction split into 91 nonempty page records
+PASS pdfinfo.Gravity_Paper_Edition_8.pdf: 43 pages
+PASS pdftotext.Gravity_Paper_Edition_8.pdf: fresh extraction split into 43 nonempty page records
+
+== Expanded versus simplified body ==
+PASS body.only_one_edit_hunk: non-equal body opcodes = [('replace', 327, 328, 327, 328)]
+PASS body.known_inlined_rank_proof: only edit is Lemma 4.2 inlining; expanded body line 983, simplified body line 496
+PASS body.identical_from.## G1.6. Deep branch: byte-identical suffix
+PASS body.identical_from.# Appendix B.: byte-identical suffix
+
+== Repair-bearing source locations ==
+PASS M1.distinct_simple: expanded lines [1118]; simplified lines [631]
+PASS M5.finite_matrix: expanded lines [660]; simplified lines [173]
+PASS M5.closed_neighborhood: expanded lines [682]; simplified lines [195]
+PASS M7.arc_prefactor: expanded lines [2449]; simplified lines [1962]
+PASS M12.forward_interval: expanded lines [3540]; simplified lines [3053]
+PASS I02.selfadjoint_base_counterexample: expanded lines [953, 1019]; simplified lines [466, 532]
+PASS I06.entrywise_control: expanded lines [2416]; simplified lines [1929]
+PASS I01.dimension_tied_clock: expanded lines [354, 2699]; simplified lines [2212]
+PASS I04.compatible_branch: expanded lines [1828]; simplified lines [1341]
+PASS IM1002.standing_inverse: expanded lines [1675]; simplified lines [1188]
+PASS IM1002.scale_proposition: expanded lines [1822]; simplified lines [1335]
+PASS IM901.deep_limit: expanded lines [4623]; simplified lines [4136]
+PASS IM902.product_control: expanded lines [4091, 4273]; simplified lines [3604, 3786]
+
+== Deliberate findings ==
+DEFECT expanded.front_summary.undefined_gamma: expanded line 465 uses gamma although Theorem 8.3 assumes Gamma(t); simplified front summary omits it
+WARN I04.branch_is_implicit_not_explicit: expanded line 1828, simplified line 1341: compatible branch is not defined as L_alpha(z)=L(z/alpha)+log alpha
+WARN IM1002.inverse_scope_only_standing: R.26A invokes Theorem R.25 for a new K(q) family without restating invertibility; Definition R.22 supplies it only as a section-standing premise
+
+== Historical/provenance repairs not carried into the zero-citation corpus ==
+OMITTED N1.seed_protocol: token '20260820' absent from both; no legacy claim reintroduced
+OMITTED N3.contour_spread: token '1.2094458768' absent from both; no legacy claim reintroduced
+OMITTED N3.eigenvector_spread: token '1.7394995444' absent from both; no legacy claim reintroduced
+OMITTED N2.derivative_floor: token '7.6473' absent from both; no legacy claim reintroduced
+OMITTED N2.tomography_floor: token '1.0614' absent from both; no legacy claim reintroduced
+OMITTED I07.wall_count: token '19 of 20' absent from both; no legacy claim reintroduced
+OMITTED I8.inventory: token '29 chains' absent from both; no legacy claim reintroduced
+OMITTED I9.package: token 'nine-entry Edition 8 ZIP' absent from both; no legacy claim reintroduced
+OMITTED I7.thin_film: token 'VOTKP' absent from both; no legacy claim reintroduced
+OMITTED AppendixD.deposit: token '22088625' absent from both; no legacy claim reintroduced
+OMITTED AppendixD.eta: token 'Agmon angle' absent from both; no legacy claim reintroduced
+PASS N1.threshold_only_warning: expanded line 638 withholds the threshold pending matrices/raw data; simplified omits it
+
+== Precise PDF pages for repair-bearing statements ==
+[single-paper-expanded.pdf]
+PASS pages.single-paper-expanded.pdf.Theorem 8.3: Theorem 8.3: pages [14, 73, 75, 77, 79, 80]
+PASS pages.single-paper-expanded.pdf.Theorem 1.6: Theorem 1.6: pages [22]
+PASS pages.single-paper-expanded.pdf.Counterexample 3.7: Counterexample 3.7: pages [27, 28]
+PASS pages.single-paper-expanded.pdf.Corollary 4.4.1: Corollary 4.4.1: pages [55]
+PASS pages.single-paper-expanded.pdf.Proposition 4.12A: Proposition 4.12A: pages [60]
+PASS pages.single-paper-expanded.pdf.Proposition R.26A: Proposition R.26A: pages [43]
+PASS pages.single-paper-expanded.pdf.Theorem 8.13: Theorem 8.13: pages [77, 78, 80]
+PASS pages.single-paper-expanded.pdf.Example G0.1: Example G0.1: pages [86, 90]
+PASS pages.single-paper-expanded.pdf.Theorem G1.8: Theorem G1.8: pages [96]
+PASS pages.single-paper-expanded.pdf.Corollary G1.9: Corollary G1.9: pages [97, 100]
+[single-paper.pdf]
+PASS pages.single-paper.pdf.Theorem 1.6: Theorem 1.6: pages [10]
+PASS pages.single-paper.pdf.Counterexample 3.7: Counterexample 3.7: pages [14, 16]
+PASS pages.single-paper.pdf.Corollary 4.4.1: Corollary 4.4.1: pages [43]
+PASS pages.single-paper.pdf.Proposition 4.12A: Proposition 4.12A: pages [48]
+PASS pages.single-paper.pdf.Proposition R.26A: Proposition R.26A: pages [31]
+PASS pages.single-paper.pdf.Theorem 8.13: Theorem 8.13: pages [65, 66, 68]
+PASS pages.single-paper.pdf.Example G0.1: Example G0.1: pages [74, 78]
+PASS pages.single-paper.pdf.Theorem G1.8: Theorem G1.8: pages [84]
+PASS pages.single-paper.pdf.Corollary G1.9: Corollary G1.9: pages [85, 88]
+[Gravity_Paper_Edition_8.pdf]
+PASS pages.Gravity_Paper_Edition_8.pdf.Proposition 4: Proposition 4: pages [5, 17]
+PASS pages.Gravity_Paper_Edition_8.pdf.Theorem 13: Theorem 13: pages [8, 16, 18, 37, 38, 41]
+PASS pages.Gravity_Paper_Edition_8.pdf.Proposition 17: Proposition 17: pages [14, 39, 40]
+PASS pages.Gravity_Paper_Edition_8.pdf.Proposition 20: Proposition 20: pages [16, 40, 41]
+PASS pages.Gravity_Paper_Edition_8.pdf.Proposition 30: Proposition 30: pages [26]
+PASS pages.Gravity_Paper_Edition_8.pdf.Proposition 36: Proposition 36: pages [35]
+PASS pages.Gravity_Paper_Edition_8.pdf.Appendix D.: Appendix D.: pages [2, 39]
+
+SUMMARY source checks passed=58 warnings=2 defects=1 omissions=11
+SOURCE AUDIT COMPLETED WITH THE FINDINGS ABOVE
+FROZEN TARGETS AND TOLERANCES (declared before observations)
+  exact algebraic controls: residual exactly 0
+  contour quadrature: abs error < 5e-12 with 16384 trapezoid nodes
+  backward-time ratio target: exp(1)/(4-exp(1)); abs error < 1e-14
+  intentional failures: legacy relation-only clock formula, independent log branch,
+    and all-time kept-population bound must be refuted
+
+== M1: m != n scope ==
+REFUTED (intentional failed claim) M1.equal_indices: H=diag(1,3), V=I, m=n=1 gives numerator 1 and denominator 0
+PASS M1.offdiagonal_absolute_square: exact residual = 0
+PASS M1.zero_citation_guard: distinct simple eigenvalues give denominator 4 and numerator |V_12|^2=1
+
+== M5: corrected contour scope ==
+PASS M5.finite_truncation_2: truncation 2: selected=z^-1, full=z^-1+1(z-2)^-1
+PASS M5.finite_truncation_3: truncation 3: selected=z^-1, full=z^-1+2(z-2)^-1
+PASS M5.finite_truncation_5: truncation 5: selected=z^-1, full=z^-1+4(z-2)^-1
+PASS M5.finite_truncation_11: truncation 11: selected=z^-1, full=z^-1+10(z-2)^-1
+DERIVED M5.full_resolvent_not_trace_class: H=diag(0,2,2,...): every tail has the same nonzero (z-2)^-1 eigenvalue infinitely often
+DERIVED M5.zero_citation_scope: zero-citation Definition 1.3 is finite-matrix only; its n-dependent estimate is valid there
+
+== M7: arc length and one-sided sign ==
+PASS M7.lambda_2t2_arc: exact residual = 0
+REFUTED (intentional failed claim) M7.literal_unit_ratio_sim: lambda=2t^2 gives L(d)=sqrt(2)*d**2/2, not d^2 with asymptotic ratio 1
+PASS M7.absolute_value_crossing: exact residual = 0
+PASS M7.general_prefactor: sqrt(|c_-|)/(1+n/2) at c_-=2,n=2 gives 1/sqrt(2)
+
+== M12: forward-time hypothesis ==
+PASS M12.solution_norm_formula: Gamma=2,H=sigma_x: N-A=exp(-2t)t^2=||Qv||^2
+PASS M12.solution_derivative: A_dot=-2t(1+t)exp(-2t)
+PASS M12.backward_norm_growth: at t=-1/2, N=E/2>1
+PASS M12.backward_ratio_exact: exact residual = 0
+PASS M12.backward_ratio_numeric: observed ratio=2.120810868422792; exact-target evaluation=2.120810868422792
+REFUTED (intentional failed claim) M12.all_time_final_bound: at t=-1/2, A_dot^2=exp(2)/4 exceeds 4A(1-A)=E - exp(2)/4
+PASS M12.forward_domain_restores_norm: N(t)<=1 at forward sample times 0,0.1,0.5,1,2
+
+== I-M9-01: deep ratio ==
+PASS I-M9-01.fixed_witness: exact residual = 0
+PASS I-M9-01.limit: f=(a/a0)(1+a/a0) gives v^4/(GM a0)=1/(1+x)->1, not exact equality
+
+== I-M9-02: sectional versus scalar curvature ==
+PASS I-M9-02.product_linear: exact residual = 0
+PASS I-M9-02.product_quadratic: exact residual = 0
+PASS I-M9-02.counterexample_separates: constant scalar R=6 product gives 33, constant-sectional formula would give 51/2
+PASS I-M9-02.cc_quadratic_coefficient: exact residual = 0
+PASS I-M9-02.cc_cubic_coefficient: exact residual = 0
+
+== I-01: clock/shift quantifier analysis ==
+PASS I-01.direct_sum_unitarity_U: exact residual = Matrix([[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]])
+PASS I-01.direct_sum_unitarity_V: exact residual = Matrix([[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]])
+PASS I-01.relation_only_direct_sum: exact residual = Matrix([[0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0]])
+PASS I-01.direct_sum_relator: R=omega I_6
+REFUTED (intentional failed claim) I-01.legacy_relation_only_formula: two d=3 copies on C^6 give w=2, delta_d=6, delta_d+b^2=7>4
+PASS I-01.zero_citation_dimension_guard: the legacy witness has matrix dimension 6 but phase parameter d=3; it is outside Proposition 4.12A
+DERIVED I-01.actual_scope_sufficient: same-dimension d and UV=exp(2pi i/d)VU algebraically force R=exp(2pi i/d)I_d,w=1,delta_d=4sin^2(pi/d)
+
+== I-02/I-06: inertia and zero orders ==
+PASS I-02.actual_path_idempotent: exact residual = Matrix([[0, 0], [0, 0]])
+PASS I-02.tangent_equation: exact residual = Matrix([[0, 0], [0, 0]])
+PASS I-02.negative_q_at_selfadjoint_base: exact residual = 0
+PASS I-06.psd_determinant: exact residual = 0
+PASS I-06.explicit_psd_gram_factorization: exact residual = Matrix([[0, 0], [0, 0]])
+PASS I-06.entry_order_is_odd: off-diagonal entry has order 3; trace/det give eigenvalue orders 2 and 4
+
+== I-04: transported logarithm ==
+PASS I-04.base_contour: Z_C-log2 error=0.000e+00
+PASS I-04.transported_contour: transported scaling residual error=0.000e+00
+REFUTED (intentional failed claim) I-04.independent_shifted_branch: independently adding 2*pi*i leaves residual 0.000000000000+6.283185307180j; target error=2.220e-16
+
+== I-M10-02: inverse scope ==
+PASS I-M10-02.idempotent: exact residual = Matrix([[0, 0], [0, 0]])
+PASS I-M10-02.singular_witness: K=lambda P has separated selected lambda and unselected 0 but no K^{-1}
+PASS I-M10-02.selected_inverse: exact residual = Matrix([[0, 0], [0, 0]])
+DERIVED I-M10-02.proof_scope: selected resolvent integral exists, but Theorem R.25's K^{-1} proof needs invertibility; explicit premise avoids the gap
+
+SUMMARY computed exact/numerical controls passed=38
+SUMMARY separate exact derivations recorded=4
+SUMMARY intentional failed claims correctly refuted=5
+ALL EXPECTED OUTCOMES OBSERVED

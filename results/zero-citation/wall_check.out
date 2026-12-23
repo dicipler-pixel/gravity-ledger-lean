@@ -1,0 +1,33 @@
+SYMBOLIC CHECKS: all assertions passed
+P_y(0,0) = Matrix([[0, 0], [I, 0]])
+g(0,y) = Matrix([[1/(y**6 - 2*y**3 + 1), 0], [0, -2*y/(y**6 - 2*y**3 + 1)]])
+det g(0,y) = -2*y/((y - 1)**4*(y**2 + y + 1)**4)
+H(0,0) = Matrix([[2, 0], [0, 5]])
+exact separation = y/10 + 3
+Z'(y) = 1/(y + 20)
+
+negative: y=-0.2
+det_g_exact = 0.3874519606187053
+eigenvalues_exact = (1.98, 4.96) separation = 2.98
+P_contour_error = 4.1633363964285776e-16
+N_contour = (1.0000000000000018+1.3403237599115235e-17j) error = 1.7764074047532523e-15
+Z_contour = (0.6830968447064446-1.791315864765235e-17j) Z_exact = 0.6830968447064438 error = 7.773625356373775e-16
+||P(y)-P(0)||_max = 0.19841269841269843
+
+wall: y=+0.0
+det_g_exact = -0.0
+eigenvalues_exact = (2.0, 5.0) separation = 3.0
+P_contour_error = 9.259496583951634e-17
+N_contour = (0.9999999999999994-1.460835372482129e-17j) error = 5.553036962784484e-16
+Z_contour = (0.6931471805599442+3.817895130630352e-18j) Z_exact = 0.6931471805599453 error = 1.1102295891981349e-15
+||P(y)-P(0)||_max = 0.0
+
+positive: y=+0.2
+det_g_exact = -0.41306015408691305
+eigenvalues_exact = (2.02, 5.04) separation = 3.02
+P_contour_error = 6.661465644051838e-16
+N_contour = (0.9999999999999994-2.8439131204063134e-18j) error = 5.551187971450743e-16
+Z_contour = (0.7030975114131125-4.524638245995659e-18j) Z_exact = 0.7030975114131134 error = 8.881899445345399e-16
+||P(y)-P(0)||_max = 0.20161290322580647
+
+DIRECT CONTOUR CHECKS: 2048-node midpoint quadrature completed

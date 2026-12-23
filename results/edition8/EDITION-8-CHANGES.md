@@ -1,6 +1,6 @@
 # Edition 8 — what it is, what it changes, and where each change comes from
 
-**Files.** `Gravity_Paper_Edition_8.pdf` (36 pp), `Gravity_Paper_Edition_8.html`, the source `e8.md`, the builder
+**Files.** `Gravity_Paper_Edition_8.pdf` (43 pp), `Gravity_Paper_Edition_8.html`, the source `e8.md`, the builder
 `build_edition8.py` (it regenerates `e8.md` from the Edition 7 export), the bridge check `check_bridge.py` /
 `check_bridge.out`, and the figures `fig1.png`, `fig2.png` (carried from Edition 7).
 
@@ -82,11 +82,19 @@ The script also prints the along-path $g_{tt}$ exponent ($-0.0153$, $+0.0111$): 
 along the approach — the configuration of the 62-page deposit's open problem 5 occurring in the gate's own model.
 Limits kept: $n$ is still read from the same metric's degeneracy, so this is not an independent determination of $n$.
 
-## 3. Theorem 13 — the hypothesis its trace needs
+## 3. Theorem 13 — the selected trace its infinite extension needs
 
-Edition 7 states "finite contour continuation" with no finite-dimensional hypothesis (its proof uses the factor
-$n$). Edition 8 reads: "Let $H(t)\in M_n(\mathbb C)$ (finite-dimensional; in infinite dimension assume in addition
-that the enclosed spectral projection has finite rank, so that the trace in $L_f$ exists)." This is the G16 flag.
+The initial 17 December wording said that a finite-rank selected projection made the trace in the full-resolvent
+definition of $L_f$ exist. That is false. On $\ell^2$, $H=\operatorname{diag}(0,2,2,\ldots)$ with the
+unit-circle contour has a rank-one selected projection, but
+$R(z)=\operatorname{diag}(z^{-1},(z-2)^{-1},(z-2)^{-1},\ldots)$ is not trace class for any contour point.
+Even the full-resolvent $L_1$ is therefore undefined.
+
+The 22 December repair keeps the finite-matrix full-trace theorem and defines the infinite-dimensional record by
+the selected trace of $PR(z)$. It states bounded-operator/operator-norm hypotheses, requires $f$ holomorphic on a
+neighborhood of the contour and its interior, and proves a rank-$k$ trace-norm estimate that accounts for both the
+moving resolvent and the moving projection. The selected record in the example has $\operatorname{Tr}(PR(z))=z^{-1}$
+and count one. No infinite-dimensional regularization or full-resolvent trace-class assumption is introduced.
 
 ## 4. Appendix C — the "licenses" wording withdrawn
 
@@ -94,19 +102,33 @@ The Zenodo description of 22959910 (and 22088625) still says the object "license
 deposited PDF contains that sentence; the full-contour identity is exact but a proper contour on the
 constant-curvature spectrum keeps only $|S|/3$ of the linear Einstein term. Edition 8 says so in Appendix C.
 
-## 5. Appendix D — the nine results that lived only in the 62-page deposit, recorded
+## 5. Appendix D — a curated eleven-item recovery index
 
-Restated with their numbers (and the one caveat: the PLATEAU-02 pass tests only volume fraction and count slope;
-the printed $F$ and $S$ slopes 2.129 and 2.199 are not in its test): the falsifiable test (§9.3), the two horizon
-lapses, Newton from the ledger kernel ($4\pi rG(r)=1.001$ at $r=8$; $4\pi rG(r)\to1$ in the continuum; Yukawa masses 0.238/0.716, 2D $-0.1600$), count-volume
-/ trace-log-area (slopes 2.000 and 3.019; Widom linearity 0.71%/0.20%), Lemma 11, Lemma 18/Cor 19, Prop 20's
-inertia measurement ((48,0,49), (29,31,0), (58,0,2)), the rotation experiment (slope 1.000 against 1.00±0.15, wall
-absent), the instrumentation numbers ($W\le1.14\times10^{-7}$ against 1.37×10⁻⁷ floor; $|\det g|\le8.88\times10^{-16}$).
+The nine original headlines remain, subject to their prior qualifications. Item 1 is now explicitly historical and
+model-specific: Hermiticity and gain–loss do not impose universal orders $(2,1)$ and $(1,1/2)$. The quartic PSD
+example has orders $(4,2)$, odd and flat zeros are allowed outside the minimal model, and the “only externally
+testable prediction” claim is withdrawn. The related §8.1 display now uses the absolute soft eigenvalue and includes
+its leading constant; no table value changes.
+
+Two omitted numbered results are restored with their source labels rather than as new Edition 8 declarations:
+
+- **Item 10, D3 Proposition 9:** the opposite-parity probe-selection rule, its rank-at-most-one conclusion and the
+  mandatory rank pre-check. Parity alone gives neither a sign nor positive definiteness. The historical G5 numbers
+  remain identified as historical, while a fresh dense-eigensystem check reproduces suppression above $10^5$ with
+  implementation-sensitive parity floors; the claimed “same width” control is withdrawn because the code uses widths 0.4 and 0.3.
+- **Item 11, D3 Proposition 17:** the cited curl/eta and elliptic Agmon-angle frameworks, refined eta normalization,
+  restricted-angle determinant factorisation and topological-sign hypotheses. These are `[C]`, not new Lean or
+  numerical results, and Theorem 13's selected finite-rank trace does not construct their regularisation.
+
+The list is a curated recovery index, **not an exhaustive D3 census**. Historical numerical grades are not presented
+as fresh reproductions.
 
 ## 6. References added
 
 [27] the neutrino paper, Zenodo 24210039 (v10); [28] the Lean development `neutrinos-leave-lean` (87 theorems,
-commit 9cd71fa, 13 Nov 2026).
+commit 9cd71fa, 13 Nov 2026). The 22 December restoration appends [29] Capoferri–Vassiliev, [30]
+Braverman–Kappeler/Gilkey and [31] Abanov–Braverman, the original D3 references [24]–[26]. The remapping is
+necessary because Edition 8 [24]–[26] already denote Bianconi and the two cluster papers.
 
 ---
 
@@ -114,3 +136,71 @@ commit 9cd71fa, 13 Nov 2026).
 
 Not a re-derivation of gravity, not a claim about $G$, $a_0$ or $\Lambda$, and not a horizon identification.
 Nothing in Editions 1–7 is rewritten; the changes are listed in Appendix C of the paper itself.
+
+---
+
+## 7. Major-fix verification — 22 December 2026
+
+The independent m14 regression remains 111/111 main checks, 18/18 exponent checks and 23/24 fixed-base checks
+(152/153 overall), with the documented alternative-method F05 mismatch retained. New independent witnesses cover
+full-resolvent divergence versus the selected identity, finite-order counterexamples, parity and finite branch
+algebra; at that major-fix stage they had not reproduced the historical Pöschl–Teller gate or elliptic eta theorems. The later open-parts reproduction is itemized below.
+
+The exact original `Gravity.lean` and `GravityOverlap.lean`, the two Proposition 19 declarations and a new explicit
+finite selected-resolvent regression compiled with installed Lean 4.35.0. All 32 inherited/Proposition-19 axiom
+reports use only `propext`, `Classical.choice` and `Quot.sound`; targeted `leanchecker` runs and the false controls
+behave as recorded in `E8-ERRATA.md`. The new regression is not Theorem 13 and proves nothing about an infinite
+operator. The pinned Lean 4.33.0 workflow was not rerun locally, and a full `leanchecker Paper` process was killed
+(exit 137), so only the targeted checker passes are claimed.
+
+The generator reproduces `e8.md` byte-for-byte. The standard HTML/PDF recipes build successfully; all 45
+internal HTML links resolve, no MathML conversion fallback remains, and the PDF is 43 pages. Final artifact hashes
+and the 153-item logs are listed in `E8-ERRATA.md` and the unified repair report.
+
+## 8. Open-parts closeout — all 17 confirmed minors and four suspected issues
+
+A 16-direction Kimi K3.1 Pro swarm, followed by independent coordinator reruns, addressed every remaining ledger row.
+The manuscript and generator carry matching repairs for M12-01, M1, L-01, I-M9-01, I-M9-02, I-01, I-02/M2-I2,
+I-04/I-M10-01, I-07, I5, I6, I7, I10, M6-01/N1, M2-I1, N2 and N3. Proposition 36 is forward-time; Proposition 4
+requires $m
+e n$; constant sectional curvature is explicit; clock/shift uses the irreducible $d	imes d$ pair;
+Proposition 30 transports its logarithm branch; historical inertia causation is narrowed; the nineteen wall-bearing
+instances are identified; governing sources and October/November/December evidence are dated; VOTKP [10] is the
+identified thin-film source; and every bibliography entry has a real callout.
+
+The four suspected rows are resolved without overstating the evidence: scalar nonnegative finite-order zeros are
+distinguished from arbitrary matrix entries (I-06); Theorem 26 invertibility is imported only for the derivative
+clause (I-M10-02); the October 29-chain/60-record/119-file map reconciles to 43 December latest records as
+$29+14$, with eight changed and 21 unchanged latest records (I8); and the private corpus is distinguished from
+the nine-entry Edition 8 supplement without claiming a missing private manifest (I9).
+
+**Formal closeout.** R4 and R37 now have statement-level Lean proofs at their repaired scopes, joining R8/R9/R21:
+**5/38** results. `GravityRoundTrip.lean` proves the off-diagonal round trip with $m
+e n$; `R37.lean` and
+`R37Sharp.lean` prove the forward kept-population speed limit, its Frobenius normalization and exact sharpness. The
+six-module R13 package proves 41 component/helper/control declarations, but not closed-contour Cauchy idempotence,
+full $C^r$/analytic inheritance, full-trace equivalence or infinite-dimensional continuation. The integrated
+production verifier audits **38 named theorem declarations** with standard-only axioms and four false-control
+rejections; the fuller R4/R37/R13 audits remain separate. Local Lean 4.35.0 is used, not a local reproduction of
+the pinned 4.33.0 workflow.
+
+**Numerical closeout.** The seeded probe/draw protocol, targeted orientation and 60-digit cubic control are fresh;
+the October source/probe runtime protocol remains unavailable and its decimals remain quoted history. Both FD
+spreads are retained, and a non-subtractive Taylor check confirms $O(h^2)$ behavior. Appendix D adds 238/248 frozen
+comparators, including 149/149 Newton/area and 23/23 inertia checks, plus 2/2 printed-rounding controls. Exact
+conditioning-floor digits remain implementation-sensitive. External-neutrino arithmetic adds 71/71 main and 28/28
+independent decimal checks. The original principal inventory remains **152/153**, with F05 retained; new witnesses
+are not used to rewrite that denominator.
+
+**Still open.** The roughly-120-point extended rotation search lacks a complete printed grid. Raw GR trajectories,
+restart arrays and the 0.87 census are unrerun. The separate 87-theorem repository is not built. R13 and R22 remain
+unformalized at statement level, and 33/38 results lack statement-level Lean proofs. Conditional gravitational
+models and citations do not inherit theorem-local certificates. No blanket error-free or Palomar-grade claim is made.
+
+## 9. Comparative-synthesis follow-up — 22 December 2026
+
+The independent 16-direction comparison preserves E8 as the authoritative citation-bearing edition. Its one
+E8-source wording repair is `two relevant Lean modules` to `two inherited Lean modules`, applied identically
+to the live Markdown and generator. The optional zero-citation artifacts remain local study versions and are
+not promoted over this edition. The old unified review's three stale “three formal results” narratives are
+corrected to five; R13 remains partial and 33/38 results remain without statement-level Lean proofs.

@@ -1,0 +1,106 @@
+=== MOVING WALL: EXACT CHART AND FRESH CONTOUR QUADRATURE ===
+y=-0.2 g=[0.984189972285 0.393675988914] det=+0.387451960619 inertia=(2, 0, 0) Perr=3.333e-16 Nerr=4.443e-16 Zerr=1.110e-16
+wall chart y=-0.2: PASS
+y=-0.1 g=[0.998002996005 0.199600599201] det=+0.199201996007 inertia=(2, 0, 0) Perr=2.222e-16 Nerr=1.120e-16 Zerr=5.551e-16
+wall chart y=-0.1: PASS
+y=+0.0 g=[ 1. -0.] det=-0.000000000000 inertia=(1, 0, 1) Perr=1.354e-17 Nerr=5.980e-18 Zerr=1.110e-16
+wall chart y=+0.0: PASS
+y=+0.1 g=[ 1.002003004005 -0.200400600801] det=-0.200802004007 inertia=(1, 1, 0) Perr=2.221e-16 Nerr=2.220e-16 Zerr=5.551e-16
+wall chart y=+0.1: PASS
+y=+0.2 g=[ 1.016194068678 -0.406477627471] det=-0.413060154087 inertia=(1, 1, 0) Perr=8.327e-17 Nerr=8.230e-18 Zerr=2.224e-16
+wall chart y=+0.2: PASS
+m= 32 worst errors P,N,Z = 2.237e-16, 2.253e-16, 3.340e-16
+contour m=32: PASS
+m= 64 worst errors P,N,Z = 2.231e-16, 2.236e-16, 2.238e-16
+contour m=64: PASS
+m=128 worst errors P,N,Z = 3.333e-16, 4.443e-16, 5.551e-16
+contour m=128: PASS
+nonfree null projector direction: PASS
+dP/dy(0,0) =
+ [[0.+0.j 0.+0.j]
+ [0.+1.j 0.+0.j]]
+exact finite-step excess: PASS
+finite-step excess at y=-1/10,h=1/4 = 25000/7980973 = 0.003132450141104349
+fixed-base selected record N=2, Z=log(6)=1.791759469228055
+fixed-base kappa wall 0.6271277514757786: NOT REPRODUCED (probe matrices absent)
+
+=== INERTIA: EXACT TANGENT EXAMPLES; HISTORICAL SAMPLE STATUS ===
+full real rank-one tangent Gram at P=diag(1,0):
+ [[ 0.   0.   0.5  0. ]
+ [ 0.   0.   0.  -0.5]
+ [ 0.5  0.   0.   0. ]
+ [ 0.  -0.5  0.   0. ]]
+eigenvalues: [-0.5 -0.5  0.5  0.5] inertia: (2, 2, 0)
+full four-real-dimensional tangent neutrality: PASS
+self-adjoint base P=[[1,0],[0,0]], tangent D=[[0,-1],[1,0]]
+DP+PD-D=
+ [[0.+0.j 0.+0.j]
+ [0.+0.j 0.+0.j]] D^2=
+ [[-1.+0.j  0.+0.j]
+ [ 0.+0.j -1.+0.j]] q(D)= -1.0
+negative tangent at a self-adjoint projector: PASS
+restricted wall-line Gram at y=0:
+ [[1. 0.]
+ [0. 0.]] inertia: (1, 0, 1)
+restricted wall nullity: PASS
+non-Hermitian P(0,-1/10)=[[1000/1001,10i/1001],[-100i/1001,1/1001]]
+numerical P =
+ [[0.999000999001+0.j            0.            +0.00999000999j]
+ [0.            -0.0999000999j  0.000999000999+0.j           ]]
+restricted g(0,-1/10)=
+ [[0.998002996005 0.            ]
+ [0.             0.199600599201]] inertia: (2, 0, 0)
+non-Hermitian positive-side counterexample: PASS
+printed inertia (48, 0, 49): dimension=97, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (29, 31, 0): dimension=60, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (58, 0, 2): dimension=60, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (28, 32, 0): dimension=60, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (54, 0, 6): dimension=60, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (96, 98, 0): dimension=194, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (97, 97, 0): dimension=194, arithmetic consistent; eigenvalue reproduction unavailable
+printed inertia (96, 97, 1): dimension=194, arithmetic consistent; eigenvalue reproduction unavailable
+Hermitised tuple (54,0,6): 54 positive, 0 negative, 6 zero
+matrix and tangent dimensions: PASS
+194x194 complex real dimension=75272; rank-two full tangent=1536; neutral signature=(768,768)
+historical restricted inertia counts: NOT REPRODUCED (generators and perturbations absent)
+
+=== EINSTEIN SECTOR TRACE AND NORMALIZATION ===
+constant-curvature expansion through x^3: 157*x**3/432 + 17*x**2/24 + 3*x
+Einstein linear/quadratic coefficients: PASS
+quadratic sector sum R^2+Ric^2+Riem^2 = GB+5 Ric^2
+constant curvature: Ric^2=R^2/4, Riem^2=R^2/6, quadratic sum=17R^2/12
+ell_P^2=G, beta=G/(48*pi): ell_P^(-4)*(3 beta R) = 1/(16*pi*G) * R
+Einstein-Hilbert normalization: PASS
+x=beta R=1e-02: exact=3.0071199330157714e-02, through-order-two=3.0070833333333331e-02, residual=3.660e-07
+x=beta R=1e-03: exact=3.0007086970143043e-03, through-order-two=3.0007083333333335e-03, residual=3.637e-10
+x=beta R=1e-04: exact=3.0000708369697375e-04, through-order-two=3.0000708333333337e-04, residual=3.636e-13
+
+=== NEUTRINO CUT IDENTITIES AND SPEED LIMIT ===
+c0^2=0.333333333333333, c1^2=0.266666666666667
+E_B=0.480000000000000, k^2/3=0.480000000000000, half commutator norm^2=0.480000000000000
+q([H,P])=-0.480000000000000, q(-i[H,P])=0.480000000000000, Var_u(H)=0.480000000000000
+neutrino cut identities: PASS
+single-rate link sum: measured=0.235200000000000, formula=0.235200000000000
+single-rate link identity: PASS
+single-rate kappa^2 k^2/3: PASS
+two-rate link sum: measured=0.296640000000000, formula=0.296640000000000
+two-rate link identity: PASS
+two-rate closed formula: PASS
+200 fresh random Hermitian generators: maximum ratio=0.507073, maximum lhs-rhs=-4.856e-03
+random speed-limit bound: PASS
+historical random maximum 0.638720 is seed/generator dependent and does not transfer to this fresh sample
+chain early-time 80-digit evaluation: t=1e-8, N=0.9999999999999999999999998, A=0.9999999999999999520000001, speed ratio=0.9999999953333332632584137
+chain early-time near saturation: PASS
+
+=== REPAIRED EXPONENT TABLE: DECIMAL RECOMPUTATION ===
+touching: predicted=1.9934, measured=1.9956, |deviation|=0.110364202%
+crossing: predicted=1.5154, measured=1.5093, |deviation|=0.402533984%
+crossing table prints 0.401%; displayed four-decimal inputs give 0.402533984%, plausibly hidden precision
+literal half-exponents: PASS
+raw integrated-distance grids absent, so exponents 1.9956 and 1.5093 are NOT independently regenerated
+
+=== SUMMARY ===
+counterexample: P(0,-1/10) is non-Hermitian yet its restricted metric is positive definite
+not reproducible from statements alone: historical restricted inertia eigenvalues; fixed-probe kappa wall; raw clock-fit exponents
+ALL EXECUTED CHECKS PASSED
+script sha256: 8933f96620e29fa1d1b62cb6b4a16d3949478c6d8b24302ea664afe56da8ef6f

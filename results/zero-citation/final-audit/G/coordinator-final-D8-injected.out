@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.scratch/negative-control/repo/results/zero-citation/D8-neutrino-cut-checks.py", line 89, in <module>
+    assert not re.search(r'\\[A-Za-z]*cite[A-Za-z]*\b|\\bib(?:item|liography)\b|\\begin\{thebibliography\}|\[[0-9]+\]|https?://|et al\.',text,re.I)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

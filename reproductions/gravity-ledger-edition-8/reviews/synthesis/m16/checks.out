@@ -1,0 +1,91 @@
+DIRECTION O FINAL CHECKS (fresh combined run)
+Python 3.12.14 NumPy 2.5.3 SymPy 1.14.0 mpmath 1.3.0
+=== A. Exact reciprocity, moving-wall and source-response checks ===
+PASS | R.7 one-partner determinant
+PASS | R.9 symmetric probes
+PASS | R.9 explicit indefinite form
+PASS | R.21 finite-step excess
+PASS | R.21 exact positive sample | 25000/7980973
+PASS | R.21 transported curvature coefficient | (1 - 2*y)/(y**6 - 2*y**3 + 1)
+PASS | R.21 proxy determinant
+PASS | R.32 selected response block
+PASS | R.32 oblique response indefinite
+PASS | R.33 characteristic polynomial
+PASS | R.33 direct negative log response
+PASS | R.35 selected Hessian sign/value | -1/50 + sqrt(5)/50
+PASS | R.35 full Hessian differs
+=== B. Offset speed, saturation and entropy ===
+PASS | offset saturation initial projector
+PASS | offset saturation covariance
+PASS | offset saturation speed | 2*Omega**2
+PASS | offset saturation identity
+PASS | offset random norm identity and bound | 100/100 seeded trials; max dotau^2/(4gS)=0.552500083498
+PASS | same-reference quadratic coefficient
+PASS | different-reference nonzero derivative
+=== C. Regional and cut identities ===
+PASS | regional compression identity
+PASS | regional entropy/trace-norm/row bounds | S=0.98865219, ||B||1=0.8598469, kappa=0.9478162
+PASS | link identity with imaginary diagonal | 5.9045 = 5.9045
+PASS | cut exact ODE
+PASS | cut saturation
+EXPECTED-VIOLATION CONFIRMED | positive damping operator alone is insufficient | dotA^2=1 but 4 E_B A(1-A)=0; E_B=0
+=== D. Covariant and screen branches ===
+PASS | constant-sectional cubic coefficients
+PASS | constant scalar is not constant sectional | quadratic coefficient=33
+PASS | general two-form sector traces (Riemannian) | Tr A2=16.3101645141, R=16.3101645141; Tr A2^2=391.65386858, Riem^2=391.65386858
+PASS | general two-form sector traces (Lorentzian) | Tr A2=20.3950192912, R=20.3950192912; Tr A2^2=904.008223701, Riem^2=904.008223701
+PASS | screen monotonic p=0 | [0.08224670117820002, 0.32087619770014614, 0.7775046341122482, 0.9511106669687749]
+PASS | screen monotonic p=1 | [0.012020564476446434, 0.1723291593901414, 0.7078784756278292, 0.9349992597879369]
+PASS | screen monotonic p=2 | [0.0024352200674805486, 0.11759741179993398, 0.6744155640778147, 0.9269990483239383]
+PASS | screen high root n=100.0 | a-a_N=0.24972291444474145932
+PASS | screen high root n=1000.0 | a-a_N=0.24997222916443753248
+PASS | finite midpoint asymptotic m=1 | ratio=1.0
+PASS | finite midpoint asymptotic m=2 | ratio=1.0
+PASS | finite midpoint asymptotic m=5 | ratio=1.0
+EXPECTED-VIOLATION CONFIRMED | fixed finite spectrum is not the continuum square-root deep law | fixed-m response is exponentially below continuum K_0 t
+=== E. Localized expanded-summary exponent defect ===
+PASS | expanded exponent premise admits a divergent counterexample when n is unrestricted | n=-4: lambda(t_*-tau)=tau^-4, L(d)=Integral_0^d tau^-2 d tau=+infinity
+PASS | n>0 patch witness | n=2 gives L(d)=d^2/2, matching sqrt(c)/(1+n/2) with c=1
+=== F. Stronger readings that really fail ===
+PASS | negative tangent at orthogonal base
+PASS | oblique cap fails on both sides
+EXPECTED-VIOLATION CONFIRMED | det Q>=0 is not a PSD criterion | diag(0,-1)
+SUMMARY: 41/41 independent checks passed; 3/3 intended stronger-reading violations confirmed.
+No author scientific script was run. Random generator seed: 160935. Floating tolerance for matrix identities: 1e-7 absolute; asymptotic tolerances printed per check.
+PASS | identity results/zero-citation/single-paper-expanded.md | a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS | identity results/zero-citation/single-paper-expanded.pdf | 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS | identity results/zero-citation/single-paper.md | 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS | identity results/zero-citation/single-paper.pdf | fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS | identity results/zero-citation/build_single_paper.py | 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS | identity results/edition8/e8.md | b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS | identity results/edition8/build_edition8.py | 1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2
+PASS | Part-I-through-appendices identity except one local proof reference | expanded body chars=191955, simplified body chars=191922
+PASS | expanded missing-n-domain string is exact and unique
+PASS | simplified omits the expanded exponent summary
+PASS | expanded summary has bare gamma
+PASS | simplified omits bad summary and shared body uses Gamma
+PASS | absolute logical-separation wording is shared
+PASS | generator source contains the two expanded-summary origins
+PASS | minimal source patch is unique and well-formed
+PASS | existing generator normalization repairs patched gamma
+PASS | single-paper-expanded PDF page count | 103
+PASS | single-paper-expanded fresh text extraction identity | d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7
+PAGE-MAP | single-paper-expanded | Theorem 6.3 | [11]
+PAGE-MAP | single-paper-expanded | Kept-population speed limit | [14]
+PAGE-MAP | single-paper-expanded | not yet a manuscript | [1, 19]
+PAGE-MAP | single-paper-expanded | Logical separation of the branches | [1, 6]
+PAGE-MAP | single-paper-expanded | Corollary 4.4.1 | [55]
+PAGE-MAP | single-paper-expanded | Theorem 8.13 | [77, 78, 80]
+PASS | single-paper PDF page count | 91
+PASS | single-paper fresh text extraction identity | 995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068
+PAGE-MAP | single-paper | Theorem 6.3 | []
+PAGE-MAP | single-paper | Kept-population speed limit | []
+PAGE-MAP | single-paper | not yet a manuscript | []
+PAGE-MAP | single-paper | Logical separation of the branches | [1, 5]
+PAGE-MAP | single-paper | Corollary 4.4.1 | [43]
+PAGE-MAP | single-paper | Theorem 8.13 | [65, 66, 68]
+PASS | expanded defect pages
+PASS | logical-separation pages
+SUMMARY: 22/22 frozen-input/source/PDF-text checks passed. No visual PDF judgement and no central writes.
+COMBINED SUMMARY: 41/41 mathematical/numerical checks + 22/22 source/PDF-text checks passed; 3/3 intended stronger-reading violations confirmed.
+Earlier checker failures are preserved separately as checks.failed-01.out through checks.failed-05.out and source-checks.failed-01.out.
