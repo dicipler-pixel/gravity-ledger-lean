@@ -122,7 +122,15 @@
   "lean_version": "Lean 4.35.0",
   "source_sha256": {
     "R37.lean": "b54b8f97ddc158a6e4167dae33d3ae1daa174d9263e521fa9acc10040444bb2e",
-    "R37Sharp.lean": "22b7b32b72118363a8c8b849e4b16df74cbc3719d29d34c0e608bd392c638711"
+    "R37Sharp.lean": "74e76776e771afccd6530905b3d3fc4e1cda69e6c776450b24b54bcab672f258"
   },
-  "verdict": "PASS"
+  "verdict": "PASS",
+  "followup_2026-12-23": {
+    "reason": "Branch-sensitive conversion repair for the pinned Lean build; theorem statements unchanged",
+    "build": "lake env lean -j1 -o .lake/build/lib/lean/R37Sharp.olean R37Sharp.lean: exit 0; two unused-rfl linter warnings",
+    "verify": "python3 scripts/verify.py: 38 theorems, standard-only axioms, four false controls rejected",
+    "r37_audit": "lake env lean R37Audit.lean: exit 0; 20 axiom inventories",
+    "leanchecker": "R37Sharp: exit 0",
+    "local_lean": "4.35.0; pinned 4.33.0 CI is a separate required check"
+  }
 }

@@ -88,12 +88,7 @@ lemma hasDerivAt_twoV (c t : ℝ) : HasDerivAt (twoV c) (twoVp c t) t := by
   have hc := harg.cos.ofReal_comp.smul_const twoU
   have hs := (harg.sin.ofReal_comp.const_mul (-Complex.I)).smul_const twoW
   convert hc.add hs using 1
-  · unfold twoV
-    funext y
-    simp only [Pi.add_apply]
-    module
-  · simp only [twoVp, Complex.ofReal_neg, Complex.ofReal_mul]
-    module
+  all_goals first | rfl | (unfold twoV; funext y; simp only [Pi.add_apply]; module) | (simp only [twoVp, Complex.ofReal_neg, Complex.ofReal_mul]; module)
 
 lemma twoH_twoV (c t : ℝ) : twoH c (twoV c t) =
     (c * Real.cos (c * t) : ℂ) • twoW +
@@ -125,10 +120,7 @@ lemma hasDerivAt_twoLevel_population (c t : ℝ) :
   have harg : HasDerivAt (fun x : ℝ => c * x) c t := hasDerivAt_const_mul c
   have hc := harg.cos.mul harg.cos
   convert hc using 1
-  · funext s
-    rw [norm_inner_twoU_twoV_sq]
-    simp only [Pi.mul_apply, pow_two]
-  · ring
+  all_goals first | rfl | (funext s; rw [norm_inner_twoU_twoV_sq]; simp only [Pi.mul_apply, pow_two]) | ring
 
 lemma frobeniusSq_twoH_energy (c : ℝ) :
     frobeniusSq (keptProj twoU ∘L (twoH c ∘L lostProj twoU)) = c ^ 2 := by

@@ -24,7 +24,7 @@ SHA-256 of every checked file is written to `verification/report.json` on each r
 | :--- | :--- | :--- |
 | `GravityRoundTrip.lean` | Statement-level repaired Proposition 4 with explicit `m ≠ n` | `dcde57c61c88bbca664eb4ad290e3ee0965f3179a94e77530eb073b3c44a8cc8` |
 | `R37.lean` | Forward kept-population speed limit and Frobenius bridge | `b54b8f97ddc158a6e4167dae33d3ae1daa174d9263e521fa9acc10040444bb2e` |
-| `R37Sharp.lean` | Exact two-level saturation witness | `22b7b32b72118363a8c8b849e4b16df74cbc3719d29d34c0e608bd392c638711` |
+| `R37Sharp.lean` | Exact two-level saturation witness | `74e76776e771afccd6530905b3d3fc4e1cda69e6c776450b24b54bcab672f258` |
 | `R37Audit.lean` | Twenty axiom inventories for R37 and its sharpness witness | `b6ba1a9f5498296965ce3c6cd3b19519c19a5c090a67ce27938b2c8e5200d941` |
 
 The six `R13*.lean` component modules are retained separately in the review package and are
