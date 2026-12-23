@@ -1,0 +1,35 @@
+stable two-read snapshot attempt 1
+c6423a4156f0edebba8120111ed2cc5ea1e8f87a5f77deeac684887854d5dd0c build_single_paper.py
+4029096ac121894ddc6c376537d1e0c22ba1ed5e5a7232ff161b9820103b6874 single-paper.md
+1c4a5f0b80fc4e45c5cf8e7c0804d9e40530809975074a8d981194edae9cd303 single-paper-manifest.json
+a9e14417c135a5215477830cd0501be00c9b31c0bd8d78da64af3372cfb7b222 D8-neutrino-cut-checks.py
+c360c14c8e0c7a257e659ad56cc19365909643669893f1334c7bcdf0b807566c D8-neutrino-cut-checks.out
+2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521 D1-paper-skeleton-paper_part.md
+2c0074526091a5495ccb7d3d324711bc04843ad25135039abf8cfb104d30adef D2-operators-tangent-paper_part.md
+e197bd37d5b2ad7b5d8e8ffca274a5a807341a636142d981fa29364c32eae282 D3-reciprocity-wall-source-paper_part.md
+d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec D4-stress-baselines-paper_part.md
+2fbac9de527fef04f4f32a40423272c56bee506439b791cce99cc8686ee66114 D5-offset-entropy-paper_part.md
+a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c D6-einstein-leading-paper_part.md
+0d4155bfa58929b75bd23c23065aa291d37023da5957cebba8e0b63e3004dc64 D7-screen-model-paper_part.md
+a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509 D8-neutrino-cut-paper_part.md
+3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41 integration-supplements.md
+manifest self-consistency PASS 206268 bytes 4381 lines
+citation_commands 0 []
+urls_or_identifiers 0 []
+author_year 0 []
+et_al 0 []
+reference_heading 0 []
+markdown_link_or_footnote 0 []
+numeric_candidates 1 [(104, '[0,1]')]
+snapshot build 1 exit 0
+wrote results/zero-citation/single-paper.md: 4381 lines, 206268 bytes
+sha256 4029096ac121894ddc6c376537d1e0c22ba1ed5e5a7232ff161b9820103b6874
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+snapshot build 2 exit 0
+wrote results/zero-citation/single-paper.md: 4381 lines, 206268 bytes
+sha256 4029096ac121894ddc6c376537d1e0c22ba1ed5e5a7232ff161b9820103b6874
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+two snapshot builds and accepted snapshot: BYTE-IDENTICAL
+current generator line 200:     r"https?://", r"\\cite\b", r"\\bibliography\b", r"\barxiv\b", r"\bdoi\b",
+current D8 line 89: assert not re.search(r'\\cite|\\bibliography|\[[0-9]+\]|https?://|et al\.',text,re.I)
+SNAPSHOT AUDIT COMPLETED

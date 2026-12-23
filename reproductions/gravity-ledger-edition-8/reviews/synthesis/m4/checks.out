@@ -1,0 +1,18 @@
+PASS hash expanded: a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256; bytes=237359; lines=4855
+PASS hash simplified: 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef; bytes=205414; lines=4368
+PASS hash e8: b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c; bytes=167340; lines=1316
+PASS body: 4200 lines in each; sole replacement expanded 983, simplified 496; all other 4199 lines identical
+PASS body change: deleted front-Lemma-0.1 dependency only; proof remains direct and self-contained
+INVENTORY expanded: statements=225; displays=629; proof_markers=113; tags=104
+  part lines: {"Appendix A": 51, "Appendix B": 33, "Front": 16, "Part 0": 639, "Part I": 428, "Part II": 1162, "Part III": 506, "Part IV": 503, "Part V": 473, "Part VI": 549, "Part VII": 495}
+INVENTORY simplified: statements=177; displays=553; proof_markers=109; tags=104
+  part lines: {"Appendix A": 51, "Appendix B": 33, "Front": 16, "Part 0": 152, "Part I": 428, "Part II": 1162, "Part III": 506, "Part IV": 503, "Part V": 473, "Part VI": 549, "Part VII": 495}
+PASS shared-body inventory: 173 statements and 546 display equations byte-identical at fixed -487-line offset
+PASS simplified navigation: all parsed statement references and 141 prose equation-tag occurrences resolve; no duplicate statement labels or equation tags within a part
+PASS removed-name scan: no dangling Lemma 0.1/0.2/0.3, Theorem 0.4, DRIVE, or Gap references
+PARITY EXCEPTION 1: expanded 406-411 includes full relative-entropy equality case; simplified/shared body proves nonnegativity and converse only
+PARITY EXCEPTION 2: expanded 108-112 includes repeated-copy N_m=mN,Z_m=mZ; simplified retains unit-block/scaling identities, not that explicit example
+DOWNSTREAM: no shared proof cites either omitted passage; Appendix A.4 nevertheless asserts general direct-sum additivity without a general displayed identity
+PASS outline census: all 45 provisional outline entries mapped; Theorem 7.4 is the sole strengthened result without full body retention
+PASS removed-equation census: 76 displays mapped; 1 have a byte-identical body display and the rest are reformulated/proved under their mapped body entry
+WROTE inventories, outline map, full diff and JSON summary under .

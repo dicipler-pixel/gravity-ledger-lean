@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "review_id": "smxz9bl8j",
+  "captured_utc": "2026-12-22T22:15:43Z",
+  "root_convention": "All paths are relative to the project root; lines means LF byte count, matching the generators' manifests.",
+  "artifacts": [
+    {
+      "id": "expanded_md",
+      "path": "results/zero-citation/single-paper-expanded.md",
+      "sha256": "a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256",
+      "bytes": 237359,
+      "lines": 4855
+    },
+    {
+      "id": "expanded_pdf",
+      "path": "results/zero-citation/single-paper-expanded.pdf",
+      "sha256": "8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908",
+      "bytes": 459565,
+      "pages": 103
+    },
+    {
+      "id": "expanded_pdf_text",
+      "path": "results/zero-citation/single-paper-expanded-pdf.txt",
+      "sha256": "d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7",
+      "bytes": 337439,
+      "lines": 5451
+    },
+    {
+      "id": "expanded_manifest",
+      "path": "results/zero-citation/single-paper-expanded-manifest.json",
+      "sha256": "9fad7454fd48f0209792cadc4d22c4259d4aefd8cd020300450e32d65c6ba7bb",
+      "bytes": 1165,
+      "lines": 17
+    },
+    {
+      "id": "simplified_md",
+      "path": "results/zero-citation/single-paper.md",
+      "sha256": "8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef",
+      "bytes": 205414,
+      "lines": 4368
+    },
+    {
+      "id": "simplified_pdf",
+      "path": "results/zero-citation/single-paper.pdf",
+      "sha256": "fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50",
+      "bytes": 407583,
+      "pages": 91
+    },
+    {
+      "id": "simplified_pdf_text",
+      "path": "results/zero-citation/single-paper-pdf.txt",
+      "sha256": "995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068",
+      "bytes": 294361,
+      "lines": 4831
+    },
+    {
+      "id": "simplified_manifest",
+      "path": "results/zero-citation/single-paper-manifest.json",
+      "sha256": "24e3776554416d1250c5dc0a07d71efc4dd7ef9f143870f3f801ae703896e378",
+      "bytes": 1156,
+      "lines": 17
+    },
+    {
+      "id": "zero_generator",
+      "path": "results/zero-citation/build_single_paper.py",
+      "sha256": "99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9",
+      "bytes": 20757,
+      "lines": 399
+    },
+    {
+      "id": "e8_md",
+      "path": "results/edition8/e8.md",
+      "sha256": "b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c",
+      "bytes": 167340,
+      "lines": 1316
+    },
+    {
+      "id": "e8_generator",
+      "path": "results/edition8/build_edition8.py",
+      "sha256": "1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2",
+      "bytes": 80752,
+      "lines": 542
+    },
+    {
+      "id": "e8_pdf",
+      "path": "results/edition8/Gravity_Paper_Edition_8.pdf",
+      "sha256": "7b469062da560fd0312ed2ea047459a1f883faaca0bcbb9fb4c8aebb78133e30",
+      "bytes": 779347,
+      "pages": 43
+    },
+    {
+      "id": "e8_html",
+      "path": "results/edition8/Gravity_Paper_Edition_8.html",
+      "sha256": "8c4f38e7b0365fa1778fadc918e0ccc650141f1a10742076bb107cdc5b301e39",
+      "bytes": 636940,
+      "lines": 5236
+    },
+    {
+      "id": "e8_pdf_text",
+      "path": "results/edition8/e8_pdf.txt",
+      "sha256": "0bd7e779937c772772652cf68aae89834b95f463af5a5738bdfb308c7c0890bf",
+      "bytes": 181064,
+      "lines": 2459
+    },
+    {
+      "id": "e8_source_zip",
+      "path": "results/edition8/Gravity_Paper_Edition_8_source.zip",
+      "sha256": "a2bd8e22a696e04874db4fc5c3f04c00328307d6bc983d4d431e3c14b2a8a3b9",
+      "bytes": 300660
+    },
+    {
+      "id": "e8_review",
+      "path": "reproductions/gravity-ledger-edition-8/REPORT.md",
+      "sha256": "dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f",
+      "bytes": 62008,
+      "lines": 413
+    },
+    {
+      "id": "zero_final_status",
+      "path": "results/zero-citation/FINAL-STATUS.md",
+      "sha256": "9549662922ac95e4585f43d9c49470f72f61b65832704736871053f2720e0202",
+      "bytes": 2995,
+      "lines": 40
+    },
+    {
+      "id": "zero_integration_notes",
+      "path": "results/zero-citation/INTEGRATION-NOTES.md",
+      "sha256": "347714ee63d032629acefc2ee3062dac17214d274d86a7513107f94045c02705",
+      "bytes": 6159,
+      "lines": 93
+    },
+    {
+      "id": "e8_review_readme",
+      "path": "reproductions/gravity-ledger-edition-8/README.md",
+      "sha256": "d63559af7c2ec838358814b49eb97906c88f1c438b4d1e66757a8bb7a44ee159",
+      "bytes": 2374,
+      "lines": 24
+    },
+    {
+      "id": "e8_handover",
+      "path": "results/edition8/DEPOSIT-HANDOVER.md",
+      "sha256": "e61f3b1cb968d2a23137b552b39198fbf0fb07ec563084c669b546060d14293b",
+      "bytes": 7872,
+      "lines": 91
+    },
+    {
+      "id": "d6_source",
+      "path": "results/zero-citation/D6-einstein-leading-paper_part.md",
+      "sha256": "a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c",
+      "bytes": 19679,
+      "lines": 546
+    },
+    {
+      "id": "d1_source",
+      "path": "results/zero-citation/D1-paper-skeleton-paper_part.md",
+      "sha256": "2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521",
+      "bytes": 44779,
+      "lines": 638
+    },
+    {
+      "id": "d8_source",
+      "path": "results/zero-citation/D8-neutrino-cut-paper_part.md",
+      "sha256": "a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509",
+      "bytes": 28808,
+      "lines": 519
+    },
+    {
+      "id": "integration_supplements",
+      "path": "results/zero-citation/integration-supplements.md",
+      "sha256": "3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41",
+      "bytes": 7151,
+      "lines": 123
+    },
+    {
+      "id": "final_audit_g_referee",
+      "path": "results/zero-citation/final-audit/G/referee_audit.py",
+      "sha256": "5127205bc3bfe4d5b8f8b003188ff255a5577f9041c9be8b072d16410ef526a9",
+      "bytes": 6615,
+      "lines": 114
+    },
+    {
+      "id": "d4_source",
+      "path": "results/zero-citation/D4-stress-baselines-paper_part.md",
+      "sha256": "d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec",
+      "bytes": 24731,
+      "lines": 492
+    }
+  ],
+  "pdf_text_pairs": [
+    [
+      "expanded_pdf",
+      "expanded_pdf_text"
+    ],
+    [
+      "simplified_pdf",
+      "simplified_pdf_text"
+    ],
+    [
+      "e8_pdf",
+      "e8_pdf_text"
+    ]
+  ],
+  "zero_manifest_pairs": [
+    [
+      "expanded_manifest",
+      "expanded_md"
+    ],
+    [
+      "simplified_manifest",
+      "simplified_md"
+    ]
+  ]
+}

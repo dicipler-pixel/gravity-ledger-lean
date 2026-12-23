@@ -1,0 +1,90 @@
+DIRECTION N — CONSOLIDATED CURRENT CHECKS
+See evidence/failed-checks.md for rejected build recipes and checker calibration failures.
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.pdf: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.pdf: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md: OK
+PASS simplified_sha256: fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS simplified_layout_page_count: 91
+PASS simplified_bbox_page_count: 91
+PASS simplified_letter_boxes: [(612.0, 792.0)]
+PASS simplified_raster_page_count: 91
+PASS expanded_sha256: 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS expanded_layout_page_count: 103
+PASS expanded_bbox_page_count: 103
+PASS expanded_letter_boxes: [(612.0, 792.0)]
+PASS expanded_raster_page_count: 103
+PASS no_blank_simplified_pages: []
+PASS printed_footers_match_physical_pages: []
+PASS no_physical_edge_ink: [(91, 'inside_36pt_margin_ink', 120)]
+PASS one_localized_severe_text_overflow: lines=1
+DEFECT simplified p91 / expanded p103: final reproducibility filename crosses the nominal text margin; raster near-margin flags=[(91, 'inside_36pt_margin_ink', 120)]
+RASTER dark-pixel density min/max pages: (41059, 20) / (129344, 90)
+PASS expanded_two_localized_severe_text_overflows: lines=2
+DEFECT expanded p19: fixed-probe numerical threshold crosses nominal margin; expanded p103 shares Appendix B defect
+PASS overlap_candidates_frozen_census: candidates=10 pages=[4, 22, 28, 44, 54, 67, 85, 89]
+PASS markdown_pipe_table_census: separator_zero_based_and_data_rows=[(1117, 3), (2237, 10), (3214, 16), (4256, 14)]
+PASS split_table_headers_repeat: moving wall pp26-27; screen pp87-88
+PASS simplified_clean_unicode_extraction: replacement=0 controls=0
+PASS expanded_clean_unicode_extraction: replacement=0 controls=0
+PASS simplified_ghostscript_all_pages_inside_mediabox: pages=91 outside=[]
+GS simplified largest x2 (pt): [(590.399982, 91), (541.619983, 5), (541.187983, 90), (541.187983, 89)]
+PASS expanded_ghostscript_all_pages_inside_mediabox: pages=103 outside=[]
+GS expanded largest x2 (pt): [(590.399982, 103), (554.183983, 19), (541.619983, 16), (541.187983, 102)]
+PASS outline_matches_markdown_heading_count: outline=100 markdown=100
+PASS outline_titles_match_markdown_order: matched=100
+PASS all_outline_destinations_exist: []
+PASS outline_targets_contain_their_headings: []
+PASS all_link_annotations_resolve_inside_page: links=100 bad=[]
+PASS toc_link_sequence_matches_outline: links=100 outline=100
+PASS visible_toc_entry_count: 100
+PASS visible_toc_page_numbers_match_targets: mismatches=[]
+PASS simplified_all_fonts_embedded_subset_unicode: fonts=11
+PASS expanded_all_fonts_embedded_subset_unicode: fonts=11
+PASS exact_common_pages_pixel_identical_excluding_footer: exact_text_pages=65
+CHANGED_OR_REFLOWED simplified pages (no exact expanded page body): [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
+PASS contact_sheet_coverage: ['pages-01-16.png', 'pages-17-32.png', 'pages-33-48.png', 'pages-49-64.png', 'pages-65-80.png', 'pages-81-91.png']
+PASS all_changed_pages_have_standalone_rasters: 26
+ASCII raster census: raster-ascii.txt; standalone flagged pages: [4, 22, 26, 27, 28, 44, 49, 54, 67, 68, 85, 87, 88, 89, 91]
+LIMIT: automated raster geometry and contact/ASCII inspection are not PDF/UA accessibility certification; source PDF is untagged.
+AUDIT_RESULT integrity_failures=[]
+PASS simplified_input_md_sha256: 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS simplified_pandoc_exit: 0
+PASS simplified_page_count: 91
+PASS simplified_text_byte_identical: 995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068
+PASS simplified_central_extraction_matches: 995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068
+PASS simplified_all_page_rasters_pixel_identical: pages=91 differences=[] total=0
+INFO simplified unique_overfull_warnings={('49.4063pt too wide', '5968--5976'): 4}
+INFO simplified candidate_binary_sha256=4ea9911b145d86e809ab2741f15e820f1644a785970a57e76deaaa4698bae172 (not expected stable)
+PASS expanded_input_md_sha256: a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS expanded_pandoc_exit: 0
+PASS expanded_page_count: 103
+PASS expanded_text_byte_identical: d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7
+PASS expanded_central_extraction_matches: d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7
+PASS expanded_all_page_rasters_pixel_identical: pages=103 differences=[] total=0
+INFO expanded unique_overfull_warnings={('13.52841pt too wide', '1106--1114'): 4, ('49.4063pt too wide', '6666--6674'): 4}
+INFO expanded candidate_binary_sha256=9f103b956be10cbae7cdf58e4aaae87471fd0fe3e1d52eb11657e9e2787b89fa (not expected stable)
+REBUILD_RESULT failures=[]
+PASS apply_candidate-appendix-b-margin: 0
+PASS apply_candidate-expanded-p19-margin: 0
+PASS simplified_patched_generator: 0
+PASS simplified_patched_md_sha256: e2af19da09f1c1dbafaade5ff07cbe430a2ece542e6f281758a0b8b222850c3a
+PASS simplified_candidate_pandoc: 0
+PASS simplified_candidate_no_overfull: occurrences=0
+PASS simplified_candidate_page_count: 91
+PASS simplified_candidate_changed_text_pages: [91]
+PASS simplified_candidate_no_severe_horizontal_overflow: []
+PASS simplified_candidate_changed_raster_pages: [91]
+PASS expanded_patched_generator: 0
+PASS expanded_patched_md_sha256: b4fcc1f9b12202ccdbd905448f9da0e08e0fa17c6006901b63495bb690448fac
+PASS expanded_candidate_pandoc: 0
+PASS expanded_candidate_no_overfull: occurrences=0
+PASS expanded_candidate_page_count: 103
+PASS expanded_candidate_changed_text_pages: [19, 103]
+PASS expanded_candidate_no_severe_horizontal_overflow: []
+PASS expanded_candidate_changed_raster_pages: [19, 103]
+CANDIDATE_RESULT failures=[]; no central file was modified
+TEXT EXTRACTION SHA256
+995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m15/evidence/simplified-layout.txt
+d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m15/evidence/expanded-layout.txt
+END CONSOLIDATED CHECKS

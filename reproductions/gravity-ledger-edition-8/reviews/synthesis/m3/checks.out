@@ -1,0 +1,427 @@
+
+
+######## python3 -u audit_identity.py ########
+
+== Frozen source and artifact identities ==
+PASS: exists: results/zero-citation/single-paper-expanded.md
+PASS: bytes: results/zero-citation/single-paper-expanded.md -- 237359 vs 237359
+PASS: sha256: results/zero-citation/single-paper-expanded.md -- a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: exists: results/zero-citation/single-paper-expanded.pdf
+PASS: bytes: results/zero-citation/single-paper-expanded.pdf -- 459565 vs 459565
+PASS: sha256: results/zero-citation/single-paper-expanded.pdf -- 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS: exists: results/zero-citation/single-paper.md
+PASS: bytes: results/zero-citation/single-paper.md -- 205414 vs 205414
+PASS: sha256: results/zero-citation/single-paper.md -- 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: exists: results/zero-citation/single-paper.pdf
+PASS: bytes: results/zero-citation/single-paper.pdf -- 407583 vs 407583
+PASS: sha256: results/zero-citation/single-paper.pdf -- fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS: exists: results/zero-citation/build_single_paper.py
+PASS: bytes: results/zero-citation/build_single_paper.py -- 20757 vs 20757
+PASS: sha256: results/zero-citation/build_single_paper.py -- 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS: exists: results/edition8/e8.md
+PASS: bytes: results/edition8/e8.md -- 167340 vs 167340
+PASS: sha256: results/edition8/e8.md -- b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS: exists: results/edition8/build_edition8.py
+PASS: bytes: results/edition8/build_edition8.py -- 80752 vs 80752
+PASS: sha256: results/edition8/build_edition8.py -- 1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2
+PASS: exists: results/edition8/Gravity_Paper_Edition_8.pdf
+PASS: bytes: results/edition8/Gravity_Paper_Edition_8.pdf -- 779347 vs 779347
+PASS: sha256: results/edition8/Gravity_Paper_Edition_8.pdf -- 7b469062da560fd0312ed2ea047459a1f883faaca0bcbb9fb4c8aebb78133e30
+PASS: exists: results/edition8/Gravity_Paper_Edition_8.html
+PASS: bytes: results/edition8/Gravity_Paper_Edition_8.html -- 636940 vs 636940
+PASS: sha256: results/edition8/Gravity_Paper_Edition_8.html -- 8c4f38e7b0365fa1778fadc918e0ccc650141f1a10742076bb107cdc5b301e39
+PASS: exists: results/edition8/Gravity_Paper_Edition_8_source.zip
+PASS: bytes: results/edition8/Gravity_Paper_Edition_8_source.zip -- 300660 vs 300660
+PASS: sha256: results/edition8/Gravity_Paper_Edition_8_source.zip -- a2bd8e22a696e04874db4fc5c3f04c00328307d6bc983d4d431e3c14b2a8a3b9
+PASS: exists: results/edition8/e8_pdf.txt
+PASS: bytes: results/edition8/e8_pdf.txt -- 181064 vs 181064
+PASS: sha256: results/edition8/e8_pdf.txt -- 0bd7e779937c772772652cf68aae89834b95f463af5a5738bdfb308c7c0890bf
+PASS: exists: .scratch/e8/e7_figs.md
+PASS: bytes: .scratch/e8/e7_figs.md -- 119799 vs 119799
+PASS: sha256: .scratch/e8/e7_figs.md -- df29576637b29b8c413a759deacd6c2864c04fc7955e63920db042684f0b2dd4
+PASS: exists: reproductions/gravity-ledger-edition-8/source/e8.md
+PASS: bytes: reproductions/gravity-ledger-edition-8/source/e8.md -- 133117 vs 133117
+PASS: sha256: reproductions/gravity-ledger-edition-8/source/e8.md -- b2bae822ce44161c506b7694e3a4a5eb2b755121def30567150c47f93c04d512
+PASS: exists: reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf
+PASS: bytes: reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf -- 702872 vs 702872
+PASS: sha256: reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf -- 7b645895df9ca1fba3d1f620dc29c2807fca8ad62f5cb893edf7a3831cce2fbf
+
+== Markdown line counts and manifests ==
+PASS: newline count: results/zero-citation/single-paper-expanded.md -- 4855 vs 4855
+PASS: newline count: results/zero-citation/single-paper.md -- 4368 vs 4368
+PASS: newline count: results/edition8/e8.md -- 1316 vs 1316
+PASS: manifest output hash: single-paper-expanded
+PASS: manifest output bytes: single-paper-expanded
+PASS: manifest output lines: single-paper-expanded
+PASS: manifest exactly eight D sources: single-paper-expanded
+PASS: manifest source single-paper-expanded: D1-paper-skeleton-paper_part.md
+PASS: manifest source single-paper-expanded: D2-operators-tangent-paper_part.md
+PASS: manifest source single-paper-expanded: D3-reciprocity-wall-source-paper_part.md
+PASS: manifest source single-paper-expanded: D4-stress-baselines-paper_part.md
+PASS: manifest source single-paper-expanded: D5-offset-entropy-paper_part.md
+PASS: manifest source single-paper-expanded: D6-einstein-leading-paper_part.md
+PASS: manifest source single-paper-expanded: D7-screen-model-paper_part.md
+PASS: manifest source single-paper-expanded: D8-neutrino-cut-paper_part.md
+PASS: manifest supplement: single-paper-expanded
+PASS: manifest output hash: single-paper
+PASS: manifest output bytes: single-paper
+PASS: manifest output lines: single-paper
+PASS: manifest exactly eight D sources: single-paper
+PASS: manifest source single-paper: D1-paper-skeleton-paper_part.md
+PASS: manifest source single-paper: D2-operators-tangent-paper_part.md
+PASS: manifest source single-paper: D3-reciprocity-wall-source-paper_part.md
+PASS: manifest source single-paper: D4-stress-baselines-paper_part.md
+PASS: manifest source single-paper: D5-offset-entropy-paper_part.md
+PASS: manifest source single-paper: D6-einstein-leading-paper_part.md
+PASS: manifest source single-paper: D7-screen-model-paper_part.md
+PASS: manifest source single-paper: D8-neutrino-cut-paper_part.md
+PASS: manifest supplement: single-paper
+
+== Actual PDF metadata and fresh layout extraction ==
+PASS: pdfinfo exit: results/zero-citation/single-paper-expanded.pdf
+PASS: PDF pages: results/zero-citation/single-paper-expanded.pdf -- 103
+PASS: PDF unencrypted: results/zero-citation/single-paper-expanded.pdf
+PASS: pdftotext -layout exit: results/zero-citation/single-paper-expanded.pdf
+PASS: fresh PDF layout text equals stored: results/zero-citation/single-paper-expanded.pdf -- fresh=d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7 stored=d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7
+PASS: pdfinfo exit: results/zero-citation/single-paper.pdf
+PASS: PDF pages: results/zero-citation/single-paper.pdf -- 91
+PASS: PDF unencrypted: results/zero-citation/single-paper.pdf
+PASS: pdftotext -layout exit: results/zero-citation/single-paper.pdf
+PASS: fresh PDF layout text equals stored: results/zero-citation/single-paper.pdf -- fresh=995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068 stored=995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068
+PASS: pdfinfo exit: results/edition8/Gravity_Paper_Edition_8.pdf
+PASS: PDF pages: results/edition8/Gravity_Paper_Edition_8.pdf -- 43
+PASS: PDF unencrypted: results/edition8/Gravity_Paper_Edition_8.pdf
+PASS: pdftotext -layout exit: results/edition8/Gravity_Paper_Edition_8.pdf
+PASS: fresh PDF layout text equals stored: results/edition8/Gravity_Paper_Edition_8.pdf -- fresh=0bd7e779937c772772652cf68aae89834b95f463af5a5738bdfb308c7c0890bf stored=0bd7e779937c772772652cf68aae89834b95f463af5a5738bdfb308c7c0890bf
+PASS: pdfinfo exit: reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf
+PASS: PDF pages: reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf -- 36
+PASS: PDF unencrypted: reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf
+
+== E8 nine-member source package ==
+PASS: ZIP exact ordered member list -- ['e8.md', 'build_edition8.py', 'check_bridge.py', 'check_bridge.out', 'fig1.png', 'fig2.png', 'EDITION-8-CHANGES.md', 'E8-ERRATA.md', 'Gravity_Paper_Edition_8_description.html']
+PASS: ZIP CRC test
+PASS: ZIP member byte-identical to current file: e8.md
+PASS: ZIP member byte-identical to current file: build_edition8.py
+PASS: ZIP member byte-identical to current file: check_bridge.py
+PASS: ZIP member byte-identical to current file: check_bridge.out
+PASS: ZIP member byte-identical to current file: fig1.png
+PASS: ZIP member byte-identical to current file: fig2.png
+PASS: ZIP member byte-identical to current file: EDITION-8-CHANGES.md
+PASS: ZIP member byte-identical to current file: E8-ERRATA.md
+PASS: ZIP member byte-identical to current file: Gravity_Paper_Edition_8_description.html
+PASS: CONFIRMED PACKAGE LIMITATION: E8 generator's required Edition 7 export is absent from ZIP
+
+== Generator scope and PDF recipe availability ==
+PASS: zero-citation generator writes Markdown/manifests only; no PDF build is implemented
+PASS: E8 generator writes Markdown only; no PDF/HTML build is implemented
+PASS: CONFIRMED REPRODUCIBILITY LIMITATION: no checked-in zero-citation PDF recipe found -- []
+
+== Filesystem inventory and exact-copy census (excluding .git/.lake/.ultramath) ==
+COPIES  1 .scratch/e8/e7_figs.md
+  .scratch/e8/e7_figs.md
+COPIES  1 reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf
+  reproductions/gravity-ledger-edition-8/source/Gravity_Paper_Edition_8.pdf
+COPIES  1 reproductions/gravity-ledger-edition-8/source/e8.md
+  reproductions/gravity-ledger-edition-8/source/e8.md
+COPIES  3 results/edition8/Gravity_Paper_Edition_8.html
+  .scratch/open-parts-build/candidate.html
+  .scratch/open-parts-closeout-audit/candidate.html
+  results/edition8/Gravity_Paper_Edition_8.html
+COPIES  2 results/edition8/Gravity_Paper_Edition_8.pdf
+  .scratch/open-parts-build/candidate.pdf
+  results/edition8/Gravity_Paper_Edition_8.pdf
+COPIES  1 results/edition8/Gravity_Paper_Edition_8_source.zip
+  results/edition8/Gravity_Paper_Edition_8_source.zip
+COPIES  1 results/edition8/build_edition8.py
+  results/edition8/build_edition8.py
+COPIES  5 results/edition8/e8.md
+  .scratch/open-parts-build/e8.md
+  .scratch/open-parts-closeout-audit/e8.md
+  .scratch/open-parts-closeout-audit/generated.md
+  .scratch/open-parts-integrated.md
+  results/edition8/e8.md
+COPIES  3 results/edition8/e8_pdf.txt
+  .scratch/open-parts-build/candidate_pdf.txt
+  .scratch/open-parts-closeout-audit/candidate_pdf.txt
+  results/edition8/e8_pdf.txt
+COPIES  1 results/zero-citation/D1-paper-skeleton-paper_part.md
+  results/zero-citation/D1-paper-skeleton-paper_part.md
+COPIES  1 results/zero-citation/D2-operators-tangent-paper_part.md
+  results/zero-citation/D2-operators-tangent-paper_part.md
+COPIES  1 results/zero-citation/D3-reciprocity-wall-source-paper_part.md
+  results/zero-citation/D3-reciprocity-wall-source-paper_part.md
+COPIES  1 results/zero-citation/D4-stress-baselines-paper_part.md
+  results/zero-citation/D4-stress-baselines-paper_part.md
+COPIES  1 results/zero-citation/D5-offset-entropy-paper_part.md
+  results/zero-citation/D5-offset-entropy-paper_part.md
+COPIES  1 results/zero-citation/D6-einstein-leading-paper_part.md
+  results/zero-citation/D6-einstein-leading-paper_part.md
+COPIES  1 results/zero-citation/D7-screen-model-paper_part.md
+  results/zero-citation/D7-screen-model-paper_part.md
+COPIES  1 results/zero-citation/D8-neutrino-cut-paper_part.md
+  results/zero-citation/D8-neutrino-cut-paper_part.md
+COPIES  1 results/zero-citation/build_single_paper.py
+  results/zero-citation/build_single_paper.py
+COPIES  1 results/zero-citation/integration-supplements.md
+  results/zero-citation/integration-supplements.md
+COPIES  1 results/zero-citation/single-paper-expanded.md
+  results/zero-citation/single-paper-expanded.md
+COPIES  1 results/zero-citation/single-paper-expanded.pdf
+  results/zero-citation/single-paper-expanded.pdf
+COPIES  1 results/zero-citation/single-paper.md
+  results/zero-citation/single-paper.md
+COPIES  1 results/zero-citation/single-paper.pdf
+  results/zero-citation/single-paper.pdf
+
+Wrote .ultramath/smxz9bl8j/m3/identity.json and .ultramath/smxz9bl8j/m3/source-inventory.tsv
+SUMMARY: 104/104 checks passed
+
+######## audit_identity.py exit=0 ########
+
+
+######## python3 -u rebuild.py ########
+
+== Isolated zero-citation deterministic Markdown builds ==
+single-paper run 1: exit=0
+wrote results/zero-citation/single-paper.md: 4368 lines, 205414 bytes
+sha256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+PASS: single-paper generator run 1 exit 0
+PASS: single-paper run 1 Markdown byte-identical to frozen central output -- 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: single-paper run 1 manifest byte-identical to frozen central manifest -- 24e3776554416d1250c5dc0a07d71efc4dd7ef9f143870f3f801ae703896e378
+single-paper run 2: exit=0
+wrote results/zero-citation/single-paper.md: 4368 lines, 205414 bytes
+sha256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+PASS: single-paper generator run 2 exit 0
+PASS: single-paper run 2 Markdown byte-identical to frozen central output -- 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: single-paper run 2 manifest byte-identical to frozen central manifest -- 24e3776554416d1250c5dc0a07d71efc4dd7ef9f143870f3f801ae703896e378
+PASS: single-paper two isolated runs are byte-identical
+single-paper-expanded run 1: exit=0
+wrote results/zero-citation/single-paper-expanded.md: 4855 lines, 237359 bytes
+sha256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+PASS: single-paper-expanded generator run 1 exit 0
+PASS: single-paper-expanded run 1 Markdown byte-identical to frozen central output -- a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: single-paper-expanded run 1 manifest byte-identical to frozen central manifest -- 9fad7454fd48f0209792cadc4d22c4259d4aefd8cd020300450e32d65c6ba7bb
+single-paper-expanded run 2: exit=0
+wrote results/zero-citation/single-paper-expanded.md: 4855 lines, 237359 bytes
+sha256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+PASS: single-paper-expanded generator run 2 exit 0
+PASS: single-paper-expanded run 2 Markdown byte-identical to frozen central output -- a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: single-paper-expanded run 2 manifest byte-identical to frozen central manifest -- 9fad7454fd48f0209792cadc4d22c4259d4aefd8cd020300450e32d65c6ba7bb
+PASS: single-paper-expanded two isolated runs are byte-identical
+
+== Current zero-citation citation-scanner negative control ==
+injected \citep build (expected failure): exit=1
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m3/negative-sandbox/results/zero-citation/build_single_paper.py", line 371, in <module>
+    assert not re.search(pattern, manuscript, re.I), pattern
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: \\[A-Za-z]*cite[A-Za-z]*\b
+PASS: expected nonzero exit for injected \citep
+PASS: injected citation reaches generator assertion
+PASS: failed citation build emits no Markdown output
+
+== Current E8 deterministic Markdown regeneration ==
+E8 run 1: exit=0
+wrote /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m3/e8-regenerated-1.md 166999 chars
+PASS: E8 generator run 1 exit 0
+PASS: E8 run 1 byte-identical to frozen current e8.md -- b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+E8 run 2: exit=0
+wrote /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m3/e8-regenerated-2.md 166999 chars
+PASS: E8 generator run 2 exit 0
+PASS: E8 run 2 byte-identical to frozen current e8.md -- b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS: E8 two regeneration outputs are byte-identical
+
+== E8 ZIP-alone regeneration test and minimal one-file repair test ==
+ZIP-alone default build (expected failure): exit=1
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m3/package-test/build_edition8.py", line 7, in <module>
+    s = open(src, encoding='utf-8').read()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '.scratch/e8/e7_figs.md'
+PASS: ZIP alone cannot run its bundled generator
+PASS: ZIP-alone failure is specifically missing e7_figs.md
+ZIP plus exact e7_figs.md (candidate minimal package repair): exit=0
+wrote regenerated.md 166999 chars
+PASS: ZIP plus e7_figs.md generator exit 0
+PASS: one-file package addition is sufficient for byte-identical regeneration
+
+== Central-input immutability check ==
+PASS: central file unchanged: results/zero-citation/build_single_paper.py
+PASS: central file unchanged: results/zero-citation/integration-supplements.md
+PASS: central file unchanged: results/zero-citation/D1-paper-skeleton-paper_part.md
+PASS: central file unchanged: results/zero-citation/D2-operators-tangent-paper_part.md
+PASS: central file unchanged: results/zero-citation/D3-reciprocity-wall-source-paper_part.md
+PASS: central file unchanged: results/zero-citation/D4-stress-baselines-paper_part.md
+PASS: central file unchanged: results/zero-citation/D5-offset-entropy-paper_part.md
+PASS: central file unchanged: results/zero-citation/D6-einstein-leading-paper_part.md
+PASS: central file unchanged: results/zero-citation/D7-screen-model-paper_part.md
+PASS: central file unchanged: results/zero-citation/D8-neutrino-cut-paper_part.md
+PASS: central file unchanged: results/edition8/build_edition8.py
+PASS: central file unchanged: .scratch/e8/e7_figs.md
+PASS: central file unchanged: results/zero-citation/single-paper.md
+PASS: central file unchanged: results/zero-citation/single-paper-expanded.md
+PASS: central file unchanged: results/edition8/e8.md
+Wrote .ultramath/smxz9bl8j/m3/build-results.json
+SUMMARY: 41/41 checks passed
+
+######## rebuild.py exit=0 ########
+
+
+######## python3 -u audit_map.py ########
+
+== Historical target availability ==
+PASS: 206268-byte H/G audit snapshot is available at its recorded hash
+PASS: E8 pre-repair baseline is available at its recorded hash
+PASS: CONFIRMED AUDIT-MAP LIMITATION: original 199490-byte draft is not retained centrally -- []
+
+== Exact diffs between identifiable stages ==
+PASS: H snapshot -> current simplified exact line deltas -- {'added': 45, 'removed': 58, 'hunks': 11, 'diff_sha256': 'b5d10332a76a96940254530ef362c119a39ed2c8fb9856c529763089acbe686b'}
+PASS: simplified -> expanded exact line/hunk deltas -- {'added': 516, 'removed': 29, 'hunks': 5, 'diff_sha256': '44ac91bf7682d258a4b06c98af6ee3100a50cabf226e1d6df5ea27a28cea93e8'}
+PASS: E8 baseline -> current exact line deltas -- {'added': 202, 'removed': 60, 'hunks': 32, 'diff_sha256': 'd4bf1385f14bb2070e1d6c59a37bb3fb0edf22b65eff86b357b59a58e88c4e41'}
+
+== Expanded/simplified part identity ==
+PASS: exactly Parts II–VII plus two appendices selected -- ['# Part II — Reciprocity, moving wall, and source response', '# Part III — Stress, scalar baselines, and logarithmic records', '# Part IV — Offset speed limit and the relative-entropy obstruction', '# Part V — The neutrino cut', '# Part VI — Einstein leading term of the trace-log action', '# Part VII — Conditional spectral-screen model', '# Appendix A. What is not derived in this manuscript', '# Appendix B. Reproducibility and status of computations']
+IDENTICAL # Appendix A. What is not derived in this manuscript
+IDENTICAL # Appendix B. Reproducibility and status of computations
+DIFFERENT # Part 0 — Dependency architecture and global premise ledger
+DIFFERENT # Part I — Operators and tangent geometry
+IDENTICAL # Part II — Reciprocity, moving wall, and source response
+IDENTICAL # Part III — Stress, scalar baselines, and logarithmic records
+IDENTICAL # Part IV — Offset speed limit and the relative-entropy obstruction
+IDENTICAL # Part V — The neutrino cut
+IDENTICAL # Part VI — Einstein leading term of the trace-log action
+IDENTICAL # Part VII — Conditional spectral-screen model
+DIFFERENT front
+PASS: byte-identical expanded/simplified body: # Part II — Reciprocity, moving wall, and source response
+PASS: byte-identical expanded/simplified body: # Part III — Stress, scalar baselines, and logarithmic records
+PASS: byte-identical expanded/simplified body: # Part IV — Offset speed limit and the relative-entropy obstruction
+PASS: byte-identical expanded/simplified body: # Part V — The neutrino cut
+PASS: byte-identical expanded/simplified body: # Part VI — Einstein leading term of the trace-log action
+PASS: byte-identical expanded/simplified body: # Part VII — Conditional spectral-screen model
+PASS: byte-identical expanded/simplified body: # Appendix A. What is not derived in this manuscript
+PASS: byte-identical expanded/simplified body: # Appendix B. Reproducibility and status of computations
+PASS: Part I's sole difference is the intended simplified/expanded rank-trace reference
+
+== Required and optional repair anchors in both frozen zero-citation texts ==
+PASS: A required entropy c=0/differentiability split: simplified
+PASS: A required entropy c=0/differentiability split: expanded
+PASS: A optional spectral reality clarification: simplified
+PASS: A optional spectral reality clarification: expanded
+PASS: F direct rectangle/Riemann-slice proof: simplified
+PASS: F direct rectangle/Riemann-slice proof: expanded
+PASS: E/H current branch navigation: simplified
+PASS: E/H current branch navigation: expanded
+PASS: E/H current assembly heading: simplified
+PASS: E/H current assembly heading: expanded
+PASS: H simplified forward signposts: simplified
+PASS: E selected-sector notation: simplified
+PASS: E selected-sector notation: expanded
+PASS: internal spectral-resolution backlink: simplified
+PASS: internal spectral-resolution backlink: expanded
+PASS: B contour-only domain repair: simplified
+PASS: old unreduced Fubini invocation absent: simplified
+PASS: stale global section targets absent: simplified
+PASS: stale notation 'g^{\\mathrm{off}}' absent: simplified
+PASS: stale notation 'S^{\\mathrm{off}}' absent: simplified
+PASS: stale notation 'S_{\\mathrm{cov}}[h]' absent: simplified
+PASS: stale notation 'B_{\\mathrm{cut}}' absent: simplified
+PASS: stale notation '\\gamma(t)' absent: simplified
+PASS: B contour-only domain repair: expanded
+PASS: old unreduced Fubini invocation absent: expanded
+PASS: stale global section targets absent: expanded
+PASS: stale notation 'g^{\\mathrm{off}}' absent: expanded
+PASS: stale notation 'S^{\\mathrm{off}}' absent: expanded
+PASS: stale notation 'S_{\\mathrm{cov}}[h]' absent: expanded
+PASS: stale notation 'B_{\\mathrm{cut}}' absent: expanded
+PASS: stale notation '\\gamma(t)' absent: expanded
+PASS: Theorem 0.4 heading removed by simplified-only deduplication
+PASS: expanded intentionally retains Theorem 0.4 heading
+PASS: simplified removes duplicate Lemmas 0.1–0.3
+PASS: expanded retains ### Lemma 0.1 —
+PASS: expanded retains ### Lemma 0.2 —
+PASS: expanded retains ### Lemma 0.3 —
+PASS: expanded retains full outline and assembly dispositions
+PASS: simplified removes full outline and assembly dispositions
+PASS: DRIVE premise retained only in expanded
+PASS: A optional Lemma 4.2 reference has correct version-specific forms
+
+== Direction-by-direction provenance map ==
+PASS: audit evidence exists: reproductions/gravity-ledger-edition-8/REPORT.md
+dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f reproductions/gravity-ledger-edition-8/REPORT.md
+PASS: audit evidence exists: reproductions/gravity-ledger-edition-8/source/SOURCE.md
+4dab7cddb9c1135015e22d115fd20f7d44440828677a56641ead3497806f4593 reproductions/gravity-ledger-edition-8/source/SOURCE.md
+PASS: audit evidence exists: results/zero-citation/D1-paper-skeleton-report.md
+7e0091ab908fc55ef5ed7a05555619a87cb8b983c881dd0cc414408b5fe4e149 results/zero-citation/D1-paper-skeleton-report.md
+PASS: audit evidence exists: results/zero-citation/FINAL-STATUS.md
+9549662922ac95e4585f43d9c49470f72f61b65832704736871053f2720e0202 results/zero-citation/FINAL-STATUS.md
+PASS: audit evidence exists: results/zero-citation/INTEGRATION-NOTES.md
+347714ee63d032629acefc2ee3062dac17214d274d86a7513107f94045c02705 results/zero-citation/INTEGRATION-NOTES.md
+PASS: audit evidence exists: results/zero-citation/final-audit/A-dependency-report.md
+f9dfa44a2b5581d51ba38fe8ed5d3c1dc575cc24e72bbee972843afd108bd88d results/zero-citation/final-audit/A-dependency-report.md
+PASS: audit evidence exists: results/zero-citation/final-audit/B/REPORT.md
+cc1415e72d69cfad1a1af8349378083565708f2bbeb51e4918ac2db5f7521c98 results/zero-citation/final-audit/B/REPORT.md
+PASS: audit evidence exists: results/zero-citation/final-audit/C-offset-cut-report.md
+8542a8c82f0a66efa5a606015d7e7d45e2d84220cfc40ad1e9c9930c9cd6b1a0 results/zero-citation/final-audit/C-offset-cut-report.md
+PASS: audit evidence exists: results/zero-citation/final-audit/D/REPORT.md
+9a8e8d646e46ca27ad9287fe8b7ffa7eeb351d620e1787ba6ce793700ef8e3fd results/zero-citation/final-audit/D/REPORT.md
+PASS: audit evidence exists: results/zero-citation/final-audit/D/concurrency.out
+1fb0de4b8e10abd7a08b2f84ac630a7e445e4fae196959b03708b9f5f2384efb results/zero-citation/final-audit/D/concurrency.out
+PASS: audit evidence exists: results/zero-citation/final-audit/E/REPORT.md
+b1b71680293c84749ad8634b1b476fb506a455bc7ee5c1121fe9895e7a9419f0 results/zero-citation/final-audit/E/REPORT.md
+PASS: audit evidence exists: results/zero-citation/final-audit/E/audit_E-current.out
+a2eefa870ff7a0d48472d0383fc039f61f29ddb710dc5f04bfa913b4203ded8d results/zero-citation/final-audit/E/audit_E-current.out
+PASS: audit evidence exists: results/zero-citation/final-audit/F-audit_F.out
+06fbbc50f478e5f211d6a2e8745697dd9fefde746b4fc4095450f40d8ae4cdc4 results/zero-citation/final-audit/F-audit_F.out
+PASS: audit evidence exists: results/zero-citation/final-audit/F-premises-report.md
+ec76d4e21fb6ca8e4c8a99af8c22af35cd6a9e5b87f05c3658fd0ed7b4e6176b results/zero-citation/final-audit/F-premises-report.md
+PASS: audit evidence exists: results/zero-citation/final-audit/G/REPORT.md
+db2716836bd0a5ed23bc32e4a7f11a97d33af1b9d7499b0eb55a1625f909bf8f results/zero-citation/final-audit/G/REPORT.md
+PASS: audit evidence exists: results/zero-citation/final-audit/G/coordinator-final-clean-build.out
+238caab65c56b5fced9dba3d9012492403e7b3ae0750ca3e8ae20b681186a07c results/zero-citation/final-audit/G/coordinator-final-clean-build.out
+PASS: audit evidence exists: results/zero-citation/final-audit/G/final_snapshot.out
+fe53792867b5dd05c448ff880528c4393dcd5b679a9c5c28116eda2b0f163167 results/zero-citation/final-audit/G/final_snapshot.out
+PASS: audit evidence exists: results/zero-citation/final-audit/H/REPORT.md
+cdf6109b282d065ce80de6e6f463edd74999e67ee42f0a732dc5ec4e9e1d4103 results/zero-citation/final-audit/H/REPORT.md
+PASS: audit evidence exists: results/zero-citation/final-audit/H/audit_plain_reader-current.out
+f31bd2b2f4bec2768cac27cf3a5a0807dd60f39a5e7e120d44281226a4a0f614 results/zero-citation/final-audit/H/audit_plain_reader-current.out
+Wrote .ultramath/smxz9bl8j/m3/audit-map.json, three full diffs, and audit-evidence-hashes.tsv
+SUMMARY: 76/76 checks passed
+
+######## audit_map.py exit=0 ########
+
+
+######## python3 -u audit_packaging.py ########
+
+== Unified E8 audit navigation ==
+PASS: CONFIRMED MINOR DOCUMENTATION DEFECT: README.md line 16 points final identities to §9
+PASS: REPORT §9 identities are explicitly superseded
+PASS: REPORT §10 is the actual current-identity target
+PASS: candidate one-word README §9 -> §10 patch applies exactly
+
+== Checked-in render-recipe search ==
+PASS: CONFIRMED LIMITATION: no executable zero-citation Pandoc PDF recipe found -- []
+PASS: CONFIRMED LIMITATION: no executable E8 Pandoc HTML/PDF recipe found in primary records -- []
+PASS: E8 generator's external default base requirement is at build_edition8.py line 5
+
+== Installed versions relevant to any future render reproduction ==
+PASS: pandoc --version exit 0
+pandoc: pandoc 3.12
+PASS: xelatex --version exit 0
+xelatex: XeTeX 3.141592653-2.6-0.999997 (TeX Live 2025/Debian)
+PASS: pdflatex --version exit 0
+pdflatex: pdfTeX 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian)
+PASS: lean --version exit 0
+lean: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+project Lean pin: leanprover/lean4:v4.33.0 (not run in direction A)
+
+NOT RUN: zero-citation PDF rendering (no exact recipe recovered); E8 HTML/PDF rendering (no exact recipe recovered); scientific/numerical author scripts (assigned to independent numerical direction); Lean modules (assigned to Lean direction; installed 4.35.0 is distinct from pin); rendered-page visual inspection (assigned to expanded/simplified PDF directions)
+SUMMARY: 11/11 checks passed
+
+######## audit_packaging.py exit=0 ########
+
+
+######## AGGREGATE exit=0 ########

@@ -3,8 +3,10 @@ import Mathlib
 /-! Finite algebra supporting The Ledger Outlives the Metric.
 These proofs do not identify the trace form with a spacetime metric or prove
 Einstein equations, horizon thermodynamics, or infinite-dimensional continuation.
-The analytic C² overlap argument and the full tangent-space dimension theorem
-are written proofs in the paper; the corresponding algebra is certified here. -/
+The full tangent-space dimension theorem remains a written proof in the paper.
+`GravityOverlap.c2_overlap_limit` certifies the C² overlap limit under explicit
+local idempotency and constant-real-trace hypotheses. This module certifies the
+supporting finite algebra. -/
 set_option autoImplicit false
 noncomputable section
 namespace Gravity

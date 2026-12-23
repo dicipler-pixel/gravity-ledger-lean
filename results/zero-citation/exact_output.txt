@@ -1,0 +1,14 @@
+2x2 full basis Gram: Matrix([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1]])
+2x2 full inertia: (2, 2, 0)
+restricted (D1,D2), (D3,D4), (D1,D2,D3): (2, 0, 0) (0, 2, 0) (2, 1, 0)
+negative at Hermitian base: P= [[1, 0], [0, 0]] D= [[0, 1], [-1, 0]] q= -1
+nonzero null tangent D0= [[0, I], [0, 0]] q= 0
+off-Hermitian-slice positive D+= [[0, 2], [1, 0]] q= 2
+3x3 rank-one full Gram diagonal: [[1, 1, 1, 1, -1, -1, -1, -1]]
+3x3 rank-one full inertia: (4, 4, 0)
+3x3 restricted inertia: (2, 1, 0)
+oblique P= [[1, 0, 0], [2, 0, 0], [0, 0, 0]]
+oblique full inertia: (4, 4, 0)
+all tangent and commutator realization checks passed
+verify_exact.py sha256: 5db0517ef63cf943a359b7b272724357fd6a03904c7889fca7630f7b5fe040e1
+ALL EXACT CHECKS PASSED

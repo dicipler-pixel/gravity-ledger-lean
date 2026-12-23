@@ -1,0 +1,29 @@
+--- a/reproductions/gravity-ledger-edition-8/REPORT.md
++++ b/reproductions/gravity-ledger-edition-8/REPORT.md
+@@ -112,7 +112,7 @@
+ 
+ ## 5. Lean status
+ 
+-Local compilation used installed Lean/Mathlib **4.35.0**, not the project’s pinned 4.33.0 workflow. The three credited statement-level results are R8, R9 and R21. Helpers are not silently promoted to full paper theorems. “Not proved in Lean” is a coverage statement, not a claim that the written proof is false.
++Local compilation used installed Lean/Mathlib **4.35.0**, not the project’s pinned 4.33.0 workflow. The five credited statement-level results are R4, R8, R9, R21 and R37. Helpers are not silently promoted to full paper theorems. “Not proved in Lean” is a coverage statement, not a claim that the written proof is false.
+ 
+ | id | paper label | Lean names / coverage | statement fidelity | proof | proof fidelity |
+ |---|---|---|---|---|---|
+@@ -159,7 +159,7 @@
+ 
+ ## 6. External assumptions
+ 
+-The m13 ledger contains **E1–E41**. FULL/ABSTRACT+AUDIT/AUDIT/NOT OBTAINED describe the evidence actually available, not a proof verdict. **No external Lean axiom is declared** for the three credited results, so no result rests on a source checked only against the paper’s statement. Every row below also has `Lean name/statement: no external axiom declared`; this is omitted from the table for readability.
++The m13 ledger contains **E1–E41**. FULL/ABSTRACT+AUDIT/AUDIT/NOT OBTAINED describe the evidence actually available, not a proof verdict. **No external Lean axiom is declared** for the five credited results, so no result rests on a source checked only against the paper’s statement. Every row below also has `Lean name/statement: no external axiom declared`; this is omitted from the table for readability.
+ 
+ | id | reference / dependence | check | used by | small-case test or boundary |
+ |---|---|---|---|---|
+@@ -205,7 +205,7 @@
+ | E40 | Four-record Zenodo lineage/census | LOCAL API AUDIT + FILE IDENTITY | §20 and Appendix B | D3/D4 bytes/pages checked; no fresh network query |
+ | E41 | Gravity Lean hashes/workflows and closeout supplements | LOCAL SOURCE + REPORTED CI + FRESH LOCAL BUILD | §11 and Lean audit | Inherited hashes preserved; header-only local correction and R4/R37/R13 supplements separately audited; pin not rerun locally |
+ 
+-The primary dependency of the finite proofs is therefore explicit: the three formal results use no E axiom, while conditional physical models remain separately identified in §5. Full local companion statements are evidence for citations, not substitutes for formalization.
++The primary dependency of the finite proofs is therefore explicit: the five formal results use no E axiom, while conditional physical models remain separately identified in §5. Full local companion statements are evidence for citations, not substitutes for formalization.
+ 
+ ## 7. Commands and versions
+ 

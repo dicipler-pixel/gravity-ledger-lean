@@ -1,0 +1,8 @@
+PAPER /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+LINES 4931 BYTES 245071
+SHA256 4d9f8ab9d2cb7c476d46f0890f9f6a647260408cc74cc346a7ab9a36e636f62d
+EXPLICIT_CITATION_HITS 0
+UNREDUCED_NAMED_RESULT_HITS 2
+Fubini 627: For the strict fully derived standard elsewhere in the paper, finite Fubini and differentiation under parameter integrals should be displayed by finite Riemann-sum or uniform-estimate arguments wherever they are not already proved. The short sketches of the finite real spectral theorem via Rayleigh extrema, the Gaussian integral, and nonnegative termwise integration must likewise be promoted to full proofs wherever they are used. These are the remaining elementary proof-completion tasks; no citation may replace them.
+spectral_theorem 627: For the strict fully derived standard elsewhere in the paper, finite Fubini and differentiation under parameter integrals should be displayed by finite Riemann-sum or uniform-estimate arguments wherever they are not already proved. The short sketches of the finite real spectral theorem via Rayleigh extrema, the Gaussian integral, and nonnegative termwise integration must likewise be promoted to full proofs wherever they are used. These are the remaining elementary proof-completion tasks; no citation may replace them.
+NOTE Riesz, Jordan, Gauss-Bonnet, Einstein-Hilbert, Ricci, Riemann, Newton, Planck and Boltzmann were reviewed manually as terminology or internally developed/stipulated material, not counted mechanically as citations.

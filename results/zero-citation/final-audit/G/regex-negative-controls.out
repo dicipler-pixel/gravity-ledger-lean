@@ -1,0 +1,6 @@
+'\\cite{x}' D8_MATCH= True
+'\\citep{x}' D8_MATCH= True
+'\\bibliography{x}' D8_MATCH= True
+'\\bibitem{x}' D8_MATCH= False
+'[1,2]' D8_MATCH= False
+generator_citep_pattern_match= False

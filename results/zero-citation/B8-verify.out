@@ -1,0 +1,18 @@
+OFFSET GENERAL (60 random complex 5x5 cases)
+  max tau_dot^2/(4gS)             = 3.1672159965375107e-01
+  max | ||T||_F^2 - 2S |         = 2.8103386284783483e-10
+  max equality-ratio error       = 4.0967229608668276e-14
+  max generated-tangent error    = 7.0045296776459576e-13
+  max central-difference error   = 2.8614693746931152e-04
+ONE-MODE EXACT DEFECT (100 random cases)
+  max |direct - closed formula|  = 2.7533531010703882e-13
+  minimum direct defect          = 4.8772969209522898e-03
+SATURATING FAMILY (m=1,2,3; sigma=+-1; 486 points)
+  max |tau_dot^2/(4gS)-1|        = 4.4408920985006262e-16
+RELATIVE ENTROPY EXACT SERIES
+  D(rho(y)||rho(0)) through y^3 = -61*y**3/68600000 + y**2/98000 + O(y^4)
+  D''(0)                         = 1/49000
+  Z(y)-Z(0) through y^2         = -y**2/800 + y/20 + O(y^3)
+  different-reference D'(0)      = -log(10)/490 + log(2)/245
+SCRIPT SHA256 4479598c9a393c3ec583dba39472fc3eb252f78a421fa1109e0732968578f77e
+ALL ASSERTIONS PASSED

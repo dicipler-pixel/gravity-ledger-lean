@@ -1,0 +1,24 @@
+import R37
+import R37Sharp
+
+#print axioms GravityReview.hasDerivAt_norm_sq_of_ode
+#print axioms GravityReview.norm_sq_le_one_of_ode
+#print axioms GravityReview.hasDerivAt_keptPopulation
+#print axioms GravityReview.kept_speed_sq_le_of_norm_le_one
+#print axioms GravityReview.kept_population_speed_limit
+#print axioms GravityReview.hasDerivWithinAt_norm_sq_of_ode
+#print axioms GravityReview.norm_sq_le_one_of_forward_ode
+#print axioms GravityReview.hasDerivWithinAt_keptPopulation
+#print axioms GravityReview.kept_population_speed_limit_forward
+#print axioms GravityReview.frobeniusSq_rankOne_right
+#print axioms GravityReview.frobeniusSq_kept_energy
+#print axioms GravityReview.kept_population_speed_limit_frobenius
+#print axioms GravityReview.kept_population_speed_limit_forward_frobenius
+
+#print axioms GravityReview.selfAdjoint_twoH
+#print axioms GravityReview.hasDerivAt_twoV
+#print axioms GravityReview.twoVp_eq_ode
+#print axioms GravityReview.hasDerivAt_twoV_ode
+#print axioms GravityReview.frobeniusSq_twoH_energy
+#print axioms GravityReview.twoLevel_speed_limit_saturated
+#print axioms GravityReview.twoLevel_forward_ode

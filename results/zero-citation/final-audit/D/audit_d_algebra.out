@@ -1,0 +1,15 @@
+PASS exact: unhalved/half two-form factors; 3, 17/24, 157/432; Q(cc)=17R^2/12
+PASS exact: beta calibration; |S|/3 for all 8 subsets; product 18 beta + 33 beta^2; dZ=-11a
+PASS exact: h series; high-t moments (including p=0); a_D/4 conversion; deep radial exponents
+NUMERICAL CORROBORATION (not used as proof):
+high root: n= 100.0  s-n= 0.249722914444741459  residual= 0.0
+high root: n= 10000.0  s-n= 0.249997222291664437  residual= 0.0
+deep root: x= 0.01  v4 ratio= 1.0000226234063  residual= 0.0
+deep root: x= 0.0001  v4 ratio= 1.0  residual= 0.0
+deep root: x= 1.0e-6  v4 ratio= 1.0  residual= 0.0
+finite low-t: m= 1  t= 0.01  f/asympt= 1.0
+finite low-t: m= 3  t= 0.01  f/asympt= 1.0000000577775
+finite low-t: m= 3  t= 0.001  f/asympt= 1.0
+finite root: x= 1.0e-6  2mLy= 0.99999835235226  residual= 0.0
+finite root: x= 1.0e-10  2mLy= 0.99999999991061  residual= 2.72e-71
+ALL CHECKS EXITED NORMALLY

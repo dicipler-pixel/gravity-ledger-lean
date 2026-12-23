@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/smxz9bl8j/findings.schema.json",
+  "title": "Normalized full-swarm comparative-review evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "review_id", "captured_utc", "identity_manifest", "reports", "findings"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "review_id": {"const": "smxz9bl8j"},
+    "captured_utc": {"type": "string", "format": "date-time"},
+    "identity_manifest": {"const": "artifact_identities.json"},
+    "reports": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/report"}
+    },
+    "findings": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/finding"}
+    }
+  },
+  "$defs": {
+    "projectPath": {
+      "type": "string",
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.?(?:/|$)).+\\S$"
+    },
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "direction": {"type": "string", "enum": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P"]},
+    "member": {"type": "string", "pattern": "^m(?:[1-9]|1[0-6])$"},
+    "report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["direction", "member", "report_path", "checks_path", "status", "review_state", "covered", "uncovered", "limitations"],
+      "properties": {
+        "direction": {"$ref": "#/$defs/direction"},
+        "member": {"$ref": "#/$defs/member"},
+        "report_path": {"$ref": "#/$defs/projectPath"},
+        "checks_path": {"$ref": "#/$defs/projectPath"},
+        "report_sha256": {"$ref": "#/$defs/sha256"},
+        "checks_sha256": {"$ref": "#/$defs/sha256"},
+        "status": {"enum": ["complete", "partial", "not-submitted"]},
+        "review_state": {"enum": ["pending", "accepted", "rejected"]},
+        "covered": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "uncovered": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "limitations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["artifact", "sha256"],
+      "properties": {
+        "artifact": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path"],
+      "properties": {
+        "path": {"$ref": "#/$defs/projectPath"},
+        "line_start": {"type": "integer", "minimum": 1},
+        "line_end": {"type": "integer", "minimum": 1},
+        "page": {"type": "integer", "minimum": 1},
+        "section": {"type": "string", "minLength": 1}
+      },
+      "anyOf": [
+        {"required": ["line_start"]},
+        {"required": ["page"]},
+        {"required": ["section"]}
+      ]
+    },
+    "evidenceRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary"],
+      "properties": {
+        "summary": {"type": "string", "minLength": 1},
+        "path": {"$ref": "#/$defs/projectPath"},
+        "url": {"type": "string", "pattern": "^https://"},
+        "sha256": {"$ref": "#/$defs/sha256"},
+        "command": {"type": "string", "minLength": 1},
+        "exit_code": {"type": "integer"},
+        "expected_exit_code": {"type": "integer"}
+      },
+      "anyOf": [{"required": ["path"]}, {"required": ["url"]}, {"required": ["command"]}]
+    },
+    "candidatePatch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "summary", "applies_to"],
+      "properties": {
+        "path": {"$ref": "#/$defs/projectPath"},
+        "summary": {"type": "string", "minLength": 1},
+        "contributed_by": {"$ref": "#/$defs/member"},
+        "applies_to": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/target"}}
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "direction", "member", "title", "targets", "locations", "severity", "kind", "status", "claim", "evidence", "limitations"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-P]-[0-9]{3,}$"},
+        "direction": {"$ref": "#/$defs/direction"},
+        "member": {"$ref": "#/$defs/member"},
+        "title": {"type": "string", "minLength": 1},
+        "targets": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/target"}},
+        "locations": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/location"}},
+        "severity": {"enum": ["fatal", "major", "minor", "editorial", "limitation", "info"]},
+        "kind": {"enum": ["mathematics", "structure", "source-fidelity", "build", "numerical", "lean", "visual", "citation", "provenance", "consistency", "coverage", "presentation", "other"]},
+        "status": {"enum": ["confirmed", "suspected", "refuted", "resolved-by-candidate", "not-checked", "accepted-existing"]},
+        "claim": {"type": "string", "minLength": 1},
+        "evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["summary", "records"],
+          "properties": {
+            "summary": {"type": "string", "minLength": 1},
+            "records": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidenceRecord"}}
+          }
+        },
+        "minimal_patch": {"oneOf": [{"$ref": "#/$defs/candidatePatch"}, {"type": "null"}]},
+        "limitations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "related": {"type": "array", "items": {"type": "string", "pattern": "^[A-P]-[0-9]{3,}$"}},
+        "supersedes": {"type": "array", "items": {"type": "string", "pattern": "^[A-P]-[0-9]{3,}$"}}
+      }
+    }
+  }
+}

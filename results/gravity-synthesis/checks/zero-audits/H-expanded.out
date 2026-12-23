@@ -1,0 +1,42 @@
+path=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+bytes=245071 lines=4931 sha256=4d9f8ab9d2cb7c476d46f0890f9f6a647260408cc74cc346a7ab9a36e636f62d
+exact_duplicate_prose_paragraphs=0
+drive_mentions=2
+  574: The second-order driven two-band coefficient and its conjugate-arm phase identity may be retained only after the Hamiltonian, isolated gap, drive, convergence conditions, and both resolvent expansions are printed in full. They are **ASSUMED perturbative model; coefficient algebra PROVED HERE**, not an exact finite-amplitude law or an observation. If that expansion is not included, this optional subsection is removed without affecting any earlier theorem.
+  618: 10. **DRIVE:** any retained driven two-band model, conjugate arm, phase matching, and laboratory realization.
+drive_content_markers=2
+  574: The second-order driven two-band coefficient and its conjugate-arm phase identity may be retained only after the Hamiltonian, isolated gap, drive, convergence conditions, and both resolvent expansions are printed in full. They are **ASSUMED perturbative model; coefficient algebra PROVED HERE**, not an exact finite-amplitude law or an observation. If that expansion is not included, this optional subsection is removed without affecting any earlier theorem.
+  618: 10. **DRIVE:** any retained driven two-band model, conjugate arm, phase matching, and laboratory realization.
+remaining_decimal_lines=8
+  131: **Definitions 1.1 and 1.3 of Part I.** Adapted block form, resolvent, matrix contour integral, enclosed algebraic count, and parameter regularity are defined before any theorem is stated. A preliminary scalar contour lemma proves deformation from the rectangle integration identity and the winding integral by direct circular integration.
+  159: **Lemmas 2.2 and 2.3 of Part I — Exact tangent space. PROVED HERE.** Differentiating $P^2=P$ gives $PD+DP=D$, hence $PDP=0$ and $(I-P)D(I-P)=0$. In a similarity-adapted basis every tangent, and only such a matrix, has the form
+  178: **Theorems 3.3 and 3.5–3.6 of Part I — Probe restrictions and orthogonal slice. PROVED HERE.** For a real-linear derivative $J:E\to T_PM$ from an $m$-dimensional probe space, the pullback inertia is basis-independent and satisfies
+  625: Section 1 now uses the direct double-resolvent and range/kernel spectral proof. Its scalar contour deformation and winding formulas are proved from the rectangle integration identity and direct circular integration. Consequently, neither polynomial primary decomposition nor generalized-eigenspace dimension theory is a dependency of Theorems 1.2–1.3, and the older named primary-decomposition premise is removed. The scalar contour premise is discharged in Section 1 rather than deferred to an appendix.
+  642: threshold $\kappa_*=0.6271277514757786$, sample-dependent random maxima, collapse thresholds, or observational tables without their explicit matrices/raw data and deterministic algorithms. The integrated-length exponents have a fresh analytic-projector computation and may appear only with that script, inputs, grids, and output. The older raw clock grids remain absent. Rounded percentages computed from rounded exponents must not be overinterpreted.
+  3762: | $a_\ell=kc_\ell$ on the contributing links | **Assumed chain identification** | Corollaries 8.10 and 8.11 |
+  3763: | One-rate and two-rate diagonal profiles | Explicitly stipulated model cases | Corollaries 8.10 and 8.11 |
+  3766: | $\|v(0)\|=1$ and forward time | Explicit hypotheses | $N\leq1$; Examples 8.18 and 8.19 |
+decimal_candidates_require_manual_review=True
+scientific_or_percent_data=0
+computational_vocabulary=5
+  642: threshold $\kappa_*=0.6271277514757786$, sample-dependent random maxima, collapse thresholds, or observational tables without their explicit matrices/raw data and deterministic algorithms. The integrated-length exponents have a fresh analytic-projector computation and may appear only with that script, inputs, grids, and output. The older raw clock grids remain absent. Rounded percentages computed from rounded exponents must not be overinterpreted.
+  656: It also proves no global oblique overlap cap or nesting, no positivity for arbitrary probes or oblique source selections, no arbitrary-positive-operator damping bound, no universal raw trace-log-area law, no nonzero area lower bound, no exact $v^4=GMa_0$ outside the idealized deep law, and no strict finite-positive-mode square-root regime. No numerical simulation is a mathematical proof or an observational confirmation. The assembly is mathematical prose with independent exact and numerical checks; it is not a Lean formalization.
+  4886: A deterministic matrix computation can verify arithmetic, exhibit a counterexample, or explore a stipulated model. It cannot supply a missing physical identification. Sampled inertia triples, wall scans, exponent fits, instrument floors, count or trace-log slopes, collapse thresholds, and trajectory maxima are not general theorems unless separately proved. Any retained numerical value requires its raw input, deterministic algorithm, tolerances, and output; a simulation is not an observation.
+  4895: Floating-point quadrature, numerical eigensystems, random tests, finite
+  4896: differences, root solving and fitted exponents are corroboration only. A script
+targeted_front_matter_locations:
+  ### Lemma 0.1: [(82, '### Lemma 0.1 — Rank and trace are locally constant on a continuous idempotent path')]
+  ### Lemma 0.2: [(95, '### Lemma 0.2 — Orthogonal overlap cap')]
+  ### Lemma 0.3: [(108, '### Lemma 0.3 — Count and trace-log have no universal volume/area relation')]
+  ### Theorem 0.4: [(114, '### Theorem 0.4 — Logical separation of the branches')]
+  ### A. Proved here: []
+  **Lemma 4.1 (orthogonal-projector cap): [(977, '**Lemma 4.1 (orthogonal-projector cap).** If $P,R$ are orthogonal projectors and $\\operatorname{rank}P=k$, then')]
+  **Lemma 4.2 (local trace constancy: [(989, '**Lemma 4.2 (local trace constancy is automatic).** Suppose $P(t)$ is idempotent for sufficiently small $t$ and continuous at $t=0$. Then $\\operatorname{Tr}P(t)$ is the integer $\\operatorname{rank}P(t)$ and is constant near zero. In particular, differentiability at zero makes a separate equal-real-trace premise redundant.')]
+  **Theorem 4.5 (count and raw trace-log: [(2508, "**Theorem 4.5 (count and raw trace-log carry independent information).** For positive Hermitian $H\\in M_n(\\mathbb C)$, $H'\\in M_{n'}(\\mathbb C)$, and $s>0$,")]
+  **Lemma R.27 (finite Hermitian spectral resolution): [(1862, '**Lemma R.27 (finite Hermitian spectral resolution).** If $K=K^\\dagger$, there are distinct real $\\lambda$ and orthogonal projectors $P_\\lambda$ such that')]
+  Using the finite Hermitian spectral resolution: [(3139, '*Proof.* Using the finite Hermitian spectral resolution proved in Lemma R.27, diagonalize')]
+front_label_reference_counts:
+  Lemma 0.1: 3 at [82, 200, 991]
+  Lemma 0.2: 1 at [95]
+  Lemma 0.3: 1 at [108]
+  Theorem 0.4: 1 at [114]

@@ -1,0 +1,76 @@
+=== 1. positivity outside the self-adjoint tangent slice ===
+D =
+⎡0   1⎤
+⎢     ⎥
+⎣-1  0⎦
+P(t) =
+⎡  1       t   ⎤
+⎢──────  ──────⎥
+⎢     2       2⎥
+⎢1 - t   1 - t ⎥
+⎢              ⎥
+⎢           2  ⎥
+⎢ -t      -t   ⎥
+⎢──────  ──────⎥
+⎢     2       2⎥
+⎣1 - t   1 - t ⎦
+P D + D P - D = Matrix([[0, 0], [0, 0]])
+q(D) = -1.0 ; P(t)^2-P(t) = Matrix([[0, 0], [0, 0]])
+t = -1/2 : P = [[4/3, -2/3], [2/3, -1/3]] ; Tr(P(0)P(t)) = 4/3 ; idempotent error = True
+t = 1/2 : P = [[4/3, 2/3], [-2/3, -1/3]] ; Tr(P(0)P(t)) = 4/3 ; idempotent error = True
+exact overlap excess = -t**2/((t - 1)*(t + 1))
+
+=== 2. full neutral inertia and non-half restrictions ===
+ordered coordinates (Re X, Im X, Re Y, Im Y): Gram =
+ [[ 0.   0.   0.5  0. ]
+ [ 0.   0.   0.  -0.5]
+ [ 0.5  0.   0.   0. ]
+ [ 0.  -0.5  0.   0. ]]
+full eigenvalues = [-0.5 -0.5  0.5  0.5] ; inertia (positive,negative,zero) = (2, 2, 0)
+Hermitian restricted inertia = (2, 0, 0)
+nilpotent restricted inertia = (0, 0, 2)
+one negative restricted direction: D = [[0, 1], [-1, 0]] , q = -1.0
+
+=== 3. no general oblique cap or nesting of cap-respecting regions ===
+P_s =
+⎡s + 1  s + 1⎤
+⎢            ⎥
+⎣ -s     -s  ⎦
+P_s^2-P_s = Matrix([[0, 0], [0, 0]]) ; Tr(R P_s)-1 = s
+s = -1/2 : P_s = [[1/2, 1/2], [1/2, 1/2]] ; overlap = 1/2
+s = 1/2 : P_s = [[3/2, 3/2], [-1/2, -1/2]] ; overlap = 3/2
+
+=== 4. source Hessian is not a radial force ===
+K(r) = [[1,-1/r],[-1/r,1]], r>1
+G =
+⎡   2          ⎤
+⎢  r       r   ⎥
+⎢──────  ──────⎥
+⎢ 2       2    ⎥
+⎢r  - 1  r  - 1⎥
+⎢              ⎥
+⎢           2  ⎥
+⎢  r       r   ⎥
+⎢──────  ──────⎥
+⎢ 2       2    ⎥
+⎣r  - 1  r  - 1⎦
+mixed source Hessian = -r**2/(r**2 - 1)**2
+radial derivative of Hessian = 2*r*(r**2 + 1)/((r - 1)**3*(r + 1)**3)
+energy-kernel cross term V/(q1*q2) = -r/(r**2 - 1)
+dV/(q1*q2 dr) = (r**2 + 1)/((r - 1)**2*(r + 1)**2)
+at r=2: Hessian = -4/9 ; -d(Hessian)/dr = -20/27
+
+=== 5. kept-population bound: exact saturation and random check ===
+H = [[0, 1], [1, 0]] ; P = [[1, 0], [0, 0]] ; v(0) = [[sqrt(2)/2], [sqrt(2)*I/2]] ; Gamma = 1
+E_B = 1 ; A = 1/2 ; dot A = 1 ; RHS squared = 1
+200 deterministic Hermitian trials: maximum dotA^2/[4 E_B A(1-A)] = 0.7073214367261583
+
+=== 6. exponent table via analytic spectral projector ===
+Hermitian touching: touching, root=+1.243606582267
+  n=1.9868360664; L exponent=1.9956157825; 1+n/2=1.9934180332; deviation=0.110250%
+  along-path exponent=-0.0152582709; sqrt-soft exponent=0.9934180332; L values=[7.941358920909427e-05, 8.918257074641105e-06, 8.056448667644116e-07, 8.961195550535233e-08]
+non-Hermitian crossing: crossing, root=-0.109345005963
+  n=1.0308000179; L exponent=1.5093270228; 1+n/2=1.5154000089; deviation=0.400751%
+  along-path exponent=0.0111234128; sqrt-soft exponent=0.5154000089; L values=[0.0006255038972474323, 0.00011769068724555694, 1.9184553199274005e-05, 3.6836111880100256e-06]
+rounded repaired table: (np.float64(1.9868), np.float64(1.9956), np.float64(-0.0153)) (np.float64(1.0308), np.float64(1.5093), np.float64(0.0111))
+ALL AUDIT CHECKS PASSED

@@ -1,0 +1,39 @@
+== Manifest and independent citation scan ==
+manifest: PASS (8 source hashes; 212441 bytes; 4440 lines)
+citation_commands: 0 hit(s)
+urls_or_identifiers: 0 hit(s)
+numeric_brackets: 0 hit(s)
+author_year: 0 hit(s)
+et_al: 0 hit(s)
+reference_heading: 0 hit(s)
+markdown_link_or_footnote: 0 hit(s)
+independent zero-citation/editorial-residue scan: PASS
+
+== Second S8 run and all stored-output comparisons ==
+S8 second exit: 0
+all 14 generated outputs compare byte-for-byte with stored outputs: PASS
+
+== Current D8 and package versions ==
+Python 3.12.14 NumPy 2.5.3 SymPy 1.14.0 SciPy 1.18.1 mpmath 1.3.0
+D8 current exit: 0
+D8 stored-output comparison: PASS
+maximum cut-identity discrepancy: 1.421e-14
+maximum link-sum discrepancy: 1.421e-14
+angular coefficients: c0^2 = 1/3, c1^2 = 4/15 (exact)
+one-rate and two-rate substitutions: exact
+saturation identity and counterexample arithmetic: exact
+citation/placeholder/display-delimiter scan: passed (29089 characters)
+ALL CHECKS PASSED
+
+== Patched citation-scan negative controls ==
+patched generator on accepted sources exit: 0
+patched generator leaves accepted manuscript byte-identical: PASS
+patched generator with injected \citep exit: 1
+patched generator rejects injected \citep: PASS
+'\\cite{x}' old_generator= True old_D8= False patched= True
+'\\citep{x}' old_generator= False old_D8= False patched= True
+'\\citet{x}' old_generator= False old_D8= False patched= True
+'\\parencite{x}' old_generator= False old_D8= False patched= True
+'\\citeauthor{x}' old_generator= False old_D8= False patched= True
+input files remained unchanged during this referee run: PASS
+ALL REFEREE CHECKS COMPLETED

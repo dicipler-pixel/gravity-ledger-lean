@@ -1,0 +1,892 @@
+DIRECTION K CONSOLIDATED CHECK OUTPUT
+Generated from fresh local runs; intentional failures are explicitly labelled.
+
+===== ENVIRONMENT =====
+UTC start: 2026-12-22T22:19:15Z
+Python: Python 3.12.14
+NumPy 2.5.3 SymPy 1.14.0 SciPy 1.18.1 mpmath 1.3.0
+
+===== FROZEN IDENTITIES =====
+a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.pdf
+8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.pdf
+99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/build_single_paper.py
+b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/e8.md
+1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2  /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/build_edition8.py
+
+===== EXPANDED PDFINFO =====
+Creator:         LaTeX via pandoc
+Producer:        xdvipdfmx (20250410)
+CreationDate:    Mon Dec 21 13:37:21 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           103
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       459565 bytes
+Optimized:       no
+PDF version:     1.7
+
+===== SIMPLIFIED PDFINFO =====
+Creator:         LaTeX via pandoc
+Producer:        xdvipdfmx (20250410)
+CreationDate:    Mon Dec 21 13:37:15 2026 UTC
+Custom Metadata: no
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           91
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       407583 bytes
+Optimized:       no
+PDF version:     1.7
+
+===== S8 RUN 1 (exit 0) =====
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/A4-reciprocity-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/A4-reciprocity-verify.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/A5-moving-wall-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/A5-moving-wall-verification.txt: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/B4-source_check.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/B4-source_check.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/B8-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/B8-verify.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/B9-verify.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/B9-verify.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/audit.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/audit.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/check_b7.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/check_b7.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/checks.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/checks.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/independent_audit.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/independent_audit.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/screen_check.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/screen_check.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/verify_b5.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/verify_b5.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/verify_exact.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/exact_output.txt: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/verify_overlap.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/verify_overlap.out: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/wall_check.py: OK
+/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.ultramath/smxz9bl8j/m11/reruns/s8-run1/wall_check.out: OK
+ALL 14 SCRIPTS EXITED 0; ALL SCRIPT/OUTPUT HASHES MATCHED.
+
+===== D8 RUN 1 (exit 0; stored cmp 0) =====
+maximum cut-identity discrepancy: 1.421e-14
+maximum link-sum discrepancy: 1.421e-14
+angular coefficients: c0^2 = 1/3, c1^2 = 4/15 (exact)
+one-rate and two-rate substitutions: exact
+saturation identity and counterexample arithmetic: exact
+citation/placeholder/display-delimiter scan: passed (28808 characters)
+ALL CHECKS PASSED
+
+===== S8 ALL-STORED-OUTPUT COMPARISON STATUSES (0 means identical) =====
+S8-A4-reciprocity-verify.out.status=0
+S8-A5-moving-wall-verification.txt.status=0
+S8-B4-source_check.out.status=0
+S8-B8-verify.out.status=0
+S8-B9-verify.out.status=0
+S8-audit.out.status=0
+S8-check_b7.out.status=0
+S8-checks.out.status=0
+S8-exact_output.txt.status=0
+S8-independent_audit.out.status=0
+S8-screen_check.out.status=0
+S8-verify_b5.out.status=0
+S8-verify_overlap.out.status=0
+S8-wall_check.out.status=0
+
+===== FINAL AUDIT A (exit 0) =====
+f(delta) = (1/2 - delta)*log(1 - 2*delta) + (delta + 1/2)*log(2*delta + 1)
+Taylor expansion: 2*delta**2 + O(delta**4)
+delta^2 = |y|/16, hence f(y) = |y|/8 + O(y^2).
+Therefore (f(y)-f(0))/y tends to +1/8 from the right and -1/8 from the left.
+PASS: the standing 'full-rank density-matrix path' wording alone does not imply f is differentiable.
+
+===== FINAL AUDIT B (exit 0) =====
+PASS: R.16, R.17, R.20/R.21 moving-wall and proxy formulas
+R.21 sample = 25000/7980973
+PASS: R.32-R.33 oblique response, characteristic polynomial, root derivative
+R.35 selected mixed log response = -1/50 + sqrt(5)/50
+R.19 at b=5, theta=0: actual quotient = -I/5 ; printed series = -I/5 (manuscript correct)
+ALL ASSERTIONS PASSED
+
+===== FINAL AUDIT C (exit 0) =====
+PASS offset norm/generator: |norm2(T)-2S|=1.535e-12; slack=8.827e+03
+PASS one-mode defect/equality: |defect-formula|=1.110e-16
+PASS saturation trajectory: |dot(tau)^2-4gS|=1.421e-14
+PASS entropy derivatives: different-reference coefficient and same-reference f''(0) exact
+PASS cut identities/orientation: E_B=1.480234
+PASS link sum: |lhs-rhs|=0.000e+00
+PASS population saturation: |lhs-rhs|=0.000e+00
+PASS operator-rate counterexample: E_B=0, dot(A)=-1, so proposed 1<=0 fails
+PASS negative-rate counterexample closed form
+ALL DETERMINISTIC CHECKS PASSED
+
+===== FINAL AUDIT D (exit 0) =====
+PASS exact: unhalved/half two-form factors; 3, 17/24, 157/432; Q(cc)=17R^2/12
+PASS exact: beta calibration; |S|/3 for all 8 subsets; product 18 beta + 33 beta^2; dZ=-11a
+PASS exact: h series; high-t moments (including p=0); a_D/4 conversion; deep radial exponents
+NUMERICAL CORROBORATION (not used as proof):
+high root: n= 100.0  s-n= 0.249722914444741459  residual= 0.0
+high root: n= 10000.0  s-n= 0.249997222291664437  residual= 0.0
+deep root: x= 0.01  v4 ratio= 1.0000226234063  residual= 0.0
+deep root: x= 0.0001  v4 ratio= 1.0  residual= 0.0
+deep root: x= 1.0e-6  v4 ratio= 1.0  residual= 0.0
+finite low-t: m= 1  t= 0.01  f/asympt= 1.0
+finite low-t: m= 3  t= 0.01  f/asympt= 1.0000000577775
+finite low-t: m= 3  t= 0.001  f/asympt= 1.0
+finite root: x= 1.0e-6  2mLy= 0.99999835235226  residual= 0.0
+finite root: x= 1.0e-10  2mLy= 0.99999999991061  residual= 2.72e-71
+ALL CHECKS EXITED NORMALLY
+
+===== FINAL AUDIT E (exit 0) =====
+file=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+bytes=205414 lines=4368
+declarations=173 tags=104 unique_tags=104
+duplicate_tags=
+missing_prefixed_named_targets=[]
+duplicate_declarations={('Premise', 'S1'): [2282, 3801]}
+citation_or_source_residue=[]
+targeted_stale_notation_and_references:
+87: Part III, with exact volume scaling in Example 4.8. These forward references
+94: **Proof.** Parts I–V use only their stated operator, contour, lattice, and real-analysis hypotheses. Part VI additionally postulates a Lorentzian manifold, a form-space curvature operator, an action, a measure, and a calibration. Part VII instead postulates screen, thermal, inertial, cutoff, and orbital laws. Those postulates are not among the conclusions of Parts I–V, and the two sets do not imply one another. The explicit moving wall in Part II only computes a two-parameter matrix family; it supplies neither set of physical premises. $\square$
+99: geometry and overlap); Part II (reciprocity, moving wall and source response);
+100: Part III (stress, baselines and regional records); Part IV (offset and relative
+597: # Part II — Reciprocity, moving wall, and source response
+1759: # Part III — Stress, scalar baselines, and logarithmic records
+
+===== FINAL AUDIT F simplified (exit 0) =====
+PAPER /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+LINES 4368 BYTES 205414
+SHA256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+EXPLICIT_CITATION_HITS 0
+UNREDUCED_NAMED_RESULT_HITS 0
+NOTE Riesz, Jordan, Gauss-Bonnet, Einstein-Hilbert, Ricci, Riemann, Newton, Planck and Boltzmann were reviewed manually as terminology or internally developed/stipulated material, not counted mechanically as citations.
+
+===== FINAL AUDIT F expanded (exit 0) =====
+PAPER /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+LINES 4855 BYTES 237359
+SHA256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+EXPLICIT_CITATION_HITS 0
+UNREDUCED_NAMED_RESULT_HITS 2
+Fubini 626: For the strict fully derived standard elsewhere in the paper, finite Fubini and differentiation under parameter integrals should be displayed by finite Riemann-sum or uniform-estimate arguments wherever they are not already proved. The short sketches of the finite real spectral theorem via Rayleigh extrema, the Gaussian integral, and nonnegative termwise integration must likewise be promoted to full proofs wherever they are used. These are the remaining elementary proof-completion tasks; no citation may replace them.
+spectral_theorem 626: For the strict fully derived standard elsewhere in the paper, finite Fubini and differentiation under parameter integrals should be displayed by finite Riemann-sum or uniform-estimate arguments wherever they are not already proved. The short sketches of the finite real spectral theorem via Rayleigh extrema, the Gaussian integral, and nonnegative termwise integration must likewise be promoted to full proofs wherever they are used. These are the remaining elementary proof-completion tasks; no citation may replace them.
+NOTE Riesz, Jordan, Gauss-Bonnet, Einstein-Hilbert, Ricci, Riemann, Newton, Planck and Boltzmann were reviewed manually as terminology or internally developed/stipulated material, not counted mechanically as citations.
+
+===== FINAL AUDIT H simplified (exit 0) =====
+path=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper.md
+bytes=205414 lines=4368 sha256=8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+exact_duplicate_prose_paragraphs=0
+drive_mentions=1
+  155: The optional under-specified operational-drive subsection is omitted. Numerical
+drive_content_markers=0
+remaining_decimal_lines=4
+  85: Lemmas 4.2 and 4.1 of Part I. The direct-sum and scaling identities behind
+  3225: | $a_\ell=kc_\ell$ on the contributing links | **Assumed chain identification** | Corollaries 8.10 and 8.11 |
+  3226: | One-rate and two-rate diagonal profiles | Explicitly stipulated model cases | Corollaries 8.10 and 8.11 |
+  3229: | $\|v(0)\|=1$ and forward time | Explicit hypotheses | $N\leq1$; Examples 8.18 and 8.19 |
+decimal_candidates_require_manual_review=True
+scientific_or_percent_data=0
+computational_vocabulary=4
+  165: It also proves no global oblique overlap cap or nesting, no positivity for arbitrary probes or oblique source selections, no arbitrary-positive-operator damping bound, no universal raw trace-log-area law, no nonzero area lower bound, no exact $v^4=GMa_0$ outside the idealized deep law, and no strict finite-positive-mode square-root regime. No numerical simulation is a mathematical proof or an observational confirmation. The assembly is mathematical prose with independent exact and numerical checks; it is not a Lean formalization.
+  4330: A deterministic matrix computation can verify arithmetic, exhibit a counterexample, or explore a stipulated model. It cannot supply a missing physical identification. Sampled inertia triples, wall scans, exponent fits, instrument floors, count or trace-log slopes, collapse thresholds, and trajectory maxima are not general theorems unless separately proved. Any retained numerical value requires its raw input, deterministic algorithm, tolerances, and output; a simulation is not an observation.
+  4339: Floating-point quadrature, numerical eigensystems, random tests, finite
+  4340: differences, root solving and fitted exponents are corroboration only. A script
+targeted_front_matter_locations:
+  ### Lemma 0.1: []
+  ### Lemma 0.2: []
+  ### Lemma 0.3: []
+  ### Theorem 0.4: []
+  ### A. Proved here: []
+  **Lemma 4.1 (orthogonal-projector cap): [(482, '**Lemma 4.1 (orthogonal-projector cap).** If $P,R$ are orthogonal projectors and $\\operatorname{rank}P=k$, then')]
+  **Lemma 4.2 (local trace constancy: [(494, '**Lemma 4.2 (local trace constancy is automatic).** Suppose $P(t)$ is idempotent for sufficiently small $t$ and continuous at $t=0$. Then $\\operatorname{Tr}P(t)$ is the integer $\\operatorname{rank}P(t)$ and is constant near zero. In particular, differentiability at zero makes a separate equal-real-trace premise redundant.')]
+  **Theorem 4.5 (count and raw trace-log: [(1982, '**Theorem 4.5 (count and raw trace-log carry independent information).** For positive Hermitian $H\\in M_n(\\mathbb C)$ and $s>0$,')]
+  **Lemma R.27 (finite Hermitian spectral resolution): [(1351, '**Lemma R.27 (finite Hermitian spectral resolution).** If $K=K^\\dagger$, there are distinct real $\\lambda$ and orthogonal projectors $P_\\lambda$ such that')]
+  Using the finite Hermitian spectral resolution: [(2608, '*Proof.* Using the finite Hermitian spectral resolution proved in Lemma R.27, diagonalize')]
+front_label_reference_counts:
+  Lemma 0.1: 0 at []
+  Lemma 0.2: 0 at []
+  Lemma 0.3: 0 at []
+  Theorem 0.4: 0 at []
+
+===== FINAL AUDIT H expanded (exit 0) =====
+path=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/single-paper-expanded.md
+bytes=237359 lines=4855 sha256=a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+exact_duplicate_prose_paragraphs=0
+drive_mentions=2
+  574: The second-order driven two-band coefficient and its conjugate-arm phase identity may be retained only after the Hamiltonian, isolated gap, drive, convergence conditions, and both resolvent expansions are printed in full. They are **ASSUMED perturbative model; coefficient algebra PROVED HERE**, not an exact finite-amplitude law or an observation. If that expansion is not included, this optional subsection is removed without affecting any earlier theorem.
+  617: 9. **DRIVE:** any retained driven two-band model, conjugate arm, phase matching, and laboratory realization.
+drive_content_markers=2
+  574: The second-order driven two-band coefficient and its conjugate-arm phase identity may be retained only after the Hamiltonian, isolated gap, drive, convergence conditions, and both resolvent expansions are printed in full. They are **ASSUMED perturbative model; coefficient algebra PROVED HERE**, not an exact finite-amplitude law or an observation. If that expansion is not included, this optional subsection is removed without affecting any earlier theorem.
+  617: 9. **DRIVE:** any retained driven two-band model, conjugate arm, phase matching, and laboratory realization.
+remaining_decimal_lines=5
+  624: Section 1 now uses the direct double-resolvent and range/kernel spectral proof. Its scalar contour deformation and winding formulas are proved from the rectangle integration identity and direct circular integration. Consequently, neither polynomial primary decomposition nor generalized-eigenspace dimension theory is a dependency of Theorems 1.2–1.3, and the older named primary-decomposition premise is removed. The scalar contour premise is discharged in Section 1 rather than deferred to an appendix.
+  638: Do not promote the historical restricted ansatz triples, fixed-probe threshold $\kappa_*=0.6271277514757786$, sample-dependent random maxima, collapse thresholds, or observational tables without their explicit matrices/raw data and deterministic algorithms. The integrated-length exponents have a fresh analytic-projector computation and may appear only with that script, inputs, grids, and output. The older raw clock grids remain absent. Rounded percentages computed from rounded exponents must not be overinterpreted.
+  3712: | $a_\ell=kc_\ell$ on the contributing links | **Assumed chain identification** | Corollaries 8.10 and 8.11 |
+  3713: | One-rate and two-rate diagonal profiles | Explicitly stipulated model cases | Corollaries 8.10 and 8.11 |
+  3716: | $\|v(0)\|=1$ and forward time | Explicit hypotheses | $N\leq1$; Examples 8.18 and 8.19 |
+decimal_candidates_require_manual_review=True
+scientific_or_percent_data=0
+computational_vocabulary=5
+  638: Do not promote the historical restricted ansatz triples, fixed-probe threshold $\kappa_*=0.6271277514757786$, sample-dependent random maxima, collapse thresholds, or observational tables without their explicit matrices/raw data and deterministic algorithms. The integrated-length exponents have a fresh analytic-projector computation and may appear only with that script, inputs, grids, and output. The older raw clock grids remain absent. Rounded percentages computed from rounded exponents must not be overinterpreted.
+  652: It also proves no global oblique overlap cap or nesting, no positivity for arbitrary probes or oblique source selections, no arbitrary-positive-operator damping bound, no universal raw trace-log-area law, no nonzero area lower bound, no exact $v^4=GMa_0$ outside the idealized deep law, and no strict finite-positive-mode square-root regime. No numerical simulation is a mathematical proof or an observational confirmation. The assembly is mathematical prose with independent exact and numerical checks; it is not a Lean formalization.
+  4817: A deterministic matrix computation can verify arithmetic, exhibit a counterexample, or explore a stipulated model. It cannot supply a missing physical identification. Sampled inertia triples, wall scans, exponent fits, instrument floors, count or trace-log slopes, collapse thresholds, and trajectory maxima are not general theorems unless separately proved. Any retained numerical value requires its raw input, deterministic algorithm, tolerances, and output; a simulation is not an observation.
+  4826: Floating-point quadrature, numerical eigensystems, random tests, finite
+  4827: differences, root solving and fitted exponents are corroboration only. A script
+targeted_front_matter_locations:
+  ### Lemma 0.1: [(82, '### Lemma 0.1 — Rank and trace are locally constant on a continuous idempotent path')]
+  ### Lemma 0.2: [(95, '### Lemma 0.2 — Orthogonal overlap cap')]
+  ### Lemma 0.3: [(108, '### Lemma 0.3 — Count and trace-log have no universal volume/area relation')]
+  ### Theorem 0.4: [(114, '### Theorem 0.4 — Logical separation of the branches')]
+  ### A. Proved here: []
+  **Lemma 4.1 (orthogonal-projector cap): [(969, '**Lemma 4.1 (orthogonal-projector cap).** If $P,R$ are orthogonal projectors and $\\operatorname{rank}P=k$, then')]
+  **Lemma 4.2 (local trace constancy: [(981, '**Lemma 4.2 (local trace constancy is automatic).** Suppose $P(t)$ is idempotent for sufficiently small $t$ and continuous at $t=0$. Then $\\operatorname{Tr}P(t)$ is the integer $\\operatorname{rank}P(t)$ and is constant near zero. In particular, differentiability at zero makes a separate equal-real-trace premise redundant.')]
+  **Theorem 4.5 (count and raw trace-log: [(2469, '**Theorem 4.5 (count and raw trace-log carry independent information).** For positive Hermitian $H\\in M_n(\\mathbb C)$ and $s>0$,')]
+  **Lemma R.27 (finite Hermitian spectral resolution): [(1838, '**Lemma R.27 (finite Hermitian spectral resolution).** If $K=K^\\dagger$, there are distinct real $\\lambda$ and orthogonal projectors $P_\\lambda$ such that')]
+  Using the finite Hermitian spectral resolution: [(3095, '*Proof.* Using the finite Hermitian spectral resolution proved in Lemma R.27, diagonalize')]
+front_label_reference_counts:
+  Lemma 0.1: 3 at [82, 200, 983]
+  Lemma 0.2: 1 at [95]
+  Lemma 0.3: 1 at [108]
+  Theorem 0.4: 1 at [114]
+
+===== ORIGINAL FINAL AUDIT G: RETAINED CURRENT HARNESS FAILURE (exit 1) =====
+== Manifest and independent citation scan ==
+manifest: PASS (8 source hashes; 205414 bytes; 4368 lines)
+citation_commands: 0 hit(s)
+urls_or_identifiers: 0 hit(s)
+numeric_brackets: 0 hit(s)
+author_year: 0 hit(s)
+et_al: 0 hit(s)
+reference_heading: 0 hit(s)
+markdown_link_or_footnote: 0 hit(s)
+independent zero-citation/editorial-residue scan: PASS
+
+== Second S8 run and all stored-output comparisons ==
+S8 second exit: 0
+all 14 generated outputs compare byte-for-byte with stored outputs: PASS
+two independent S8 output directories: IDENTICAL
+
+== Current D8 and package versions ==
+Python 3.12.14 NumPy 2.5.3 SymPy 1.14.0 SciPy 1.18.1 mpmath 1.3.0
+D8 current exit: 0
+D8 stored-output comparison: PASS
+maximum cut-identity discrepancy: 1.421e-14
+maximum link-sum discrepancy: 1.421e-14
+angular coefficients: c0^2 = 1/3, c1^2 = 4/15 (exact)
+one-rate and two-rate substitutions: exact
+saturation identity and counterexample arithmetic: exact
+citation/placeholder/display-delimiter scan: passed (28808 characters)
+ALL CHECKS PASSED
+
+== Patched citation-scan negative controls ==
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/zero-citation/final-audit/G/referee_audit.py", line 88, in <module>
+    assert s.count(old) == 1
+           ^^^^^^^^^^^^^^^^^
+AssertionError
+
+===== PATCHED FINAL AUDIT G (exit 0) =====
+== Manifest and independent citation scan ==
+manifest: PASS (8 source hashes; 205414 bytes; 4368 lines)
+citation_commands: 0 hit(s)
+urls_or_identifiers: 0 hit(s)
+numeric_brackets: 0 hit(s)
+author_year: 0 hit(s)
+et_al: 0 hit(s)
+reference_heading: 0 hit(s)
+markdown_link_or_footnote: 0 hit(s)
+independent zero-citation/editorial-residue scan: PASS
+
+== Second S8 run and all stored-output comparisons ==
+S8 second exit: 0
+all 14 generated outputs compare byte-for-byte with stored outputs: PASS
+two independent S8 output directories: IDENTICAL
+
+== Current D8 and package versions ==
+Python 3.12.14 NumPy 2.5.3 SymPy 1.14.0 SciPy 1.18.1 mpmath 1.3.0
+D8 current exit: 0
+D8 stored-output comparison: PASS
+maximum cut-identity discrepancy: 1.421e-14
+maximum link-sum discrepancy: 1.421e-14
+angular coefficients: c0^2 = 1/3, c1^2 = 4/15 (exact)
+one-rate and two-rate substitutions: exact
+saturation identity and counterexample arithmetic: exact
+citation/placeholder/display-delimiter scan: passed (28808 characters)
+ALL CHECKS PASSED
+
+== Patched citation-scan negative controls ==
+patched generator on accepted sources exit: 0
+patched generator leaves accepted manuscript byte-identical: PASS
+patched generator with injected \citep exit: 1
+patched generator rejects injected \citep: PASS
+'\\cite{x}' old_generator= True old_D8= False patched= True
+'\\citep{x}' old_generator= False old_D8= False patched= True
+'\\citet{x}' old_generator= False old_D8= False patched= True
+'\\parencite{x}' old_generator= False old_D8= False patched= True
+'\\citeauthor{x}' old_generator= False old_D8= False patched= True
+input files remained unchanged during this referee run: PASS
+ALL REFEREE CHECKS COMPLETED
+
+===== MINIMAL G PATCH =====
+--- a/results/zero-citation/final-audit/G/referee_audit.py
++++ b/results/zero-citation/final-audit/G/referee_audit.py
+@@ -85,8 +85,11 @@
+ s = gen.read_text()
+ old = 'r"https?://", r"\\\\cite\\b", r"\\\\bibliography\\b", r"\\barxiv\\b", r"\\bdoi\\b",'
+ new = 'r"https?://", r"\\\\[A-Za-z]*cite[A-Za-z]*\\b", r"\\\\bib(?:item|liography)\\b",\n    r"\\\\begin\\{thebibliography\\}", r"\\barxiv\\b", r"\\bdoi\\b", r"\\bet al\\.",'
+-assert s.count(old) == 1
+-gen.write_text(s.replace(old, new))
++if s.count(old) == 1:
++    gen.write_text(s.replace(old, new))
++else:
++    # Current frozen generator already contains the hardened expression.
++    assert new in s, "unrecognized generator citation-scanner shape"
+ proc = run([sys.executable, str(gen)], cwd=WORK)
+ print("patched generator on accepted sources exit:", proc.returncode)
+ assert proc.returncode == 0, proc.stdout + proc.stderr
+
+===== E8 INDEPENDENT EXPONENT (exit 0) =====
+Hermitian (touching)
+   regime of the null set    : touching at t* = +1.243606582
+   1. soft-eigenvalue exponent:   1.9868   (order n of the zero)
+   2. integrated L(d) exponent:   1.9956   predicted 1 + n/2 = 1.9934
+      |deviation|              :  0.110%   tolerance 1%   -> PASS
+   3. along-path g_tt exponent:  -0.0153   (diagnostic: ~0 means the kernel is not along the path)
+   (the corpus's second column, sqrt(lam):   0.9934 -- exactly half, by construction)
+
+non-Hermitian (crossing)
+   regime of the null set    : crossing at t* = -0.109345006
+   1. soft-eigenvalue exponent:   1.0308   (order n of the zero)
+   2. integrated L(d) exponent:   1.5093   predicted 1 + n/2 = 1.5154
+      |deviation|              :  0.401%   tolerance 1%   -> PASS
+   3. along-path g_tt exponent:   0.0111   (diagnostic: ~0 means the kernel is not along the path)
+   (the corpus's second column, sqrt(lam):   0.5154 -- exactly half, by construction)
+
+Result 16 predicts exponent 1 + n/2 of the integrated distance:
+   touching (n=2) -> 2.0 ;  crossing (n=1) -> 1.5.
+Both cases pass at 1% tolerance: True and True.
+
+===== E8 CHECK BRIDGE (exit 0) =====
+=== 1. the cut weight ===
+L=200 k=1.3
+  E_B = ||P H (1-P)||_F^2        = 0.563333333333334   (k^2/3 = 0.563333333333333)
+  (1/2)||[H,P]||_F^2             = 0.563333333333334
+  Var_|0>(H) = <0|H^2|0>-<0|H|0>^2 = 0.563333333333334
+  k^2 c0^2 with c0^2 = 0.333333333333333   -> k^2 c0^2 = 0.563333333333334
+=== 2. non-normality is the link energy ===
+  one rate  : (1/8)||[L,L*]||_F^2 = 0.276033333333333   kappa^2 k^2/3 = 0.276033333333333
+  two rates : (1/8)||[L,L*]||_F^2 = 0.348140000000000   predicted      = 0.348140000000000
+=== 3. the speed limit ===
+  speed limit: max over trajectories of (Adot)^2/[4 E_B A(1-A)] = 1.000000  (<= 1)
+  random Hermitian H, rank-one P (200 trials): max ratio = 0.638720  (<= 1)
+ALL CHECKS PASSED
+
+===== M14 numeric_checks (exit 0) =====
+EXPECTED VALUES/TOLERANCES: see EXPECTED.md (frozen before this run).
+All observed values below are new computations by numeric_checks.py.
+A01.real_coordinates: PASS; expected=75272; observed=75272; 
+A01.tangent_dimension: PASS; expected=1536; observed=1536; 
+A01.signature_each: PASS; expected=768; observed=768; 
+A02.touching_half: PASS; expected=4967/5000; observed=4967/5000; 
+A02.crossing_half: PASS; expected=2577/5000; observed=2577/5000; 
+A03.metric: PASS; expected=Matrix([[0, 0], [0, 0]]); observed=Matrix([[0, 0], [0, 0]]); 
+A03.metric_determinant: PASS; expected=0; observed=0; 
+A03.curvature: PASS; expected=0; observed=0; 
+A03.proxy_determinant: PASS; expected=0; observed=0; 
+A03.proxy_at_wall: PASS; expected=-1/4; observed=-1/4; 
+A04.finite_step_excess: PASS; expected=0; observed=0; 
+A04.wall_cubic: PASS; expected=0; observed=0; 
+A04.wall_sign: PASS; observed=-1; required < 0; negative sign indicator confirms the expected side
+A04.wall_opposite_sign: PASS; observed=-1; required < 0; negative sign indicator confirms the expected side
+A05.special_rational_excess: PASS; expected=25000/7980973; observed=25000/7980973; 
+A06.max_relative_quadratic_remainder: PASS; observed=0.0050000304525362645; required < 0.006
+D32.projector_error: PASS; observed=2.2256280791963964e-16; required <= 1e-07
+D32.count_error: PASS; observed=2.234163726311138e-16; required <= 1e-07
+D32.trace_log_error: PASS; observed=4.444111774139677e-16; required <= 1e-07
+D64.projector_error: PASS; observed=4.441573980180579e-16; required <= 1e-11
+D64.count_error: PASS; observed=2.2205225455956783e-16; required <= 1e-11
+D64.trace_log_error: PASS; observed=3.331092739868826e-16; required <= 1e-11
+D128.projector_error: PASS; observed=2.232822122286621e-16; required <= 1e-13
+D128.count_error: PASS; observed=4.45365410687988e-16; required <= 1e-13
+D128.trace_log_error: PASS; observed=5.551525396165779e-16; required <= 1e-13
+A07.constant_curvature_series: PASS; expected=17*R**2*beta**2/24 + 3*R*beta; observed=17*R**2*beta**2/24 + 3*R*beta; 
+A07.einstein_normalization: PASS; expected=1/(16*pi*G); observed=1/(16*pi*G); 
+A08.p0: PASS; expected=2/7; observed=2/7; 
+A08.p_derivative: PASS; expected=1/490; observed=1/490; 
+A08.relative_entropy_series: PASS; expected=y**2/98000; observed=y**2/98000; 
+A08.fisher: PASS; expected=1/49000; observed=1/49000; 
+A09.clock_matrix_d3: PASS; expected=0.0; observed=5.978733960281817e-16; abs_error=5.97873e-16; tol=2e-13
+A09.delta_d3: PASS; expected=2.9999999999999996; observed=3.0; abs_error=4.44089e-16; tol=2e-13
+A09.winding_d3: PASS; expected=1.0; observed=1.0; abs_error=0; tol=2e-13
+A09.clock_matrix_d4: PASS; expected=0.0; observed=2.4492935982947064e-16; abs_error=2.44929e-16; tol=2e-13
+A09.delta_d4: PASS; expected=1.9999999999999996; observed=2.0; abs_error=4.44089e-16; tol=2e-13
+A09.winding_d4: PASS; expected=1.0; observed=1.0; abs_error=0; tol=2e-13
+A09.clock_matrix_d10: PASS; expected=0.0; observed=8.671119018262734e-16; abs_error=8.67112e-16; tol=2e-13
+A09.delta_d10: PASS; expected=0.3819660112501051; observed=0.381966011250105; abs_error=1.11022e-16; tol=2e-13
+A09.winding_d10: PASS; expected=1.0; observed=1.0; abs_error=0; tol=2e-13
+A09.clock_matrix_d100: PASS; expected=0.0; observed=7.680625271978758e-15; abs_error=7.68063e-15; tol=2e-13
+A09.delta_d100: PASS; expected=0.003946543143456876; observed=0.00394654314345689; abs_error=1.38778e-17; tol=2e-13
+A09.winding_d100: PASS; expected=1.0; observed=0.9999999999999997; abs_error=3.33067e-16; tol=2e-13
+A10.oblique_response: PASS; expected=-1; observed=-1; 
+A10.oblique_log_derivative_fd: PASS; expected=-1.0; observed=-1.000000000195289; abs_error=1.95289e-10; tol=2e-07
+A11.selected_mixed: PASS; expected=0; observed=0; 
+A11.full_mixed: PASS; expected=-1/25; observed=-1/25; 
+A12.tomography_entry_error: PASS; expected=0.0; observed=1.1443916996305594e-16; abs_error=1.14439e-16; tol=5e-13
+A12.support_projector_error: PASS; expected=0.0; observed=3.3422138886441676e-16; abs_error=3.34221e-16; tol=5e-13
+A13.projector_scale_error: PASS; expected=0.0; observed=1.134958814272036e-16; abs_error=1.13496e-16; tol=2e-10
+A13.count_original: PASS; expected=2.0; observed=2.000000000000001; abs_error=8.88178e-16; tol=2e-10
+A13.log_scale_shift: PASS; expected=1.8325814637483102; observed=1.8325814637483093; abs_error=8.88178e-16; tol=2e-10
+A13.insertion_inverse_scale: PASS; expected=0.0; observed=1.5218182408308987e-16; abs_error=1.52182e-16; tol=2e-10
+A14.yukawa_force: PASS; expected=0; observed=0; 
+A15.jordan_determinant: PASS; expected=4 - tj; observed=4 - tj; 
+A15.jordan_trace_log_sample: PASS; expected=1.3609765531356006; observed=1.3609765531356008; abs_error=2.22045e-16; tol=1e-13
+A16.half_threshold_separation: PASS; expected=0.07071067811865475; observed=0.07071067811865477; abs_error=1.38778e-17; tol=1e-13
+A16.half_threshold_below_delta: PASS; observed=0.7071067811865476; required < 1.0
+A16.above_threshold_reverses: PASS; observed=0.7071067811865475; required < 1.0
+B01.cut_weight: PASS; expected=0.5633333333333334; observed=0.5633333333333336; abs_error=2.22045e-16; tol=2e-14
+B01.half_commutator: PASS; expected=0.5633333333333336; observed=0.5633333333333336; abs_error=0; tol=2e-14
+B01.variance: PASS; expected=0.5633333333333336; observed=0.5633333333333336; abs_error=0; tol=2e-14
+B01.similarity_tangent_sign: PASS; expected=-0.5633333333333336; observed=-0.5633333333333336; abs_error=0; tol=2e-14
+B01.unitary_tangent_sign: PASS; expected=0.5633333333333336; observed=0.5633333333333336; abs_error=0; tol=2e-14
+B01.c0_squared: PASS; expected=0.3333333333333333; observed=0.3333333333333334; abs_error=1.11022e-16; tol=2e-14
+B01.c1_squared: PASS; expected=0.26666666666666666; observed=0.2666666666666666; abs_error=5.55112e-17; tol=2e-14
+B02.one_rate: PASS; expected=0.2760333333333333; observed=0.2760333333333334; abs_error=1.11022e-16; tol=2e-13
+B02.two_rates: PASS; expected=0.34814; observed=0.3481400000000001; abs_error=1.11022e-16; tol=2e-13
+B03.chain_rounded_max: PASS; expected=1.0; observed=0.9999999925263562; abs_error=7.47364e-09; tol=5e-07
+B03.chain_bound_violation: PASS; observed=-7.473643814925879e-09; required <= 1e-08
+B04.seeded_random_max: PASS; expected=0.63872; observed=0.6387203438906873; abs_error=3.43891e-07; tol=6e-07; protocol-dependent seeded maximum, not a theorem constant
+B04.random_bound_violation: PASS; observed=-0.3612796561093127; required <= 1e-08
+B05.independent_state_bound_violation: PASS; observed=-0.3582012961510347; required <= 1e-11; 1000 new states; largest observed ratio=0.641798703849
+T01.deep_p0_relative_error: PASS; expected=0.0; observed=2.220446049250313e-16; abs_error=2.22045e-16; tol=0.0001
+T01.deep_p1_relative_error: PASS; expected=0.0; observed=2.220446049250313e-16; abs_error=2.22045e-16; tol=0.0001
+T02.row X=0.0001: expected A=0.01, R=0.01005, residual=-0.00217; observed A=0.0100000000, R=0.0100500833, residual=-0.0021696629
+T02.A_X0.0001: PASS; expected=0.01; observed=0.009999999999999986; abs_error=1.38778e-17; tol=6e-07
+T02.RAR_X0.0001: PASS; expected=0.01005; observed=0.010050083333194444; abs_error=8.33332e-08; tol=6e-07
+T02.residual_X0.0001: PASS; expected=-0.00217; observed=-0.0021696628506835338; abs_error=3.37149e-07; tol=6e-06
+T02.row X=0.01: expected A=0.1, R=0.105083, residual=-0.02153; observed A=0.1000000381, R=0.1050833194, residual=-0.0215336177
+T02.A_X0.01: PASS; expected=0.1; observed=0.10000003808425598; abs_error=3.80843e-08; tol=6e-07
+T02.RAR_X0.01: PASS; expected=0.105083; observed=0.1050833194477505; abs_error=3.19448e-07; tol=6e-07
+T02.residual_X0.01: PASS; expected=-0.02153; observed=-0.021533617740521906; abs_error=3.61774e-06; tol=6e-06
+T02.row X=0.1: expected A=0.319738, R=0.368859, residual=-0.06207; observed A=0.3197384061, R=0.3688586158, residual=-0.0620651264
+T02.A_X0.1: PASS; expected=0.319738; observed=0.31973840612714954; abs_error=4.06127e-07; tol=6e-07
+T02.RAR_X0.1: PASS; expected=0.368859; observed=0.36885861577919593; abs_error=3.84221e-07; tol=6e-07
+T02.residual_X0.1: PASS; expected=-0.06207; observed=-0.06206512643607992; abs_error=4.87356e-06; tol=6e-06
+T02.row X=1: expected A=1.356625, R=1.581977, residual=-0.06674; observed A=1.3566250804, R=1.5819767069, residual=-0.0667402429
+T02.A_X1: PASS; expected=1.356625; observed=1.3566250804103674; abs_error=8.04104e-08; tol=6e-07
+T02.RAR_X1: PASS; expected=1.581977; observed=1.5819767068693265; abs_error=2.93131e-07; tol=6e-07
+T02.residual_X1: PASS; expected=-0.06674; observed=-0.06674024286800924; abs_error=2.42868e-07; tol=6e-06
+T02.row X=10: expected A=10.40401, R=10.442, residual=-0.00158; observed A=10.4040110566, R=10.4420017869, residual=-0.0015829581
+T02.A_X10: PASS; expected=10.40401; observed=10.40401105656214; abs_error=1.05656e-06; tol=6e-06
+T02.RAR_X10: PASS; expected=10.442; observed=10.442001786945516; abs_error=1.78695e-06; tol=6e-06
+T02.residual_X10: PASS; expected=-0.00158; observed=-0.001582958137764341; abs_error=2.95814e-06; tol=6e-06
+T02.row X=100: expected A=100.4105, R=100.0045, residual=0.00176; observed A=100.4104849780, R=100.0045401991, residual=0.0017593473
+T02.A_X100: PASS; expected=100.4105; observed=100.41048497801137; abs_error=1.5022e-05; tol=6e-05
+T02.RAR_X100: PASS; expected=100.0045; observed=100.00454019910097; abs_error=4.01991e-05; tol=6e-05
+T02.residual_X100: PASS; expected=0.00176; observed=0.0017593473182605953; abs_error=6.52682e-07; tol=6e-06
+T03.grid_minimum_residual: PASS; expected=-0.0795386; observed=-0.07953860422059691; abs_error=4.2206e-09; tol=6e-09
+T03.grid_argmin_X: PASS; expected=0.37153523; observed=0.3715352290971728; abs_error=9.02827e-10; tol=6e-09
+T03.grid_ratio: PASS; expected=0.833; observed=0.8326479090369222; abs_error=0.000352091; tol=0.0005
+T04.finite_ratio_m10_t0.01: PASS; expected=0.20623; observed=0.20622628042442362; abs_error=3.71958e-06; tol=6e-06
+T04.finite_ratio_m100_t0.01: PASS; expected=0.98734; observed=0.987334852044708; abs_error=5.14796e-06; tol=6e-06
+T04.finite_ratio_m100_t0.001: PASS; expected=0.20623; observed=0.20622628042442356; abs_error=3.71958e-06; tol=6e-06
+T04.equal_mt_products: PASS; expected=0.0; observed=5.551115123125783e-17; abs_error=5.55112e-17; tol=1e-12
+T05 diagnostics: aD=1.97392088022e-10, offset=4.93480220054e-11 m/s^2, T_D=8.00427586211e-31 K
+T05.high_acceleration_offset_relative_error: PASS; expected=0.0; observed=0.0009740771895900835; abs_error=0.000974077; tol=0.002
+T05.Debye_temperature_relative_error: PASS; expected=0.0; observed=0.0005344827640794136; abs_error=0.000534483; tol=0.002
+T06.high_t_coefficient_error_t1000: PASS; observed=0.00011111111064465717; required <= 0.002
+T06.high_t_error_decay_ratio: PASS; observed=9.999990041437982; required <= 15
+T06.high_t_error_decay_ratio_lower: PASS; observed=0.10000009958571934; required <= 0.2
+Dappendix.sqrt_eta_005: PASS; expected=0.224; observed=0.22360679774997896; abs_error=0.000393202; tol=0.0005
+Dappendix.sqrt_eta_05: PASS; expected=0.707; observed=0.7071067811865476; abs_error=0.000106781; tol=0.0005
+Dappendix.2d_reference: PASS; expected=-0.1592; observed=-0.15915494309189535; abs_error=4.50569e-05; tol=5e-05
+Dappendix.hermitised_inertia_sum: PASS; expected=60; observed=60; 
+Dappendix.pairing_inertia_sum: PASS; expected=60; observed=60; 
+AppendixA.conjugate_arm_identity: PASS; expected=0.0; observed=8.881784197001252e-16; abs_error=8.88178e-16; tol=2e-12
+SUMMARY: 111/111 checks passed.
+
+===== M14 exponent_check (exit 0) =====
+EXPECTED VALUES/TOLERANCES were frozen in EXPECTED.md B06-B08 before this run.
+
+touching: EXPECTED root=1.243606582, n/e_L/e_gtt=(1.9868, 1.9956, -0.0153), each exponent tolerance=0.025, primary relative gate<=1%
+touching.projector_idempotency_error: PASS; expected=0.0; observed=1.11022302463e-16; abs_error=1.11022e-16; tol=2e-12
+touching.projector_eigenbranch_error: PASS; expected=0.0; observed=2.22477863103e-16; abs_error=2.22478e-16; tol=2e-12
+touching.trace_form_equivalence_error: PASS; expected=0.0; observed=1.38777878078e-17; abs_error=1.38778e-17; tol=2e-12
+touching.root: PASS; expected=1.243606582; observed=1.24360658227; abs_error=2.66456e-10; tol=2e-05
+touching.soft_exponent: PASS; expected=1.9868; observed=1.98683606626; abs_error=3.60663e-05; tol=0.025
+touching.integrated_length_exponent: PASS; expected=1.9956; observed=1.99561578222; abs_error=1.57822e-05; tol=0.025
+touching.along_path_exponent: PASS; expected=-0.0153; observed=-0.0152582709211; abs_error=4.17291e-05; tol=0.025
+touching.relative_gate: PASS; expected=0.0; observed=0.00110250286285; abs_error=0.0011025; tol=0.01
+touching.printed_deviation_percentage_points: PASS; expected=0.11; observed=0.110250286285; abs_error=0.000250286; tol=0.002
+touching: OBSERVED root=1.243606582266; soft=[2.75829673e-05 3.16447655e-06 2.88010959e-07 3.21038950e-08]; L=[7.94135892e-05 8.91825708e-06 8.05644867e-07 8.96119556e-08]
+touching: n=1.9868360663, e_L=1.9956157822, 1+n/2=1.9934180331, e_gtt=-0.0152582709, deviation=0.110250%
+
+crossing: EXPECTED root=-0.109345006, n/e_L/e_gtt=(1.0308, 1.5093, 0.0111), each exponent tolerance=0.025, primary relative gate<=1%
+crossing.projector_idempotency_error: PASS; expected=0.0; observed=1.24126707662e-16; abs_error=1.24127e-16; tol=2e-12
+crossing.projector_eigenbranch_error: PASS; expected=0.0; observed=2.48253415325e-16; abs_error=2.48253e-16; tol=2e-12
+crossing.trace_form_equivalence_error: PASS; expected=0.0; observed=1.38777878078e-17; abs_error=1.38778e-17; tol=2e-12
+crossing.root: PASS; expected=-0.109345006; observed=-0.109345005963; abs_error=3.72922e-11; tol=2e-05
+crossing.soft_exponent: PASS; expected=1.0308; observed=1.03080001789; abs_error=1.78857e-08; tol=0.025
+crossing.integrated_length_exponent: PASS; expected=1.5093; observed=1.5093270228; abs_error=2.70228e-05; tol=0.025
+crossing.along_path_exponent: PASS; expected=0.0111; observed=0.011123412769; abs_error=2.34128e-05; tol=0.025
+crossing.relative_gate: PASS; expected=0.0; observed=0.00400751360137; abs_error=0.00400751; tol=0.01
+crossing.printed_deviation_percentage_points: PASS; expected=0.401; observed=0.400751360137; abs_error=0.00024864; tol=0.002
+crossing: OBSERVED root=-0.109345005963; soft=[1.02242644e-03 3.16399262e-04 9.24339247e-05 3.05769692e-05]; L=[6.25503897e-04 1.17690687e-04 1.91845532e-05 3.68361119e-06]
+crossing: n=1.0308000179, e_L=1.5093270228, 1+n/2=1.5154000089, e_gtt=0.0111234128, deviation=0.400751%
+
+SUMMARY: 18/18 checks passed; both primary 1% gates: True
+
+===== M14 fixed_base_check (exit 1) =====
+EXPECTED targets/tolerances: EXPECTED.md addendum F, frozen before this run.
+F01.first_analytic_wall: PASS; expected=0.6271277514757786; observed=0.627127751475779; abs_error=0; tol=1e-12
+F02.second_analytic_wall: PASS; expected=1.670490774842657; observed=1.67049077484266; abs_error=0; tol=1e-12
+F01.positive_generalized_eigenvalues: PASS; expected=0.0; observed=0; abs_error=0; tol=0.0
+F03.base_count_error: PASS; expected=0.0; observed=6.66253941208758e-16; abs_error=6.66254e-16; tol=2e-15
+F03.base_trace_log_error: PASS; expected=0.0; observed=8.91566798700256e-16; abs_error=8.91567e-16; tol=2e-15
+F03 diagnostics: count residual=6.66253941209e-16, trace-log residual=8.915667987e-16 (roundoff, not universal targets)
+F04.targeted_cap_excess: PASS; expected=2.2197e-10; observed=2.21972218383826e-10; abs_error=2.21838e-15; tol=1e-14
+F04.quadratic_prediction: PASS; expected=2.2191e-10; observed=2.21907789658154e-10; abs_error=2.21034e-15; tol=1e-14
+F04.negative_cap_error_if_nonpositive: PASS; observed=-2.21972218383826e-10; bound=0.0
+F04 diagnostics: soft eigenvalue=-0.000221907789658154, exact/predicted=1.00029034008
+F05.wall_h0.001_distance_to_analytic: PASS; expected=0.0; observed=1.20895871091875e-09; abs_error=1.20896e-09; tol=1e-08
+F05 h=0.001: wall=0.627127752684737, det(-.01)=4.04721085e-06, det(+.01)=-4.06945616e-06
+F05.wall_h0.0001_distance_to_analytic: PASS; expected=0.0; observed=6.69242439244044e-13; abs_error=6.69242e-13; tol=1e-08
+F05 h=0.0001: wall=0.627127751475109, det(-.01)=4.04721099e-06, det(+.01)=-4.06945627e-06
+F05.wall_h1e-05_distance_to_analytic: PASS; expected=0.0; observed=4.7235326761097e-11; abs_error=4.72353e-11; tol=1e-08
+F05 h=1e-05: wall=0.627127751428543, det(-.01)=4.04721102e-06, det(+.01)=-4.06945629e-06
+F05.wall_h1e-06_distance_to_analytic: PASS; expected=0.0; observed=5.30540833487692e-10; abs_error=5.30541e-10; tol=1e-08
+F05 h=1e-06: wall=0.627127750945238, det(-.01)=4.0472112e-06, det(+.01)=-4.06945659e-06
+F05.finite_difference_wall_spread: FAIL; expected=1.21e-09; observed=1.73949954440644e-09; abs_error=5.295e-10; tol=2e-11
+F05.minus_determinant_relative_spread: PASS; observed=8.46656470761289e-08; bound=0.01
+F05.plus_determinant_relative_spread: PASS; observed=1.05241683070572e-07; bound=0.01
+F05.minus_sign_violation: PASS; observed=0; bound=0.0
+F05.plus_sign_violation: PASS; observed=0; bound=0.0
+F06.contour_wall_h0.001_distance_to_analytic: PASS; expected=0.0; observed=1.20950427451305e-09; abs_error=1.2095e-09; tol=1e-08
+F06 h=0.001: wall=0.627127752685283, det(-.01)=4.04721085e-06, det(+.01)=-4.06945616e-06
+F06.contour_wall_h0.0001_distance_to_analytic: PASS; expected=0.0; observed=1.2063683385577e-11; abs_error=1.20637e-11; tol=1e-08
+F06 h=0.0001: wall=0.627127751487842, det(-.01)=4.04721097e-06, det(+.01)=-4.06945627e-06
+F06.contour_wall_h1e-05_distance_to_analytic: PASS; expected=0.0; observed=5.83977310952832e-14; abs_error=5.83977e-14; tol=1e-08
+F06 h=1e-05: wall=0.627127751475837, det(-.01)=4.04721097e-06, det(+.01)=-4.06945628e-06
+F06.contour_wall_h1e-06_distance_to_analytic: PASS; expected=0.0; observed=5.83977310952832e-14; abs_error=5.83977e-14; tol=1e-08
+F06 h=1e-06: wall=0.627127751475837, det(-.01)=4.04721097e-06, det(+.01)=-4.06945628e-06
+F06.contour_finite_difference_wall_spread: PASS; expected=1.21e-09; observed=1.20944587678196e-09; abs_error=5.54123e-13; tol=2e-11
+F06.contour_minus_sign_violation: PASS; observed=0; bound=0.0
+F06.contour_plus_sign_violation: PASS; observed=0; bound=0.0
+SUMMARY: 23/24 checks passed.
+
+===== M14 STDOUT DIFFERENCE DIAGNOSTICS =====
+cmp: EOF on 'reruns/e8-m14/numeric_checks.out' after byte 11432, line 121
+cmp: EOF on 'reruns/e8-m14/exponent_check.out' after byte 2998, line 29
+numeric/exponent stored files differ only by externally appended exit lines; all three JSON comparisons exit 0.
+
+===== FRESH INDEPENDENT CHECKS (exit 0) =====
+HERM-01.round_trip_m_ne_n: PASS; observed=0; expected=0
+HERM-01.exterior_level_changes_metric: PASS; observed=0; expected=0
+GRAM-01.determinant: PASS; observed=0; expected=0
+GRAM-01.large_eigenvalue_order_2: PASS; observed=t**2; expected=t**2
+GRAM-01.small_eigenvalue_order_4: PASS; observed=t**4; expected=t**4
+GRAM-01.off_diagonal_order_3: PASS; observed=t**3; expected=t**3
+ARC-01.n1.d1e-2: PASS; observed=0.000942809041582063365867792482806465385713114583584632048784453; expected=0.000942809041582063365867792482806465385713114583584632048784453; tol=1.0e-20; abs_error=7.59645419660783899797859381564956572337677266689595597302382e-65
+ARC-01.n1.d1e-3: PASS; observed=0.0000298142396999971959521223155830836831392082447948203429902786; expected=0.0000298142396999971959521223155830836831392082447948203429902786; tol=1.0e-20; abs_error=2.37389193643994968686831056739048928855524145840498624156994e-66
+ARC-01.n2.d1e-2: PASS; observed=0.000070710678118654752440084436210484903928483593768847403658834; expected=0.000070710678118654752440084436210484903928483593768847403658834; tol=1.0e-20; abs_error=0.0
+ARC-01.n2.d1e-3: PASS; observed=0.00000070710678118654752440084436210484903928483593768847403658834; expected=0.00000070710678118654752440084436210484903928483593768847403658834; tol=1.0e-20; abs_error=7.41841230137484277146347052309527902673512955751558200490608e-68
+ARC-01.n3.d1e-2: PASS; observed=0.0000056568542494923801952067548968387923142786875015077922927067; expected=0.00000565685424949238019520675489683879231427868750150779229270672; tol=1.0e-20; abs_error=1.83976625074096100732294068972762919863031213026386433721671e-65
+ARC-01.n3.d1e-3: PASS; observed=0.0000000178885438199983175712733893498502098835249468768922057941671; expected=0.0000000178885438199983175712733893498502098835249468768922057941672; tol=1.0e-20; abs_error=5.79563461044909591520583634616818673963681996680904844133287e-68
+ARC-01.n4.d1e-2: PASS; observed=0.000000471404520791031682933896241403232692856557291792316024392227; expected=0.000000471404520791031682933896241403232692856557291792316024392227; tol=1.0e-20; abs_error=0.0
+ARC-01.n4.d1e-3: PASS; observed=0.000000000471404520791031682933896241403232692856557291792316024392192; expected=0.000000000471404520791031682933896241403232692856557291792316024392227; tol=1.0e-20; abs_error=3.44840259321721206954747262597007111008390788025138382259306e-68
+CLOCK-01.d3.relation: PASS; observed=6.497413668604471e-16; expected=0.0; tol=2e-12; abs_error=6.497413668604471e-16
+CLOCK-01.d3.relator: PASS; observed=6.473657049138937e-16; expected=0.0; tol=2e-12; abs_error=6.473657049138937e-16
+CLOCK-01.d3.delta: PASS; observed=3.0; expected=2.9999999999999996; tol=2e-12; abs_error=4.440892098500626e-16
+CLOCK-01.d3.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d4.relation: PASS; observed=2.4492935982947064e-16; expected=0.0; tol=2e-12; abs_error=2.4492935982947064e-16
+CLOCK-01.d4.relator: PASS; observed=2.4492935982947064e-16; expected=0.0; tol=2e-12; abs_error=2.4492935982947064e-16
+CLOCK-01.d4.delta: PASS; observed=1.9999999999999998; expected=1.9999999999999996; tol=2e-12; abs_error=2.220446049250313e-16
+CLOCK-01.d4.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d8.relation: PASS; observed=7.357365584160602e-16; expected=0.0; tol=2e-12; abs_error=7.357365584160602e-16
+CLOCK-01.d8.relator: PASS; observed=7.850462293418876e-16; expected=0.0; tol=2e-12; abs_error=7.850462293418876e-16
+CLOCK-01.d8.delta: PASS; observed=0.5857864376269051; expected=0.585786437626905; tol=2e-12; abs_error=1.1102230246251565e-16
+CLOCK-01.d8.winding: PASS; observed=1.0000000000000002; expected=1.0; tol=2e-12; abs_error=2.220446049250313e-16
+CLOCK-01.d32.relation: PASS; observed=7.801798374838864e-16; expected=0.0; tol=2e-12; abs_error=7.801798374838864e-16
+CLOCK-01.d32.relator: PASS; observed=1.5895974606912446e-15; expected=0.0; tol=2e-12; abs_error=1.5895974606912446e-15
+CLOCK-01.d32.delta: PASS; observed=0.03842943919353907; expected=0.038429439193539104; tol=2e-12; abs_error=3.469446951953614e-17
+CLOCK-01.d32.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d2.branch_cut_exclusion: PASS; observed=[-1.-1.2246468e-16j -1.+1.2246468e-16j]; expected=spectrum contains -1; excluded
+BRANCH-01.transported_scaling: PASS; observed=(3.891820298110627+0j); expected=3.8918202981106265; tol=1e-12; abs_error=4.440892098500626e-16
+BRANCH-01.independent_switch_is_4pi_i: PASS; observed=12.566370614359172j; expected=12.566370614359172j; tol=1e-12; intentional branch-switch negative control; abs_error=0.0
+T13-01.N10.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N10.full_resolvent_trace_norm_partial: PASS; observed=5.024922359499623; expected=5.024922359499621; tol=1e-12; abs_error=1.7763568394002505e-15
+T13-01.N100.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N100.full_resolvent_trace_norm_partial: PASS; observed=45.27414595449585; expected=45.274145954495836; tol=1e-12; abs_error=1.4210854715202004e-14
+T13-01.N1000.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N1000.full_resolvent_trace_norm_partial: PASS; observed=447.7663819044581; expected=447.76638190445794; tol=1e-12; abs_error=1.7053025658242404e-13
+TIME-01.forward_norm_nonincrease: PASS; observed=-7.216449660063518e-15; expected=<= 1e-10
+TIME-01.forward_speed_bound: PASS; observed=0.9999736291330369; expected=<= 1+1e-7
+TIME-01.backward_norm_grows: PASS; observed=1.0010686509069733; expected=> 1.001; intentional backward-time failure
+TIME-01.backward_bound_fails: PASS; observed=1.1453092377130478; expected=> 1.1; intentional backward-time failure
+TIME-01.unitary_saturation: PASS; observed=0.07318410290640089; expected=0.07318410290640116; tol=1e-12; abs_error=2.7755575615628914e-16
+SCREEN-GL-01.quadrature_t0.05: PASS; observed=0.08224670117820151; expected=0.0822467011782000206514602591985590505284628036439990736639995; tol=2e-11; abs_error=0.00000000000000149384126688297075585174733790131205561383600054261031045296
+SCREEN-GL-01.quadrature_t0.1: PASS; observed=0.16444346567994717; expected=0.164443465679946034732424077608365939211518861391059683785226; tol=2e-11; abs_error=0.00000000000000113028217198900391869132551421966362781621477377351319726573
+SCREEN-GL-01.quadrature_t1: PASS; observed=0.7775046341122485; expected=0.777504634112248276417586545425710507192477296229000869179495; tol=2e-11; abs_error=0.000000000000000184135887160232978634081021238927249130820505482121854748494
+SCREEN-GL-01.quadrature_t10: PASS; observed=0.9752777500047233; expected=0.975277750004723193479409604822753689181232156758440473833925; tol=2e-11; abs_error=0.000000000000000082676561629579632782447910604472028276166074978321215551825
+SCREEN-RAR-01.A_X0.0001: PASS; observed=0.009999999999999998; expected=0.01; tol=6e-07; abs_error=1.734723475976807e-18
+SCREEN-RAR-01.RAR_X0.0001: PASS; observed=0.010050083333194444; expected=0.01005; tol=6e-07; abs_error=8.333319444393805e-08
+SCREEN-RAR-01.residual_X0.0001: PASS; observed=-0.0021696628506830003; expected=-0.00217; tol=6e-06; abs_error=3.371493169997304e-07
+SCREEN-RAR-01.A_X0.01: PASS; observed=0.10000003808425528; expected=0.1; tol=6e-07; abs_error=3.8084255277182066e-08
+SCREEN-RAR-01.RAR_X0.01: PASS; observed=0.1050833194477505; expected=0.105083; tol=6e-07; abs_error=3.194477505019666e-07
+SCREEN-RAR-01.residual_X0.01: PASS; observed=-0.02153361774052495; expected=-0.02153; tol=6e-06; abs_error=3.6177405249478156e-06
+SCREEN-RAR-01.A_X0.1: PASS; observed=0.31973840612715176; expected=0.319738; tol=6e-07; abs_error=4.061271517419307e-07
+SCREEN-RAR-01.RAR_X0.1: PASS; observed=0.36885861577919593; expected=0.368859; tol=6e-07; abs_error=3.842208040616413e-07
+SCREEN-RAR-01.residual_X0.1: PASS; observed=-0.0620651264360769; expected=-0.06207; tol=6e-06; abs_error=4.873563923098179e-06
+SCREEN-RAR-01.A_X1: PASS; observed=1.3566250804103674; expected=1.356625; tol=6e-07; abs_error=8.041036747563624e-08
+SCREEN-RAR-01.RAR_X1: PASS; observed=1.5819767068693265; expected=1.581977; tol=6e-07; abs_error=2.9313067351210975e-07
+SCREEN-RAR-01.residual_X1: PASS; observed=-0.06674024286800924; expected=-0.06674; tol=6e-06; abs_error=2.428680092453339e-07
+SCREEN-RAR-01.A_X10: PASS; observed=10.404011056562183; expected=10.40401; tol=6e-06; abs_error=1.0565621835212369e-06
+SCREEN-RAR-01.RAR_X10: PASS; observed=10.442001786945516; expected=10.442; tol=6e-06; abs_error=1.7869455160024472e-06
+SCREEN-RAR-01.residual_X10: PASS; observed=-0.0015829581377625988; expected=-0.00158; tol=6e-06; abs_error=2.9581377625988083e-06
+SCREEN-RAR-01.A_X100: PASS; observed=100.41048497801137; expected=100.4105; tol=6e-05; abs_error=1.5021988630792293e-05
+SCREEN-RAR-01.RAR_X100: PASS; observed=100.00454019910097; expected=100.0045; tol=6e-05; abs_error=4.019910097952106e-05
+SCREEN-RAR-01.residual_X100: PASS; observed=0.0017593473182605953; expected=0.00176; tol=6e-06; abs_error=6.526817394048035e-07
+SCREEN-RAR-01.grid_minimum_residual: PASS; observed=-0.07953860422059714; expected=-0.0795386; tol=2e-08; abs_error=4.220597135673465e-09
+SCREEN-RAR-01.grid_argmin_X: PASS; observed=0.3715352290971728; expected=0.37153523; tol=2e-08; abs_error=9.028272018873906e-10
+SCREEN-RAR-01.grid_ratio: PASS; observed=0.8326479090369218; expected=in [0.8325,0.8335]
+SCREEN-FINITE-01.m10_t0.01: PASS; observed=0.20622628042442362; expected=0.20623; tol=6e-06; abs_error=3.7195755763774763e-06
+SCREEN-FINITE-01.m100_t0.01: PASS; observed=0.987334852044708; expected=0.98734; tol=6e-06; abs_error=5.14795529205081e-06
+SCREEN-FINITE-01.m100_t0.001: PASS; observed=0.20622628042442362; expected=0.20623; tol=6e-06; abs_error=3.7195755763774763e-06
+SCREEN-FINITE-01.equal_mt: PASS; observed=0.20622628042442362; expected=0.20622628042442362; tol=1e-12; abs_error=0.0
+DEEP-01.root_residual_X0.1: PASS; observed=4.163336342344337e-17; expected=< 1e-10
+DEEP-01.full_response_not_exact: PASS; observed=1.0223264835273143; expected=> 1.01
+DEEP-01.root_residual_X0.01: PASS; observed=0.0; expected=< 1e-10
+DEEP-01.asymptotic_approach: PASS; observed=1.0000007616852506; expected=in (1,1.001)
+SCALE-01.offset: PASS; observed=4.934802200544679e-11; expected=within 0.2% of 4.93e-11
+SCALE-01.Debye_temperature: PASS; observed=8.00427586701701e-31; expected=within 0.2% of 8.00e-31 K
+SUMMARY: 79/79 checks passed; 0 failed; mutation=None
+
+===== FRESH INDEPENDENT REPEAT (exit 0) =====
+stdout cmp=0; JSON cmp=0
+SUMMARY: 79/79 checks passed; 0 failed; mutation=None
+
+===== INTENTIONAL DEEP-EQUALITY MUTATION (exit 1; expected nonzero) =====
+HERM-01.round_trip_m_ne_n: PASS; observed=0; expected=0
+HERM-01.exterior_level_changes_metric: PASS; observed=0; expected=0
+GRAM-01.determinant: PASS; observed=0; expected=0
+GRAM-01.large_eigenvalue_order_2: PASS; observed=t**2; expected=t**2
+GRAM-01.small_eigenvalue_order_4: PASS; observed=t**4; expected=t**4
+GRAM-01.off_diagonal_order_3: PASS; observed=t**3; expected=t**3
+ARC-01.n1.d1e-2: PASS; observed=0.000942809041582063365867792482806465385713114583584632048784453; expected=0.000942809041582063365867792482806465385713114583584632048784453; tol=1.0e-20; abs_error=7.59645419660783899797859381564956572337677266689595597302382e-65
+ARC-01.n1.d1e-3: PASS; observed=0.0000298142396999971959521223155830836831392082447948203429902786; expected=0.0000298142396999971959521223155830836831392082447948203429902786; tol=1.0e-20; abs_error=2.37389193643994968686831056739048928855524145840498624156994e-66
+ARC-01.n2.d1e-2: PASS; observed=0.000070710678118654752440084436210484903928483593768847403658834; expected=0.000070710678118654752440084436210484903928483593768847403658834; tol=1.0e-20; abs_error=0.0
+ARC-01.n2.d1e-3: PASS; observed=0.00000070710678118654752440084436210484903928483593768847403658834; expected=0.00000070710678118654752440084436210484903928483593768847403658834; tol=1.0e-20; abs_error=7.41841230137484277146347052309527902673512955751558200490608e-68
+ARC-01.n3.d1e-2: PASS; observed=0.0000056568542494923801952067548968387923142786875015077922927067; expected=0.00000565685424949238019520675489683879231427868750150779229270672; tol=1.0e-20; abs_error=1.83976625074096100732294068972762919863031213026386433721671e-65
+ARC-01.n3.d1e-3: PASS; observed=0.0000000178885438199983175712733893498502098835249468768922057941671; expected=0.0000000178885438199983175712733893498502098835249468768922057941672; tol=1.0e-20; abs_error=5.79563461044909591520583634616818673963681996680904844133287e-68
+ARC-01.n4.d1e-2: PASS; observed=0.000000471404520791031682933896241403232692856557291792316024392227; expected=0.000000471404520791031682933896241403232692856557291792316024392227; tol=1.0e-20; abs_error=0.0
+ARC-01.n4.d1e-3: PASS; observed=0.000000000471404520791031682933896241403232692856557291792316024392192; expected=0.000000000471404520791031682933896241403232692856557291792316024392227; tol=1.0e-20; abs_error=3.44840259321721206954747262597007111008390788025138382259306e-68
+CLOCK-01.d3.relation: PASS; observed=6.497413668604471e-16; expected=0.0; tol=2e-12; abs_error=6.497413668604471e-16
+CLOCK-01.d3.relator: PASS; observed=6.473657049138937e-16; expected=0.0; tol=2e-12; abs_error=6.473657049138937e-16
+CLOCK-01.d3.delta: PASS; observed=3.0; expected=2.9999999999999996; tol=2e-12; abs_error=4.440892098500626e-16
+CLOCK-01.d3.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d4.relation: PASS; observed=2.4492935982947064e-16; expected=0.0; tol=2e-12; abs_error=2.4492935982947064e-16
+CLOCK-01.d4.relator: PASS; observed=2.4492935982947064e-16; expected=0.0; tol=2e-12; abs_error=2.4492935982947064e-16
+CLOCK-01.d4.delta: PASS; observed=1.9999999999999998; expected=1.9999999999999996; tol=2e-12; abs_error=2.220446049250313e-16
+CLOCK-01.d4.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d8.relation: PASS; observed=7.357365584160602e-16; expected=0.0; tol=2e-12; abs_error=7.357365584160602e-16
+CLOCK-01.d8.relator: PASS; observed=7.850462293418876e-16; expected=0.0; tol=2e-12; abs_error=7.850462293418876e-16
+CLOCK-01.d8.delta: PASS; observed=0.5857864376269051; expected=0.585786437626905; tol=2e-12; abs_error=1.1102230246251565e-16
+CLOCK-01.d8.winding: PASS; observed=1.0000000000000002; expected=1.0; tol=2e-12; abs_error=2.220446049250313e-16
+CLOCK-01.d32.relation: PASS; observed=7.801798374838864e-16; expected=0.0; tol=2e-12; abs_error=7.801798374838864e-16
+CLOCK-01.d32.relator: PASS; observed=1.5895974606912446e-15; expected=0.0; tol=2e-12; abs_error=1.5895974606912446e-15
+CLOCK-01.d32.delta: PASS; observed=0.03842943919353907; expected=0.038429439193539104; tol=2e-12; abs_error=3.469446951953614e-17
+CLOCK-01.d32.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d2.branch_cut_exclusion: PASS; observed=[-1.-1.2246468e-16j -1.+1.2246468e-16j]; expected=spectrum contains -1; excluded
+BRANCH-01.transported_scaling: PASS; observed=(3.891820298110627+0j); expected=3.8918202981106265; tol=1e-12; abs_error=4.440892098500626e-16
+BRANCH-01.independent_switch_is_4pi_i: PASS; observed=12.566370614359172j; expected=12.566370614359172j; tol=1e-12; intentional branch-switch negative control; abs_error=0.0
+T13-01.N10.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N10.full_resolvent_trace_norm_partial: PASS; observed=5.024922359499623; expected=5.024922359499621; tol=1e-12; abs_error=1.7763568394002505e-15
+T13-01.N100.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N100.full_resolvent_trace_norm_partial: PASS; observed=45.27414595449585; expected=45.274145954495836; tol=1e-12; abs_error=1.4210854715202004e-14
+T13-01.N1000.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N1000.full_resolvent_trace_norm_partial: PASS; observed=447.7663819044581; expected=447.76638190445794; tol=1e-12; abs_error=1.7053025658242404e-13
+TIME-01.forward_norm_nonincrease: PASS; observed=-7.216449660063518e-15; expected=<= 1e-10
+TIME-01.forward_speed_bound: PASS; observed=0.9999736291330369; expected=<= 1+1e-7
+TIME-01.backward_norm_grows: PASS; observed=1.0010686509069733; expected=> 1.001; intentional backward-time failure
+TIME-01.backward_bound_fails: PASS; observed=1.1453092377130478; expected=> 1.1; intentional backward-time failure
+TIME-01.unitary_saturation: PASS; observed=0.07318410290640089; expected=0.07318410290640116; tol=1e-12; abs_error=2.7755575615628914e-16
+SCREEN-GL-01.quadrature_t0.05: PASS; observed=0.08224670117820151; expected=0.0822467011782000206514602591985590505284628036439990736639995; tol=2e-11; abs_error=0.00000000000000149384126688297075585174733790131205561383600054261031045296
+SCREEN-GL-01.quadrature_t0.1: PASS; observed=0.16444346567994717; expected=0.164443465679946034732424077608365939211518861391059683785226; tol=2e-11; abs_error=0.00000000000000113028217198900391869132551421966362781621477377351319726573
+SCREEN-GL-01.quadrature_t1: PASS; observed=0.7775046341122485; expected=0.777504634112248276417586545425710507192477296229000869179495; tol=2e-11; abs_error=0.000000000000000184135887160232978634081021238927249130820505482121854748494
+SCREEN-GL-01.quadrature_t10: PASS; observed=0.9752777500047233; expected=0.975277750004723193479409604822753689181232156758440473833925; tol=2e-11; abs_error=0.000000000000000082676561629579632782447910604472028276166074978321215551825
+SCREEN-RAR-01.A_X0.0001: PASS; observed=0.009999999999999998; expected=0.01; tol=6e-07; abs_error=1.734723475976807e-18
+SCREEN-RAR-01.RAR_X0.0001: PASS; observed=0.010050083333194444; expected=0.01005; tol=6e-07; abs_error=8.333319444393805e-08
+SCREEN-RAR-01.residual_X0.0001: PASS; observed=-0.0021696628506830003; expected=-0.00217; tol=6e-06; abs_error=3.371493169997304e-07
+SCREEN-RAR-01.A_X0.01: PASS; observed=0.10000003808425528; expected=0.1; tol=6e-07; abs_error=3.8084255277182066e-08
+SCREEN-RAR-01.RAR_X0.01: PASS; observed=0.1050833194477505; expected=0.105083; tol=6e-07; abs_error=3.194477505019666e-07
+SCREEN-RAR-01.residual_X0.01: PASS; observed=-0.02153361774052495; expected=-0.02153; tol=6e-06; abs_error=3.6177405249478156e-06
+SCREEN-RAR-01.A_X0.1: PASS; observed=0.31973840612715176; expected=0.319738; tol=6e-07; abs_error=4.061271517419307e-07
+SCREEN-RAR-01.RAR_X0.1: PASS; observed=0.36885861577919593; expected=0.368859; tol=6e-07; abs_error=3.842208040616413e-07
+SCREEN-RAR-01.residual_X0.1: PASS; observed=-0.0620651264360769; expected=-0.06207; tol=6e-06; abs_error=4.873563923098179e-06
+SCREEN-RAR-01.A_X1: PASS; observed=1.3566250804103674; expected=1.356625; tol=6e-07; abs_error=8.041036747563624e-08
+SCREEN-RAR-01.RAR_X1: PASS; observed=1.5819767068693265; expected=1.581977; tol=6e-07; abs_error=2.9313067351210975e-07
+SCREEN-RAR-01.residual_X1: PASS; observed=-0.06674024286800924; expected=-0.06674; tol=6e-06; abs_error=2.428680092453339e-07
+SCREEN-RAR-01.A_X10: PASS; observed=10.404011056562183; expected=10.40401; tol=6e-06; abs_error=1.0565621835212369e-06
+SCREEN-RAR-01.RAR_X10: PASS; observed=10.442001786945516; expected=10.442; tol=6e-06; abs_error=1.7869455160024472e-06
+SCREEN-RAR-01.residual_X10: PASS; observed=-0.0015829581377625988; expected=-0.00158; tol=6e-06; abs_error=2.9581377625988083e-06
+SCREEN-RAR-01.A_X100: PASS; observed=100.41048497801137; expected=100.4105; tol=6e-05; abs_error=1.5021988630792293e-05
+SCREEN-RAR-01.RAR_X100: PASS; observed=100.00454019910097; expected=100.0045; tol=6e-05; abs_error=4.019910097952106e-05
+SCREEN-RAR-01.residual_X100: PASS; observed=0.0017593473182605953; expected=0.00176; tol=6e-06; abs_error=6.526817394048035e-07
+SCREEN-RAR-01.grid_minimum_residual: PASS; observed=-0.07953860422059714; expected=-0.0795386; tol=2e-08; abs_error=4.220597135673465e-09
+SCREEN-RAR-01.grid_argmin_X: PASS; observed=0.3715352290971728; expected=0.37153523; tol=2e-08; abs_error=9.028272018873906e-10
+SCREEN-RAR-01.grid_ratio: PASS; observed=0.8326479090369218; expected=in [0.8325,0.8335]
+SCREEN-FINITE-01.m10_t0.01: PASS; observed=0.20622628042442362; expected=0.20623; tol=6e-06; abs_error=3.7195755763774763e-06
+SCREEN-FINITE-01.m100_t0.01: PASS; observed=0.987334852044708; expected=0.98734; tol=6e-06; abs_error=5.14795529205081e-06
+SCREEN-FINITE-01.m100_t0.001: PASS; observed=0.20622628042442362; expected=0.20623; tol=6e-06; abs_error=3.7195755763774763e-06
+SCREEN-FINITE-01.equal_mt: PASS; observed=0.20622628042442362; expected=0.20622628042442362; tol=1e-12; abs_error=0.0
+DEEP-01.root_residual_X0.1: PASS; observed=4.163336342344337e-17; expected=< 1e-10
+DEEP-01.MUTATED_exact_equality: FAIL; observed=1.0223264835273143; expected=1.0; tol=1e-12; intentional false exact-deep-law mutation; abs_error=0.022326483527314256
+DEEP-01.root_residual_X0.01: PASS; observed=0.0; expected=< 1e-10
+DEEP-01.asymptotic_approach: PASS; observed=1.0000007616852506; expected=in (1,1.001)
+SCALE-01.offset: PASS; observed=4.934802200544679e-11; expected=within 0.2% of 4.93e-11
+SCALE-01.Debye_temperature: PASS; observed=8.00427586701701e-31; expected=within 0.2% of 8.00e-31 K
+SUMMARY: 78/79 checks passed; 1 failed; mutation=deep-equality
+
+===== RETAINED INITIAL HARNESS-RESOLUTION FAILURE (exit 1) =====
+HERM-01.round_trip_m_ne_n: PASS; observed=0; expected=0
+HERM-01.exterior_level_changes_metric: PASS; observed=0; expected=0
+GRAM-01.determinant: PASS; observed=0; expected=0
+GRAM-01.large_eigenvalue_order_2: PASS; observed=t**2; expected=t**2
+GRAM-01.small_eigenvalue_order_4: PASS; observed=t**4; expected=t**4
+GRAM-01.off_diagonal_order_3: PASS; observed=t**3; expected=t**3
+ARC-01.n1.d1e-2: PASS; observed=0.000942809041582063365867792482806465385713114583584632048784453; expected=0.000942809041582063365867792482806465385713114583584632048784453; tol=1.0e-20; abs_error=7.59645419660783899797859381564956572337677266689595597302382e-65
+ARC-01.n1.d1e-3: PASS; observed=0.0000298142396999971959521223155830836831392082447948203429902786; expected=0.0000298142396999971959521223155830836831392082447948203429902786; tol=1.0e-20; abs_error=2.37389193643994968686831056739048928855524145840498624156994e-66
+ARC-01.n2.d1e-2: PASS; observed=0.000070710678118654752440084436210484903928483593768847403658834; expected=0.000070710678118654752440084436210484903928483593768847403658834; tol=1.0e-20; abs_error=0.0
+ARC-01.n2.d1e-3: PASS; observed=0.00000070710678118654752440084436210484903928483593768847403658834; expected=0.00000070710678118654752440084436210484903928483593768847403658834; tol=1.0e-20; abs_error=7.41841230137484277146347052309527902673512955751558200490608e-68
+ARC-01.n3.d1e-2: PASS; observed=0.0000056568542494923801952067548968387923142786875015077922927067; expected=0.00000565685424949238019520675489683879231427868750150779229270672; tol=1.0e-20; abs_error=1.83976625074096100732294068972762919863031213026386433721671e-65
+ARC-01.n3.d1e-3: PASS; observed=0.0000000178885438199983175712733893498502098835249468768922057941671; expected=0.0000000178885438199983175712733893498502098835249468768922057941672; tol=1.0e-20; abs_error=5.79563461044909591520583634616818673963681996680904844133287e-68
+ARC-01.n4.d1e-2: PASS; observed=0.000000471404520791031682933896241403232692856557291792316024392227; expected=0.000000471404520791031682933896241403232692856557291792316024392227; tol=1.0e-20; abs_error=0.0
+ARC-01.n4.d1e-3: PASS; observed=0.000000000471404520791031682933896241403232692856557291792316024392192; expected=0.000000000471404520791031682933896241403232692856557291792316024392227; tol=1.0e-20; abs_error=3.44840259321721206954747262597007111008390788025138382259306e-68
+CLOCK-01.d3.relation: PASS; observed=6.497413668604471e-16; expected=0.0; tol=2e-12; abs_error=6.497413668604471e-16
+CLOCK-01.d3.relator: PASS; observed=6.473657049138937e-16; expected=0.0; tol=2e-12; abs_error=6.473657049138937e-16
+CLOCK-01.d3.delta: PASS; observed=3.0; expected=2.9999999999999996; tol=2e-12; abs_error=4.440892098500626e-16
+CLOCK-01.d3.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d4.relation: PASS; observed=2.4492935982947064e-16; expected=0.0; tol=2e-12; abs_error=2.4492935982947064e-16
+CLOCK-01.d4.relator: PASS; observed=2.4492935982947064e-16; expected=0.0; tol=2e-12; abs_error=2.4492935982947064e-16
+CLOCK-01.d4.delta: PASS; observed=1.9999999999999998; expected=1.9999999999999996; tol=2e-12; abs_error=2.220446049250313e-16
+CLOCK-01.d4.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d8.relation: PASS; observed=7.357365584160602e-16; expected=0.0; tol=2e-12; abs_error=7.357365584160602e-16
+CLOCK-01.d8.relator: PASS; observed=7.850462293418876e-16; expected=0.0; tol=2e-12; abs_error=7.850462293418876e-16
+CLOCK-01.d8.delta: PASS; observed=0.5857864376269051; expected=0.585786437626905; tol=2e-12; abs_error=1.1102230246251565e-16
+CLOCK-01.d8.winding: PASS; observed=1.0000000000000002; expected=1.0; tol=2e-12; abs_error=2.220446049250313e-16
+CLOCK-01.d32.relation: PASS; observed=7.801798374838864e-16; expected=0.0; tol=2e-12; abs_error=7.801798374838864e-16
+CLOCK-01.d32.relator: PASS; observed=1.5895974606912446e-15; expected=0.0; tol=2e-12; abs_error=1.5895974606912446e-15
+CLOCK-01.d32.delta: PASS; observed=0.03842943919353907; expected=0.038429439193539104; tol=2e-12; abs_error=3.469446951953614e-17
+CLOCK-01.d32.winding: PASS; observed=1.0; expected=1.0; tol=2e-12; abs_error=0.0
+CLOCK-01.d2.branch_cut_exclusion: PASS; observed=[-1.-1.2246468e-16j -1.+1.2246468e-16j]; expected=spectrum contains -1; excluded
+BRANCH-01.transported_scaling: PASS; observed=(3.891820298110627+0j); expected=3.8918202981106265; tol=1e-12; abs_error=4.440892098500626e-16
+BRANCH-01.independent_switch_is_4pi_i: PASS; observed=12.566370614359172j; expected=12.566370614359172j; tol=1e-12; intentional branch-switch negative control; abs_error=0.0
+T13-01.N10.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N10.full_resolvent_trace_norm_partial: PASS; observed=5.024922359499621; expected=5.024922359499621; tol=1e-12; abs_error=0.0
+T13-01.N100.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N100.full_resolvent_trace_norm_partial: PASS; observed=45.274145954495836; expected=45.274145954495836; tol=1e-12; abs_error=0.0
+T13-01.N1000.selected_trace: PASS; observed=-1j; expected=(-0-1j); tol=1e-12; abs_error=0.0
+T13-01.N1000.full_resolvent_trace_norm_partial: PASS; observed=447.76638190445794; expected=447.76638190445794; tol=1e-12; abs_error=0.0
+TIME-01.forward_norm_nonincrease: PASS; observed=-7.216449660063518e-15; expected=<= 1e-10
+TIME-01.forward_speed_bound: PASS; observed=0.9999736291330369; expected=<= 1+1e-7
+TIME-01.backward_norm_grows: PASS; observed=1.0010686509069733; expected=> 1.001; intentional backward-time failure
+TIME-01.backward_bound_fails: PASS; observed=1.1453092377130478; expected=> 1.1; intentional backward-time failure
+TIME-01.unitary_saturation: PASS; observed=0.07318410290640089; expected=0.07318410290640116; tol=1e-12; abs_error=2.7755575615628914e-16
+SCREEN-GL-01.quadrature_t0.05: PASS; observed=0.08224670117820151; expected=0.0822467011782000206514602591985590505284628036439990736639995; tol=2e-11; abs_error=0.00000000000000149384126688297075585174733790131205561383600054261031045296
+SCREEN-GL-01.quadrature_t0.1: PASS; observed=0.16444346567994717; expected=0.164443465679946034732424077608365939211518861391059683785226; tol=2e-11; abs_error=0.00000000000000113028217198900391869132551421966362781621477377351319726573
+SCREEN-GL-01.quadrature_t1: PASS; observed=0.7775046341122485; expected=0.777504634112248276417586545425710507192477296229000869179495; tol=2e-11; abs_error=0.000000000000000184135887160232978634081021238927249130820505482121854748494
+SCREEN-GL-01.quadrature_t10: PASS; observed=0.9752777500047233; expected=0.975277750004723193479409604822753689181232156758440473833925; tol=2e-11; abs_error=0.000000000000000082676561629579632782447910604472028276166074978321215551825
+SCREEN-RAR-01.A_X0.0001: PASS; observed=0.009999999999999998; expected=0.01; tol=6e-07; abs_error=1.734723475976807e-18
+SCREEN-RAR-01.RAR_X0.0001: PASS; observed=0.010050083333194444; expected=0.01005; tol=6e-07; abs_error=8.333319444393805e-08
+SCREEN-RAR-01.residual_X0.0001: PASS; observed=-0.0021696628506830003; expected=-0.00217; tol=6e-06; abs_error=3.371493169997304e-07
+SCREEN-RAR-01.A_X0.01: PASS; observed=0.10000003808425528; expected=0.1; tol=6e-07; abs_error=3.8084255277182066e-08
+SCREEN-RAR-01.RAR_X0.01: PASS; observed=0.1050833194477505; expected=0.105083; tol=6e-07; abs_error=3.194477505019666e-07
+SCREEN-RAR-01.residual_X0.01: PASS; observed=-0.02153361774052495; expected=-0.02153; tol=6e-06; abs_error=3.6177405249478156e-06
+SCREEN-RAR-01.A_X0.1: PASS; observed=0.31973840612715176; expected=0.319738; tol=6e-07; abs_error=4.061271517419307e-07
+SCREEN-RAR-01.RAR_X0.1: PASS; observed=0.36885861577919593; expected=0.368859; tol=6e-07; abs_error=3.842208040616413e-07
+SCREEN-RAR-01.residual_X0.1: PASS; observed=-0.0620651264360769; expected=-0.06207; tol=6e-06; abs_error=4.873563923098179e-06
+SCREEN-RAR-01.A_X1: PASS; observed=1.3566250804103674; expected=1.356625; tol=6e-07; abs_error=8.041036747563624e-08
+SCREEN-RAR-01.RAR_X1: PASS; observed=1.5819767068693265; expected=1.581977; tol=6e-07; abs_error=2.9313067351210975e-07
+SCREEN-RAR-01.residual_X1: PASS; observed=-0.06674024286800924; expected=-0.06674; tol=6e-06; abs_error=2.428680092453339e-07
+SCREEN-RAR-01.A_X10: PASS; observed=10.404011056562183; expected=10.40401; tol=6e-06; abs_error=1.0565621835212369e-06
+SCREEN-RAR-01.RAR_X10: PASS; observed=10.442001786945516; expected=10.442; tol=6e-06; abs_error=1.7869455160024472e-06
+SCREEN-RAR-01.residual_X10: PASS; observed=-0.0015829581377625988; expected=-0.00158; tol=6e-06; abs_error=2.9581377625988083e-06
+SCREEN-RAR-01.A_X100: PASS; observed=100.41048497801137; expected=100.4105; tol=6e-05; abs_error=1.5021988630792293e-05
+SCREEN-RAR-01.RAR_X100: PASS; observed=100.00454019910097; expected=100.0045; tol=6e-05; abs_error=4.019910097952106e-05
+SCREEN-RAR-01.residual_X100: PASS; observed=0.0017593473182605953; expected=0.00176; tol=6e-06; abs_error=6.526817394048035e-07
+SCREEN-RAR-01.grid_minimum_residual: PASS; observed=-0.07953860422059714; expected=-0.0795386; tol=2e-08; abs_error=4.220597135673465e-09
+SCREEN-RAR-01.grid_argmin_X: PASS; observed=0.3715352290971728; expected=0.37153523; tol=2e-08; abs_error=9.028272018873906e-10
+SCREEN-RAR-01.grid_ratio: PASS; observed=0.8326479090369218; expected=in [0.8325,0.8335]
+SCREEN-FINITE-01.m10_t0.01: PASS; observed=0.20622628042442362; expected=0.20623; tol=6e-06; abs_error=3.7195755763774763e-06
+SCREEN-FINITE-01.m100_t0.01: PASS; observed=0.987334852044708; expected=0.98734; tol=6e-06; abs_error=5.14795529205081e-06
+SCREEN-FINITE-01.m100_t0.001: PASS; observed=0.20622628042442362; expected=0.20623; tol=6e-06; abs_error=3.7195755763774763e-06
+SCREEN-FINITE-01.equal_mt: PASS; observed=0.20622628042442362; expected=0.20622628042442362; tol=1e-12; abs_error=0.0
+DEEP-01.root_residual_X0.1: PASS; observed=4.163336342344337e-17; expected=< 1e-10
+DEEP-01.full_response_not_exact: PASS; observed=1.0223264835273143; expected=> 1.01
+DEEP-01.root_residual_X1e-06: PASS; observed=0.0; expected=< 1e-10
+DEEP-01.asymptotic_approach: FAIL; observed=1.0; expected=in (1,1.001)
+SCALE-01.offset: PASS; observed=4.934802200544679e-11; expected=within 0.2% of 4.93e-11
+SCALE-01.Debye_temperature: PASS; observed=8.00427586701701e-31; expected=within 0.2% of 8.00e-31 K
+SUMMARY: 78/79 checks passed; 1 failed; mutation=None
+
+===== SCANNER/BUILD CONTROLS (exit 0) =====
+clean simplified+expanded builds and four output/manifest comparisons: see statuses
+generator citation negatives rejected: 6/6
+D8 citation negatives rejected: 6/6
+central input ledger unchanged: 0
+unexpected outcomes: 0
+clean simplified+expanded builds and four output/manifest comparisons: see statuses
+generator citation negatives rejected: 6/6
+D8 citation negatives rejected: 6/6
+central input ledger unchanged: 0
+unexpected outcomes: 0
+wrote results/zero-citation/single-paper.md: 4368 lines, 205414 bytes
+sha256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+wrote results/zero-citation/single-paper-expanded.md: 4855 lines, 237359 bytes
+sha256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: citation/editorial scan, display delimiters, source markers and internal spectral cross-reference
+clean-simplified.cmp.status=0
+clean-expanded.cmp.status=0
+clean-simplified-manifest.cmp.status=0
+clean-expanded-manifest.cmp.status=0
+generator-bibitem.status=1
+generator-cite.status=1
+generator-citeauthor.status=1
+generator-citep.status=1
+generator-citet.status=1
+generator-parencite.status=1
+d8-bibitem.status=1
+d8-cite.status=1
+d8-citeauthor.status=1
+d8-citep.status=1
+d8-citet.status=1
+d8-parencite.status=1
+central-unchanged.status=0
+
+===== FINAL-AUDIT STORED-OUTPUT COMPARISONS =====
+A.status=0
+B.status=0
+C.status=0
+D.status=0
+E.status=0
+F-simplified.status=1
+H-simplified.status=0
+D8.status=0
+
+===== CENTRAL INPUT LEDGER FINAL COMPARISON =====
+exit=0 (0 means unchanged)

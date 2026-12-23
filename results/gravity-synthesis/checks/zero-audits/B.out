@@ -1,0 +1,6 @@
+PASS: R.16, R.17, R.20/R.21 moving-wall and proxy formulas
+R.21 sample = 25000/7980973
+PASS: R.32-R.33 oblique response, characteristic polynomial, root derivative
+R.35 selected mixed log response = -1/50 + sqrt(5)/50
+R.19 at b=5, theta=0: actual quotient = -I/5 ; printed series = -I/5 (manuscript correct)
+ALL ASSERTIONS PASSED

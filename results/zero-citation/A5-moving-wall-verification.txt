@@ -1,0 +1,4 @@
+PASS: P^2=P and Tr(P)=1
+PASS: Tr(P_z^2)=Tr(P_w^2)=0 and Tr(P_zP_w)=(1+zw)^(-2)
+PASS: gxx=(1-y^3)^(-2), gxy=0, gyy=-2y(1-y^3)^(-2)
+PASS: P_y(0,0)=i E_21 != 0

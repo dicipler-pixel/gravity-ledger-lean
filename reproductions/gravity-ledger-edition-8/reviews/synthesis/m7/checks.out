@@ -1,0 +1,58 @@
+FROZEN single-paper-expanded.md SHA-256 a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+FROZEN single-paper-expanded.pdf SHA-256 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+FROZEN single-paper.md SHA-256 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+FROZEN single-paper.pdf SHA-256 fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+FROZEN build_single_paper.py SHA-256 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS frozen identities: 5 zero-citation source/PDF/generator hashes match the task
+PASS Part VI: expanded and simplified section bytes identical; SHA-256 aad685ccbcb6a90311e2cd1eff2b3344ab93642988c5e0a611733ae7d1012999
+PASS Part VII: expanded and simplified section bytes identical; SHA-256 e242805013cc259979e6acd05e88966d204bcf31791884e83ac0197af0b4ae14
+PASS sector traces: 20 random Gauss-form Lorentzian algebraic curvature tensors; Tr A1=R, Tr A1^2=Ric^2, Tr A2=R, Tr A2^2=Riem^2
+PASS constant-scalar counterexample: spectrum (6;1,1,2,2;2,0,0,0,0,4), coefficients 18 and 33 versus 18 and 51/2
+PASS exact coefficients: 3, 17/24, 157/432; Q(cc)=17R^2/12; h(u)=1-u/2+u^2/12+O(u^4)
+PASS beta calibration, including ell_P^2=G specialization
+PASS thermal constants: C0=pi^2/6 and C1=2*zeta(3) to 40 digits
+PASS response: 30 independent x/u quadrature identities, 0<f_p<1, and sampled strict monotonicity
+HIGH n=100: s-n=0.249722914444741459321848, s/n=1.00249722914444741459322
+HIGH n=10000: s-n=0.249997222291664436808832, s/n=1.00002499972222916644368
+HIGH n=1000000: s-n=0.249999972222229166664437, s/n=1.00000024999997222222917
+PASS high branch: additive offset numerically approaches 1/4 in a_D units
+DEEP p=0 ratios s/(n/K_p)^(1/(p+2)) at n=1e-2,1e-4,1e-6: 1.0000113116392, 1.0, 1.0
+DEEP p=1 ratios s/(n/K_p)^(1/(p+2)) at n=1e-2,1e-4,1e-6: 1.0045002900289, 1.0, 1.0
+DEEP p=2 ratios s/(n/K_p)^(1/(p+2)) at n=1e-2,1e-4,1e-6: 1.0283981769514, 1.0000003103623, 1.0
+PASS deep branch: sampled roots converge to the stated general asymptote
+MIDPOINT t=0.01, m=10: f_m/f_0=0.20622628042442 (E8 rounded target 0.20623)
+MIDPOINT t=0.01, m=100: f_m/f_0=0.98733485204471 (E8 rounded target 0.98734)
+MIDPOINT t=0.001, m=100: f_m/f_0=0.20622628042442 (E8 rounded target 0.20623)
+PASS midpoint quadrature and scaling; all three independently computed E8 comparison ratios agree at printed precision
+FINITE m=1, t=0.03,0.01,0.003: f_m/asymptotic=1.0000000577775,1.0,1.0
+FINITE m=2, t=0.03,0.01,0.003: f_m/asymptotic=1.0002406006003,1.0000000000139,1.0
+FINITE m=5, t=0.03,0.01,0.003: f_m/asymptotic=1.0408198937705,1.0000454081745,1.0
+FINITE m=10, t=0.03,0.01,0.003: f_m/asymptotic=1.3473022392745,1.0069198650437,1.0000000577775
+PASS fixed-m asymptotic f_m~exp(-1/(2mt))/(2m^2t): three increasingly small t values at four m values
+FINITE ROOT m=1, x=1e-10: y/(1/(2mL))=0.99999999999104
+FINITE ROOT m=2, x=1e-10: y/(1/(2mL))=0.99999999996181
+FINITE ROOT m=5, x=1e-10: y/(1/(2mL))=0.99999999973841
+PASS finite-root logarithmic law at three m values
+DEFECT REPRODUCED G0.5: ell(z)=Log(z)+2*pi*i is admissible under the literal definition, but Z_C(I_11)=22*pi*i, not 0
+DEFECT REPRODUCED G0.15: one-sector shifted-branch -Z_C-beta*R=(1.80000007200000324e-15 - 6.28318530717958648j); its nonzero constant is -2*pi*i, not O(beta^2)
+MINIMAL REPAIR VERIFIED ALGEBRAICALLY: require ell(1)=0 for every branch used in G0.15 and G0.5; then the residue proof and existing expansions apply unchanged
+DONE: all positive assertions passed; the explicitly marked branch-normalization defect was reproduced, not suppressed
+
+Patch dry-run:
+checking file results/zero-citation/D6-einstein-leading-paper_part.md
+PASS public-source record: Pereira two-form trace equations and compatible log(1)=0 convention are present; Bianconi direct-sum equation is recorded
+Python 3.12.14
+numpy 2.5.3
+sympy 1.14.0
+mpmath 1.3.0
+pdftotext version 26.01.0
+Copyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org
+51ccfa7c6529ef2fd8c33a408ec7dab5ba807c3b6eb25ca0fd9552123512d6aa  verify_part_g.py
+f08e1fef3693b1d0ccd48ae954db3d4d41e148cab9406b41c8a9082b32bfd689  map_part_g.py
+8c5eac1799de0509559ab96dfc2c388436d8476e660816c09bbfbb45b4cf4d03  candidate-D6-log-branch.patch
+2bc200b004f98afc45c51399b80bc21fd60c104d5aa5169555ea6fe6cc4bcf69  D6-einstein-leading-paper_part.patched.md
+Final deliverable validation: PASS (all nine required files present; report/patch anchors present)
+5a5f62918470b76724ef9a25820368caadd9c76805e6a8f31d53d2ddbd5e5203  REPORT.md
+958a30798b217919d5ea7e9b5939f6155e0e91b23c3ebe6365ac424adafdc2ea  failed-checks.out
+5934c603acb005d5367670101a331505c439540c778fa5c00b05ea56e5689d73  external-source-notes.out
+22f42ab7628bc84805f1bea0aecb4f6eca84a6238a986e0e35175c99179b7382  pages.out

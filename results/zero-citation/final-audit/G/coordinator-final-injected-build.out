@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.scratch/negative-control/repo/results/zero-citation/build_single_paper.py", line 371, in <module>
+    assert not re.search(pattern, manuscript, re.I), pattern
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: \\[A-Za-z]*cite[A-Za-z]*\b

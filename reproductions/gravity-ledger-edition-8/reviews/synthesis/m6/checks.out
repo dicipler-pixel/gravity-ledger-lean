@@ -1,0 +1,214 @@
+DIRECTION P CHECK HARNESS
+PROJECT_ROOT=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo
+Scope: identity/schema/consistency only; not mathematical, Lean, numerical, build, or visual certification.
+
+== Artifact/manifest/PDF-text validator ==
+$ python3 validate_artifacts.py
+PASS review id :: 'smxz9bl8j'
+PASS expanded_md sha256 :: a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS expanded_md bytes :: actual=237359 expected=237359
+PASS expanded_md LF lines :: actual=4855 expected=4855
+PASS expanded_pdf sha256 :: 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS expanded_pdf bytes :: actual=459565 expected=459565
+PASS expanded_pdf PDF pages :: actual=103 expected=103; pdfinfo_rc=0
+PASS expanded_pdf_text sha256 :: d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7
+PASS expanded_pdf_text bytes :: actual=337439 expected=337439
+PASS expanded_pdf_text LF lines :: actual=5451 expected=5451
+PASS expanded_manifest sha256 :: 9fad7454fd48f0209792cadc4d22c4259d4aefd8cd020300450e32d65c6ba7bb
+PASS expanded_manifest bytes :: actual=1165 expected=1165
+PASS expanded_manifest LF lines :: actual=17 expected=17
+PASS simplified_md sha256 :: 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS simplified_md bytes :: actual=205414 expected=205414
+PASS simplified_md LF lines :: actual=4368 expected=4368
+PASS simplified_pdf sha256 :: fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS simplified_pdf bytes :: actual=407583 expected=407583
+PASS simplified_pdf PDF pages :: actual=91 expected=91; pdfinfo_rc=0
+PASS simplified_pdf_text sha256 :: 995cf9151d825982a2eab9d3618d48d4df0dd4b02406907a09fa28163d757068
+PASS simplified_pdf_text bytes :: actual=294361 expected=294361
+PASS simplified_pdf_text LF lines :: actual=4831 expected=4831
+PASS simplified_manifest sha256 :: 24e3776554416d1250c5dc0a07d71efc4dd7ef9f143870f3f801ae703896e378
+PASS simplified_manifest bytes :: actual=1156 expected=1156
+PASS simplified_manifest LF lines :: actual=17 expected=17
+PASS zero_generator sha256 :: 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS zero_generator bytes :: actual=20757 expected=20757
+PASS zero_generator LF lines :: actual=399 expected=399
+PASS e8_md sha256 :: b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS e8_md bytes :: actual=167340 expected=167340
+PASS e8_md LF lines :: actual=1316 expected=1316
+PASS e8_generator sha256 :: 1257f9d83b362373c2f37bf90d3741a4b9c2cc5909f0fca69c7c7688aaf6eaf2
+PASS e8_generator bytes :: actual=80752 expected=80752
+PASS e8_generator LF lines :: actual=542 expected=542
+PASS e8_pdf sha256 :: 7b469062da560fd0312ed2ea047459a1f883faaca0bcbb9fb4c8aebb78133e30
+PASS e8_pdf bytes :: actual=779347 expected=779347
+PASS e8_pdf PDF pages :: actual=43 expected=43; pdfinfo_rc=0
+PASS e8_html sha256 :: 8c4f38e7b0365fa1778fadc918e0ccc650141f1a10742076bb107cdc5b301e39
+PASS e8_html bytes :: actual=636940 expected=636940
+PASS e8_html LF lines :: actual=5236 expected=5236
+PASS e8_pdf_text sha256 :: 0bd7e779937c772772652cf68aae89834b95f463af5a5738bdfb308c7c0890bf
+PASS e8_pdf_text bytes :: actual=181064 expected=181064
+PASS e8_pdf_text LF lines :: actual=2459 expected=2459
+PASS e8_source_zip sha256 :: a2bd8e22a696e04874db4fc5c3f04c00328307d6bc983d4d431e3c14b2a8a3b9
+PASS e8_source_zip bytes :: actual=300660 expected=300660
+PASS e8_review sha256 :: dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f
+PASS e8_review bytes :: actual=62008 expected=62008
+PASS e8_review LF lines :: actual=413 expected=413
+PASS zero_final_status sha256 :: 9549662922ac95e4585f43d9c49470f72f61b65832704736871053f2720e0202
+PASS zero_final_status bytes :: actual=2995 expected=2995
+PASS zero_final_status LF lines :: actual=40 expected=40
+PASS zero_integration_notes sha256 :: 347714ee63d032629acefc2ee3062dac17214d274d86a7513107f94045c02705
+PASS zero_integration_notes bytes :: actual=6159 expected=6159
+PASS zero_integration_notes LF lines :: actual=93 expected=93
+PASS e8_review_readme sha256 :: d63559af7c2ec838358814b49eb97906c88f1c438b4d1e66757a8bb7a44ee159
+PASS e8_review_readme bytes :: actual=2374 expected=2374
+PASS e8_review_readme LF lines :: actual=24 expected=24
+PASS e8_handover sha256 :: e61f3b1cb968d2a23137b552b39198fbf0fb07ec563084c669b546060d14293b
+PASS e8_handover bytes :: actual=7872 expected=7872
+PASS e8_handover LF lines :: actual=91 expected=91
+PASS d6_source sha256 :: a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c
+PASS d6_source bytes :: actual=19679 expected=19679
+PASS d6_source LF lines :: actual=546 expected=546
+PASS d1_source sha256 :: 2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521
+PASS d1_source bytes :: actual=44779 expected=44779
+PASS d1_source LF lines :: actual=638 expected=638
+PASS d8_source sha256 :: a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509
+PASS d8_source bytes :: actual=28808 expected=28808
+PASS d8_source LF lines :: actual=519 expected=519
+PASS integration_supplements sha256 :: 3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41
+PASS integration_supplements bytes :: actual=7151 expected=7151
+PASS integration_supplements LF lines :: actual=123 expected=123
+PASS final_audit_g_referee sha256 :: 5127205bc3bfe4d5b8f8b003188ff255a5577f9041c9be8b072d16410ef526a9
+PASS final_audit_g_referee bytes :: actual=6615 expected=6615
+PASS final_audit_g_referee LF lines :: actual=114 expected=114
+PASS d4_source sha256 :: d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec
+PASS d4_source bytes :: actual=24731 expected=24731
+PASS d4_source LF lines :: actual=492 expected=492
+PASS expanded_manifest output path :: results/zero-citation/single-paper-expanded.md
+PASS expanded_manifest output hash
+PASS expanded_manifest output bytes
+PASS expanded_manifest output lines
+PASS expanded_manifest source D1-paper-skeleton-paper_part.md :: 2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521
+PASS expanded_manifest source D2-operators-tangent-paper_part.md :: 2c0074526091a5495ccb7d3d324711bc04843ad25135039abf8cfb104d30adef
+PASS expanded_manifest source D3-reciprocity-wall-source-paper_part.md :: e197bd37d5b2ad7b5d8e8ffca274a5a807341a636142d981fa29364c32eae282
+PASS expanded_manifest source D4-stress-baselines-paper_part.md :: d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec
+PASS expanded_manifest source D5-offset-entropy-paper_part.md :: 2fbac9de527fef04f4f32a40423272c56bee506439b791cce99cc8686ee66114
+PASS expanded_manifest source D6-einstein-leading-paper_part.md :: a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c
+PASS expanded_manifest source D7-screen-model-paper_part.md :: 0d4155bfa58929b75bd23c23065aa291d37023da5957cebba8e0b63e3004dc64
+PASS expanded_manifest source D8-neutrino-cut-paper_part.md :: a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509
+PASS expanded_manifest integration supplement :: 3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41
+PASS simplified_manifest output path :: results/zero-citation/single-paper.md
+PASS simplified_manifest output hash
+PASS simplified_manifest output bytes
+PASS simplified_manifest output lines
+PASS simplified_manifest source D1-paper-skeleton-paper_part.md :: 2dac99704b34620d67aa66a75e179b83a7499228233d3e5f983cce81e037c521
+PASS simplified_manifest source D2-operators-tangent-paper_part.md :: 2c0074526091a5495ccb7d3d324711bc04843ad25135039abf8cfb104d30adef
+PASS simplified_manifest source D3-reciprocity-wall-source-paper_part.md :: e197bd37d5b2ad7b5d8e8ffca274a5a807341a636142d981fa29364c32eae282
+PASS simplified_manifest source D4-stress-baselines-paper_part.md :: d51ac9bade101a2ef2941b0e82b233423a99e42f38e6cdb54e77a18c937d2cec
+PASS simplified_manifest source D5-offset-entropy-paper_part.md :: 2fbac9de527fef04f4f32a40423272c56bee506439b791cce99cc8686ee66114
+PASS simplified_manifest source D6-einstein-leading-paper_part.md :: a8babaee6943d71222bffa0b1bd7359c2fdf096bc84311d533660b5e48138e4c
+PASS simplified_manifest source D7-screen-model-paper_part.md :: 0d4155bfa58929b75bd23c23065aa291d37023da5957cebba8e0b63e3004dc64
+PASS simplified_manifest source D8-neutrino-cut-paper_part.md :: a9154e66d654208bf3fc18df9957e72a1590d97cfa506756f9dc51b4ea6ae509
+PASS simplified_manifest integration supplement :: 3b8ae4a593f2709f4257a91afb82a4216073fd4c185d0a16e08ffb7d9bbfca41
+PASS expanded/simplified source hashes coincide
+PASS expanded_pdf pdftotext exit :: rc=0; stderr=
+PASS expanded_pdf fresh layout text identity :: bytes=337439
+PASS simplified_pdf pdftotext exit :: rc=0; stderr=
+PASS simplified_pdf fresh layout text identity :: bytes=294361
+PASS e8_pdf pdftotext exit :: rc=0; stderr=
+PASS e8_pdf fresh layout text identity :: bytes=181064
+INFO central synthesis currently absent :: results/gravity-synthesis/REPORT.md
+ARTIFACT_SUMMARY checks=111 passed=111 failed=0
+ARTIFACT_STATUS PASS (identity/manifest/text checks only; not a build, mathematical or visual certificate)
+exit=0
+
+== Original unified-review consistency (known P-001 defect expected) ==
+$ python3 check_review_consistency.py
+PASS statement-table proved rows :: ['R4', 'R8', 'R9', 'R21', 'R37']
+PASS top summary names five statement-level results
+PASS 33/38 unformalized boundary retained
+PASS R13 final status remains partial
+PASS local 4.35.0 versus pin 4.33.0 distinction retained
+FAIL line 115 current Lean narrative :: old_count=1 replacement_count=0; old='The three credited statement-level results are R8, R9 and R21.'
+FAIL line 162 external-axiom narrative :: old_count=1 replacement_count=0; old='No external Lean axiom is declared** for the three credited results,'
+FAIL line 208 external-dependency narrative :: old_count=1 replacement_count=0; old='the three formal results use no E axiom,'
+REVIEW_CONSISTENCY_SUMMARY file=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/reproductions/gravity-ledger-edition-8/REPORT.md checks=8 passed=5 failed=3
+REVIEW_CONSISTENCY_STATUS FAIL (editorial narrative inconsistency; not a change to 5/38 coverage)
+exit=1
+EXPECTED_OPEN_DEFECT P-001 retained; not relabelled a pass.
+
+== Isolated candidate-patch application ==
+$ patch -p1 -d .scratch/run < candidate-e8-review-consistency.patch
+patching file reproductions/gravity-ledger-edition-8/REPORT.md
+exit=0
+$ python3 check_review_consistency.py .scratch/run/reproductions/gravity-ledger-edition-8/REPORT.md
+PASS statement-table proved rows :: ['R4', 'R8', 'R9', 'R21', 'R37']
+PASS top summary names five statement-level results
+PASS 33/38 unformalized boundary retained
+PASS R13 final status remains partial
+PASS local 4.35.0 versus pin 4.33.0 distinction retained
+PASS line 115 current Lean narrative :: old_count=0 replacement_count=1; old='The three credited statement-level results are R8, R9 and R21.'
+PASS line 162 external-axiom narrative :: old_count=0 replacement_count=1; old='No external Lean axiom is declared** for the three credited results,'
+PASS line 208 external-dependency narrative :: old_count=0 replacement_count=1; old='the three formal results use no E axiom,'
+REVIEW_CONSISTENCY_SUMMARY file=.scratch/run/reproductions/gravity-ledger-edition-8/REPORT.md checks=8 passed=8 failed=0
+REVIEW_CONSISTENCY_STATUS PASS (targeted narrative checks only)
+exit=0
+
+== Normalized findings validator ==
+$ python3 validate_findings.py
+INFO jsonschema=4.26.0
+INFO P self-log hash deferred to checks.sha256 after run (self-reference)
+INFO directions=A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P
+INFO severity_counts={"editorial": 4, "info": 2, "limitation": 6, "major": 8, "minor": 13}
+INFO status_counts={"confirmed": 6, "resolved-by-candidate": 27}
+FINDINGS_SUMMARY reports=16 findings=33 errors=0 complete_gate=off accepted_gate=off
+FINDINGS_STATUS PASS (schema/cross-reference consistency only; claims are not independently proved by this script)
+exit=0
+
+== A-P completeness gate (open until every direction is normalized) ==
+$ python3 validate_findings.py --complete
+INFO jsonschema=4.26.0
+INFO P self-log hash deferred to checks.sha256 after run (self-reference)
+INFO directions=A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P
+INFO severity_counts={"editorial": 4, "info": 2, "limitation": 6, "major": 8, "minor": 13}
+INFO status_counts={"confirmed": 6, "resolved-by-candidate": 27}
+FINDINGS_SUMMARY reports=16 findings=33 errors=0 complete_gate=on accepted_gate=off
+FINDINGS_STATUS PASS (schema/cross-reference consistency only; claims are not independently proved by this script)
+exit=0
+
+== Judge-acceptance gate (pending/rejected directions remain open) ==
+$ python3 validate_findings.py --accepted
+INFO jsonschema=4.26.0
+INFO P self-log hash deferred to checks.sha256 after run (self-reference)
+FAIL direction P is not judge-accepted: pending
+INFO directions=A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P
+INFO severity_counts={"editorial": 4, "info": 2, "limitation": 6, "major": 8, "minor": 13}
+INFO status_counts={"confirmed": 6, "resolved-by-candidate": 27}
+FINDINGS_SUMMARY reports=16 findings=33 errors=1 complete_gate=on accepted_gate=on
+exit=1
+ACCEPTANCE_OPEN: pending/rejected directions are retained, not relabelled accepted.
+
+== Negative control: wrong artifact hash must fail ==
+$ python3 validate_artifacts.py --identities .scratch/negative-artifact.json
+PASS review id :: 'smxz9bl8j'
+FAIL expanded_md sha256 :: a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS expanded_md bytes :: actual=237359 expected=237359
+PASS expanded_md LF lines :: actual=4855 expected=4855
+INFO central synthesis currently absent :: results/gravity-synthesis/REPORT.md
+ARTIFACT_SUMMARY checks=4 passed=3 failed=1
+FAILED_CHECKS expanded_md sha256
+exit=1
+NEGATIVE_CONTROL PASS: wrong artifact hash was rejected.
+
+== Negative control: stale finding-target hash must fail ==
+$ python3 validate_findings.py --data .scratch/negative-findings.json
+INFO jsonschema=4.26.0
+INFO P self-log hash deferred to checks.sha256 after run (self-reference)
+FAIL P-001 stale/wrong hash for e8_review: 0000000000000000000000000000000000000000000000000000000000000000 != dab8fcc8977bbe77ce849eb8a0ba72354e5028fdd2441b734d2bc72c5f62f71f
+INFO directions=A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P
+INFO severity_counts={"editorial": 4, "info": 2, "limitation": 6, "major": 8, "minor": 13}
+INFO status_counts={"confirmed": 6, "resolved-by-candidate": 27}
+FINDINGS_SUMMARY reports=16 findings=33 errors=1 complete_gate=off accepted_gate=off
+exit=1
+NEGATIVE_CONTROL PASS: stale finding-target hash was rejected.
+
+HARNESS_SUMMARY unexpected_failures=0 open_defects=1 incomplete_gates=1
+OVERALL_STATUS OPEN_ITEMS (validator harness and negative controls otherwise behaved as intended)

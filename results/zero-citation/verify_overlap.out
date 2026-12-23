@@ -1,0 +1,8 @@
+negative: idempotent=yes; D=[[0, 1], [-1, 0]]; D^2=[[-1, 0], [0, -1]]; q=-1; overlap=t**2 + 1
+null_cubic: idempotent=yes; D=[[0, 1], [0, 0]]; D^2=[[0, 0], [0, 0]]; q=0; overlap=t**3 + 1
+null_quartic: idempotent=yes; D=[[0, 1], [0, 0]]; D^2=[[0, 0], [0, 0]]; q=0; overlap=t**4 + 1
+null_equality: idempotent=yes; D=[[0, 1], [0, 0]]; D^2=[[0, 0], [0, 0]]; q=0; overlap=1
+positive_local_not_global: idempotent=yes; D=[[0, 1], [1, 0]]; D^2=[[1, 0], [0, 1]]; q=1; overlap=t**4 - t**2 + 1
+finite exact matrix at t=sqrt(2): [[3, sqrt(2)], [-3*sqrt(2), -2]] ; idempotent=yes; base overlap=3; cap excess=2
+positive-family excess = t^2*(t^2-1): cap exactly for |t|<=1, fails exactly for |t|>1
+ALL EXACT CHECKS PASSED

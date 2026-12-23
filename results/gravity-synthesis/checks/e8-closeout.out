@@ -1,0 +1,234 @@
+CLOSEOUT AUDIT phase=post root=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo work=/workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.scratch/final-e8/closeout
+PASS: no pending post-repair decisions — []
+PASS: 38 global declarations remain ordered — 38
+PASS: numbered sections remain 1–24 — [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+PASS: Appendix D remains eleven curated items
+PASS: frozen source unchanged: source/e8.md
+PASS: frozen source unchanged: source/Gravity_Paper_Edition_8.pdf
+PASS: bibliography is continuous — [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+PASS: no out-of-range numeric callouts
+PASS: restored reference [29] and genuine body callout intact — A microlocal pathway to spectral asymmetry
+PASS: restored reference [30] and genuine body callout intact — Refined analytic torsion
+PASS: restored reference [31] and genuine body callout intact — Topological calculation of the phase of the determinant
+INFO: references without genuine body callouts: []
+PASS: M12-01: expected REPAIRED, observed REPAIRED — forward-time quantifier and solution interval
+PASS: M12-01: evidence path exists — .ultramath/smxz023i9/m1/REPORT.md
+PASS: M12-01: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out
+PASS: M1: expected REPAIRED, observed REPAIRED — explicit off-diagonal index premise
+PASS: M1: evidence path exists — .ultramath/smxz023i9/m1/REPORT.md
+PASS: M1: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out
+PASS: L-01: expected REPAIRED, observed REPAIRED — header-only provenance plus fresh source identity/compile audit required separately
+PASS: L-01: evidence path exists — .ultramath/smxz023i9/m4/REPORT.md
+PASS: L-01: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m4/observed.json
+PASS: I-M9-01: expected REPAIRED, observed REPAIRED — ratio limit/asymptotic equivalence, not exact equality
+PASS: I-M9-01: evidence path exists — .ultramath/smxz023i9/m11/REPORT.md
+PASS: I-M9-01: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m11/check_results.json
+PASS: I-M9-02: expected REPAIRED, observed REPAIRED — sectional-curvature terminology
+PASS: I-M9-02: evidence path exists — .ultramath/smxz023i9/m1/REPORT.md
+PASS: I-M9-02: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out
+PASS: I-01: expected REPAIRED, observed REPAIRED — irreducible d-dimensional clock/shift special case
+PASS: I-01: evidence path exists — .ultramath/smxz023i9/m11/REPORT.md
+PASS: I-01: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m11/check_results.json
+PASS: I-02/M2-I2: expected REPAIRED, observed REPAIRED — historical sole-cause interpretation withdrawn
+PASS: I-02/M2-I2: evidence path exists — .ultramath/smxz023i9/m15/checks.out
+PASS: I-02/M2-I2: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m15/checks.out
+PASS: I-04/I-M10-01: expected REPAIRED, observed REPAIRED — compatible/transported logarithm branch
+PASS: I-04/I-M10-01: evidence path exists — .ultramath/smxz023i9/m2/REPORT.md
+PASS: I-04/I-M10-01: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m2/checks.out
+PASS: I-07: expected REPAIRED, observed REPAIRED — wall-bearing subset among twenty seeds
+PASS: I-07: evidence path exists — .ultramath/smxz023i9/m1/REPORT.md
+PASS: I-07: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m1/checks.out
+PASS: I5: expected REPAIRED, observed REPAIRED — dated governing versions, not stale current labels
+PASS: I5: evidence path exists — .ultramath/smxz023i9/m8/REPORT.md
+PASS: I5: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out
+PASS: I6: expected REPAIRED, observed REPAIRED — October carry-forward distinguished from December checks
+PASS: I6: evidence path exists — .ultramath/smxz023i9/m8/REPORT.md
+PASS: I6: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out
+PASS: I7: expected REPAIRED, observed REPAIRED — primary identification with section/version or narrowed attribution
+PASS: I7: evidence path exists — .ultramath/smxz023i9/m6/REPORT.md
+PASS: I7: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m6/checks.out
+PASS: I10: expected REPAIRED, observed REPAIRED — continuous bibliography and genuine callouts for every entry; historical D3 mapping masked
+PASS: I10: evidence path exists — .ultramath/smxz023i9/m6/REPORT.md
+PASS: I10: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m6/checks.out
+PASS: M6-01/N1: expected REPAIRED, observed REPAIRED — self-contained draw/probe protocol and retained zero-family counterexample
+PASS: M6-01/N1: evidence path exists — .ultramath/smxz023i9/m9/REPORT.md
+PASS: M6-01/N1: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m9_checks.out
+PASS: M6-01/N1: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m10/validation.out
+PASS: M2-I1: expected REPAIRED, observed REPAIRED — both operating points and relative zero threshold
+PASS: M2-I1: evidence path exists — .ultramath/smxz023i9/m12/REPORT.md
+PASS: M2-I1: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m12_checks.out
+PASS: N2: expected REPAIRED, observed REPAIRED — self-contained protocol or precise illustrative-output scope
+PASS: N2: evidence path exists — .ultramath/smxz023i9/m12/REPORT.md
+PASS: N2: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m12_checks.out
+PASS: N3: expected REPAIRED, observed REPAIRED — both method-specific spreads and substantive gate disclosed
+PASS: N3: evidence path exists — .ultramath/smxz023i9/m10/REPORT.md
+PASS: N3: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m10/checks.out
+PASS: N3: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m10/validation.out
+PASS: I-06: expected REPAIRED, observed REPAIRED — scalar soft-eigenvalue scope, not matrix-entry claim
+PASS: I-06: evidence path exists — .ultramath/smxz023i9/m15/checks.out
+PASS: I-06: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m15/checks.out
+PASS: I-M10-02: expected REPAIRED, observed REPAIRED — invertibility imported explicitly where K^{-1} is used
+PASS: I-M10-02: evidence path exists — .ultramath/smxz023i9/m2/REPORT.md
+PASS: I-M10-02: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m2/checks.out
+PASS: I8: expected REPAIRED, observed REPAIRED — dated October chains/records/files reconciled with December latest-record count
+PASS: I8: evidence path exists — .ultramath/smxz023i9/m8/evidence/reconciliation.json
+PASS: I8: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out
+PASS: I9: expected REPAIRED, observed REPAIRED — private corpus explicitly distinguished from nine-entry supplement with omissions
+PASS: I9: evidence path exists — .ultramath/smxz023i9/m8/REPORT.md
+PASS: I9: evidence path exists — .ultramath/smxz023i9/m7/.scratch/rerun_m8_checks.out
+PASS: claims inventory has R1–R37 and C29
+PASS: Lean table retains all 38 result rows
+PASS: frozen baseline ledger remains 3 major + 21 minor — rows=24
+PASS: four suspected baseline rows retained — rows=4
+PASS: every open/suspected manifest key has one ledger row — []
+PASS: ledger outcome matches manifest for M12-01 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for M1 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for L-01 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-M9-01 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-M9-02 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-01 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-02/M2-I2 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-04/I-M10-01 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-07 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I5 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I6 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I7 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I10 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for M6-01/N1 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for M2-I1 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for N2 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for N3 — **repaired 22 Dec (open-parts)**
+PASS: ledger outcome matches manifest for I-06 — **Resolved 22 Dec (open-parts).** scalar nonnegative finite-order zeros are even; arbitrary entries need not be. PSD $\Sigma=[[t^2,t^3],[t^3,2t^4]]$ gives off-diagonal order 3 and eigenvalue orders 2,4.
+PASS: ledger outcome matches manifest for I-M10-02 — **Resolved 22 Dec (open-parts).** Proposition 30 explicitly imports Theorem 26 invertibility only for the fixed-source response; singular selected-record controls remain valid.
+PASS: ledger outcome matches manifest for I8 — **Resolved 22 Dec (open-parts).** October has 29 chains/60 records/119 files; December has 43 latest records = 29+14, with 8 changed and 21 unchanged latest records.
+PASS: ledger outcome matches manifest for I9 — **Resolved 22 Dec (open-parts).** private corpus and nine-entry ZIP are distinct; exact members/omissions are printed and no missing private manifest is claimed.
+PASS: issues.md machine-readable closeout counts match row outcomes — expected=(17, 0, 4, 0) observed=('17', '0', '4', '0')
+PASS: REPORT.md closeout counts match issues.md — expected=(17, 0, 4, 0) observed=('17', '0', '4', '0')
+PASS: stale unqualified 17-remaining closeout sentence removed or historically qualified
+PASS: R-FMT-01: no actual newline splits the R4 inequality/table row
+PASS: N4 remains a reproducibility limitation, not a falsehood verdict
+PASS: N4 Appendix D evidence boundary retained: independent implementations of the protocols printed in D3
+PASS: N4 Appendix D evidence boundary retained: implementation-sensitive
+PASS: N4 Appendix D evidence boundary retained: roughly-120-point extended search is not fully specified
+PASS: N4 Appendix D evidence boundary retained: met neither by its printed floor nor by the fresh floor
+PASS: N4 Appendix D evidence boundary retained: suppression gate $>10^5$ is reproduced
+PASS: N4 external-neutrino boundary retained: not fresh general-relativistic trajectories
+PASS: N4 external-neutrino boundary retained: 0.87$ maximum and the underlying trajectory, rate-law, and collapse si
+PASS: N4 external-neutrino boundary retained: no fresh build of [28] is claimed
+PASS: N4 independent evidence exists: Appendix D independent reproduction — .ultramath/smxz023i9/m7/.scratch/rerun_m14/checks.out
+PASS: N4 REPORT records Appendix D independent reproduction: 238/248
+PASS: N4 REPORT records Appendix D independent reproduction: 149/149
+PASS: N4 REPORT records Appendix D independent reproduction: 23/23
+PASS: N4 REPORT records Appendix D independent reproduction: 0.999877989
+PASS: N4 independent evidence exists: external-neutrino printed-input arithmetic — .ultramath/smxz023i9/m7/.scratch/rerun_m16_checks.out
+PASS: N4 REPORT records external-neutrino printed-input arithmetic: 71/71
+PASS: N4 REPORT records external-neutrino printed-input arithmetic: 28/28
+PASS: N4 REPORT records external-neutrino printed-input arithmetic: 1.1102107016965947
+PASS: N4 remaining blocker explicitly recorded: roughly-120-point extended rotation search
+PASS: N4 remaining blocker explicitly recorded: raw GR trajectories/restart arrays
+PASS: N4 remaining blocker explicitly recorded: 0.87
+PASS: N4 remaining blocker explicitly recorded: 87-theorem
+PASS: report retains 152/153 and both FD spread values
+PASS: no inflated 153/153 numerical claim
+PASS: separate 87-theorem repository is not claimed built
+PASS: historical 32/32 axiom records are standard-only
+PASS: formal manifest has at least existing R8/R9/R21
+PASS: R4: formal module and independent audit exist
+PASS: R4: no sorry/native_decide/custom axiom token in formal source
+PASS: R4: independent Lean 4.35.0 gate reports PASS without failures
+PASS: R4: manifested declarations have standard-only independent axiom reports
+PASS: R4: audited source hash matches formal module
+PASS: R4: targeted independent leanchecker passed
+PASS: R37: formal module and independent audit exist
+PASS: R37: no sorry/native_decide/custom axiom token in formal source
+PASS: R37: additional formal module passes forbidden-token scan — .ultramath/smxz023i9/m5/R37Sharp.lean
+PASS: R37: independent Lean 4.35.0 gate reports PASS without failures
+PASS: R37: manifested declarations have standard-only independent axiom reports
+PASS: R37: audited source hash matches formal module
+PASS: R37: audited source hash matches additional module — .ultramath/smxz023i9/m5/R37Sharp.lean
+PASS: R37: targeted independent leanchecker passed
+PASS: R13 partial-package evidence exists
+PASS: R13 partial independent driver passes
+PASS: R13 partial 41-declaration standard-only axiom audit
+PASS: R13 partial module passes source scan: R13Rank.lean
+PASS: R13 partial fresh olean exists: R13Rank.lean
+PASS: R13 partial module passes source scan: R13Contour.lean
+PASS: R13 partial fresh olean exists: R13Contour.lean
+PASS: R13 partial module passes source scan: R13FiniteContour.lean
+PASS: R13 partial fresh olean exists: R13FiniteContour.lean
+PASS: R13 partial module passes source scan: R13Count.lean
+PASS: R13 partial fresh olean exists: R13Count.lean
+PASS: R13 partial module passes source scan: R13Derivative.lean
+PASS: R13 partial fresh olean exists: R13Derivative.lean
+PASS: R13 partial module passes source scan: R13ScopeControls.lean
+PASS: R13 partial fresh olean exists: R13ScopeControls.lean
+PASS: REPORT records R13's 41 components without full-theorem promotion
+PASS: R13 blocker retained in REPORT: closed-contour Cauchy idempotence
+PASS: R13 blocker retained in REPORT: full C^r/analytic inheritance
+PASS: R13 blocker retained in REPORT: finite full-trace equivalence
+PASS: R13 blocker retained in REPORT: infinite-dimensional selected-trace continuation
+PASS: REPORT §5 credits exactly manifested statement-level proof R21
+PASS: REPORT §5 credits exactly manifested statement-level proof R37
+PASS: REPORT §5 credits exactly manifested statement-level proof R4
+PASS: REPORT §5 credits exactly manifested statement-level proof R8
+PASS: REPORT §5 credits exactly manifested statement-level proof R9
+PASS: no unmanifested statement-level promotion of R13
+PASS: no unmanifested statement-level promotion of R22
+COMMAND: /opt/math/bin/python3 /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/build_edition8.py /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.scratch/e8/e7_figs.md /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.scratch/final-e8/closeout/generated.md
+wrote /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/.scratch/final-e8/closeout/generated.md 167000 chars
+EXIT: 0
+PASS: generator output is byte-identical to delivered e8.md
+ARTIFACT e8.md bytes=167341 sha256=922f016185decca9b02f8573d065bd7c0918a36ea36486128c5d5809ac685b5f
+PASS: REPORT contains current computed hash: e8.md
+ARTIFACT build_edition8.py bytes=80753 sha256=a83f4806ccdb04821e2572979866446e3183e68d7d5b1471038c55306c10f0a8
+PASS: REPORT contains current computed hash: build_edition8.py
+ARTIFACT Gravity_Paper_Edition_8.html bytes=636941 sha256=14f193bfe877cabe51a09bcebdefe371e5f6098f0acb44ae0a5348707075b4b0
+PASS: REPORT contains current computed hash: Gravity_Paper_Edition_8.html
+PASS: handover contains current computed hash: Gravity_Paper_Edition_8.html
+ARTIFACT Gravity_Paper_Edition_8.pdf bytes=779339 sha256=7f55969a130af11b4ca54966353aaee7c7d766f2c59acf3f3dc81e0264ec01da
+PASS: REPORT contains current computed hash: Gravity_Paper_Edition_8.pdf
+PASS: handover contains current computed hash: Gravity_Paper_Edition_8.pdf
+ARTIFACT e8_pdf.txt bytes=181065 sha256=ad7f71db7718f739cd7c9a89cfe0ac4a818bc77e35e51c48b06f8520962bde94
+PASS: REPORT contains current computed hash: e8_pdf.txt
+ARTIFACT Gravity_Paper_Edition_8_source.zip bytes=301808 sha256=33794c7150afd7df9a9fbc71cfdc78822899edfaab7c8dcc9700877ba9cf5c44
+PASS: REPORT contains current computed hash: Gravity_Paper_Edition_8_source.zip
+PASS: handover contains current computed hash: Gravity_Paper_Edition_8_source.zip
+COMMAND: pandoc e8.md -s --toc --mathml -o candidate.html
+[WARNING] Deprecated: --mathml. Use --math-method=mathml instead.
+EXIT: 0
+PASS: HTML rebuild is byte-identical
+PASS: HTML IDs unique and all internal anchors resolve — links=45 missing=[]
+COMMAND: pandoc e8.md --toc -V geometry:margin=1in -o candidate.pdf
+EXIT: 0
+PASS: PDF rebuild exits zero
+COMMAND: pdftotext -layout candidate.pdf candidate_pdf.txt
+EXIT: 0
+PASS: PDF rebuild text is byte-identical
+COMMAND: pdfinfo /workspace/nucleus/work/projects/p-c1e505a297654d9388d6156053fc0ec1/repo/results/edition8/Gravity_Paper_Edition_8.pdf
+Title:           The Ledger Outlives the Metric
+Subject:         
+Keywords:        
+Author:          Jeromie Beasley
+Creator:         LaTeX via pandoc
+Producer:        pdfTeX-1.40.28
+CreationDate:    Tue Dec 22 23:55:56 2026 UTC
+ModDate:         Tue Dec 22 23:55:56 2026 UTC
+Custom Metadata: yes
+Metadata Stream: no
+Tagged:          no
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           43
+Encrypted:       no
+Page size:       612 x 792 pts (letter)
+Page rot:        0
+File size:       779339 bytes
+Optimized:       no
+PDF version:     1.7
+EXIT: 0
+PASS: description/change-log page counts match PDF — 43
+PASS: source ZIP CRC
+PASS: nine source ZIP members match live namesakes — []
+SUMMARY: 191/191 checks passed

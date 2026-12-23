@@ -1,0 +1,48 @@
+PASS frozen-sha256 single-paper-expanded.md | a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS frozen-sha256 single-paper.md | 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS frozen-sha256 e8.md | b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS Part-II-expanded-equals-simplified | utf8-bytes=46234; sha256=2344a717fee26ce67d2d7f125ad294bf919f3f0464ddfe0b4bb377f23b92bb0f
+PASS Part-II-line-offset | expanded=1084; simplified=597; offset=487
+PASS Part-II-declaration-inventory | count=39; labels=R.1--R.38 plus R.26A
+PASS R.5-reciprocity-counterexample-data | M1=1; M2=I
+PASS R.7-complex-rank-one-and-real-determinant | Q=[[1, I], [I, -1]]; g=[[1, 0], [0, -1]]
+PASS NEGATIVE-CONTROL unqualified-det-g-zero | R.9 has det(g)=-1, so the stronger identity det(g)=0 is false
+PASS R.6-polynomial-determinant
+PASS R.8-common-phase
+PASS R.10-proxy-criterion-exhaustive | cases=625; mismatches=0; tolerance=1e-12
+PASS R.11-zero-curvature-qualification | Omega=0 gives L=D at g=0; the same g with Omega=1 is in D but not L
+PASS R.12-reciprocal-radicale | eta=Omega=0 passes; eta=1,Omega=0 fails
+PASS R.15-chart-idempotent-rank-trace
+PASS R.16-parametric-derivatives
+PASS R.17-moving-wall-form | g(0,y)=[[1/(y**6 - 2*y**3 + 1), 0], [0, -2*y/(y**6 - 2*y**3 + 1)]]
+PASS R.17-nonzero-null-tangent
+PASS R.18-separated-spectrum-resolvent
+PASS R.21-finite-step-overlap
+PASS R.21-exact-positive-finite-step | sample=25000/7980973=0.003132450141104349
+PASS R.21-curvature-and-proxy | omega=(1 - 2*y)/(y**6 - 2*y**3 + 1); detQhat=-(2*y + 1)**2/(4*(y - 1)**4*(y**2 + y + 1)**4)
+PASS R.19-outside-pole-series-point | theta=0,b=5: actual=-I/5; printed-series=-I/5
+PASS NEGATIVE-CONTROL wrong-outside-pole-denominator | using s+r*exp(i theta) instead gives I/7, not -I/5
+PASS R.20-and-E8-T16-direct-contours | cases=10 (r=0.5 zero-citation, r=0.4 E8); nodes=256; maxP=6.661e-16; maxN=2.222e-16; maxZ=3.331e-16; tol=2e-11
+PASS NEGATIVE-CONTROL L-05-R31-empty-selection-strict-positivity | K=diag(2,5), C=|z-1|=1/4, J=empty; P_C=Z_C=0; empty sum=0, not >0; max contour error=3.277e-17; add J nonempty
+PASS R.24-inverse-resolvent-contour | nonnormal selected Jordan cluster; max-error=2.223e-16; tol=2e-11
+PASS R.25-general-selected-first-response | exact=0.375-3.085741026847417e-19j; complex-step=0.374999999857295; abs-error=1.427e-10; tol=2e-08
+PASS R.34-general-selected-Hessian-projector-term | formula=0.1430555555555555+1.062827211358247e-17j; complex-step=0.1430555554888814; abs-error=6.667e-11; tol=2e-08
+PASS R.26-Jordan-full-determinant-check | derivative=15/4; Tr(K^-1 B)=15/4
+PASS R.26A-transported-log-and-response-scale | alpha=2.75; P/Z/response errors=2.221e-16,2.222e-16,1.152e-08
+PASS R.27-Hermitian-resolution-test
+PASS R.29-complex-polarization-tomography | A=[[1/4, -I/4], [I/4, 1/4]]; q(selected)=1/2; q(silent)=0
+PASS R.32-general-oblique-family
+PASS R.33-negative-response-and-root | q=-1; selected-root-derivative=-2; char=X**2 - 2*X*t - 7*X - 2*t + 10
+PASS R.30-R.31-orthogonal-positive-spectrum-stress-control | P=I, spectrum={2,2}; orthonormal responses=-1/2,3/2; sum=1
+PASS R.35-opposite-second-response-signs | selected=(-1 + sqrt(5))/50; full=-1/25
+PASS R.36-energy-and-conditional-force-sign
+PASS R.37-Gaussian-normalization-independent-integral | integral=sqrt(pi)*exp(9/4)*erfc(3/2)/2 + sqrt(pi)*(2 - erfc(3/2))*exp(9/4)/2
+PASS R.38-Duhamel-memory-and-coupling-weight | hidden-residual=0; retained-residual=0; q=9; Frobenius^2=18
+PASS R.38-zero-time-does-not-determine-kernel | same B and K(0), D=0 versus D=1 give different K(1)
+PASS E8-single-partner-determinant
+PASS E8-moving-wall-form
+PASS E8-finite-overlap
+PASS E8-source-derivative
+PASS E8-selected-second-response
+PASS E8-force-separation
+SUMMARY {"failed": 0, "moving_contour_cases": 10, "negative_controls": 3, "part2_sha256": "2344a717fee26ce67d2d7f125ad294bf919f3f0464ddfe0b4bb377f23b92bb0f", "passed": 47, "tolerances": {"hessian_complex_step": 2e-08, "moving_contour": 2e-11, "proxy_exhaustion": 1e-12, "source_complex_step": 2e-08, "source_contour": 2e-11}}

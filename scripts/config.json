@@ -7,12 +7,26 @@
     {
       "module": "GravityOverlap",
       "path": "GravityOverlap.lean"
+    },
+    {
+      "module": "GravityRoundTrip",
+      "path": "GravityRoundTrip.lean"
+    },
+    {
+      "module": "R37",
+      "path": "R37.lean"
+    },
+    {
+      "module": "R37Sharp",
+      "path": "R37Sharp.lean"
     }
   ],
-  "expected_theorems": 30,
+  "expected_theorems": 38,
   "expected_false_controls": 4,
   "root_imports": [
     "Gravity",
-    "GravityOverlap"
+    "GravityOverlap",
+    "GravityRoundTrip",
+    "R37Sharp"
   ]
 }

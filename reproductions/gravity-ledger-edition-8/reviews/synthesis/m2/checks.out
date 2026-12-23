@@ -1,0 +1,38 @@
+PASS: frozen identity single-paper-expanded.md: a81a9b01b9cacb93a4508702534ec412bcafb20157f5bbc2be4e792f09c98256
+PASS: frozen identity single-paper-expanded.pdf: 8e83e9bc86ce15fe761169eb3cac1e03e4f702c4da8104b63ae48faae27c5908
+PASS: frozen identity single-paper.md: 8e9ba54a30bd68cd1b2b425cff876fa5406e6732473e635449819cfad6d172ef
+PASS: frozen identity single-paper.pdf: fac077a1b017d285e493c7e7610fba37158ec67d62a61a8cd8806549dcf64c50
+PASS: frozen identity build_single_paper.py: 99cd2f233099a4da3e08d7bd31cc4a249d386ade5eae346232a720628bf53eb9
+PASS: E8 identity: b210886eb263150458b21c58a41f167e525b335057f0429a5f98973f33fe229c
+PASS: 103-way page-count agreement: pdfinfo/bbox/layout/plain/raster=103/103/103/103/103
+PASS: all frozen pages rendered: 103 PNG rasters at 120 dpi; six contact sheets
+PASS: no blank or text-empty pages: blank=[], empty_text=[]
+PASS: no raster page-edge ink: edge=[], within_5pt=[]
+PASS: no extraction replacement/NUL: replacement=[], NUL=[]
+PASS: font embedding/subsetting/Unicode: 11 fonts, all emb/sub/uni=yes; PDF is untagged
+PASS: no raster-image substitutions: pdfimages lists zero images; pages are vector text/math
+PASS: supplied text dump is current: d4709c6a351783299a8f340f0a25582fa7c8c5acb3ba8584def233bb91a096b7
+PASS: exact original overfull inventory: [(19, 554.99473, 'Do not promote the historical restricted ansatz triples, fixed-probe threshold 𝜅 ∗ = 0.6271277514757786,'), (103, 591.34873, 'S8-verify-all.sh; its ledger and expected-output hashes are in S8-verification-checklist-simplify.md.')]
+DEFECT: expanded p19 Gap 4 right overflow: source expanded:638 / D1:624; xMax=554.99473 pt, 14.99473 pt beyond nominal x=540
+DEFECT: expanded p103 + simplified p91 Appendix B overflow: generator:326; xMax=591.34873 pt, 51.34873 pt beyond nominal x=540; original right ink margin=21.6 pt at 300 dpi
+PASS: simplified targeted Appendix confirmation: physical simplified page 91, xMax=591.34873
+PASS: headings/outlines/TOC navigation: 119 headings=119 outlines=119 valid TOC links; 446 named destinations
+PASS: footer numbering and clearance: 103/103 matching footers; minimum body-footer gap=13.49990 pt on p68
+PASS: prose coverage controls complete: 1165/1199 automatic; 33 table-derived extraction-order flags + Example 8.16 resolved on rendered pages; four tables/43 rows present
+XFAIL: naive whole-document ordered-token control: fails at Definition 0.3 because hatted-math extraction reorders prose; retained in audit/text-coverage-run.out, not treated as content loss
+XFAIL: earlier prose-fragment preprocessors: 86-token and 47-plain/layout flags retained; final layout+compact control isolates 34 manually resolved flags
+XFAIL: Ghostscript structural pass: all attempts exit 1 with Permission denied/undefinedfilename; Poppler and mutool clean succeed; no Ghostscript validation claimed
+PASS: mutool clean structural rewrite: exit 0, no diagnostics; rewritten copy retained
+PASS: 10pt build geometry rejection: 90 pp versus frozen 103; not used for patch validation
+PASS: 11pt original rebuild exactness: 103 pp; all 5846 positioned lines and all 103 120-dpi PNG hashes identical
+PASS: candidate source patch applies: two-file patch, sha256=58197bb0363981961b9bedd2a7b076fdbc5c2ce80964ae32a2b4a1c1f1202ca9
+PASS: candidate generator reproduction: local mirror generator outputs match variant-D Markdown byte-for-byte
+PASS: candidate collateral layout scope: expanded only pp19/103; simplified only p91; all other positioned lines identical
+PASS: candidate expanded pagination and margins: 103 pp; no line >545 pt; max xMax=542.138574 pt
+PASS: candidate simplified pagination and margins: 91 pp; no line >545 pt; max xMax=542.138574 pt
+PASS: candidate raster expanded-page-019: 300 dpi right ink margin=70.79999999999995 pt; edge ink=0
+PASS: candidate raster expanded-page-103: 300 dpi right ink margin=70.79999999999995 pt; edge ink=0
+PASS: candidate raster simplified-page-091: 300 dpi right ink margin=70.79999999999995 pt; edge ink=0
+XFAIL: rejected patch variants: variant 1 persists/worsens (553.77673/593.86873 pt); variants A/C reach 612.807325/615.327325 pt and are rejected; records retained
+SUMMARY: 36 expected outcomes verified, 0 unexpected failures; 2 original defect locations (one shared across versions), candidate source patch validated only locally and NOT applied.
+LIMITS: mathematical correctness, complete simplified-page review, human accessibility/tagging review, and Ghostscript validation are outside or incomplete in this direction. Math extraction order is not mathematical semantics.

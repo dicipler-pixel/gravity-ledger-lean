@@ -1,0 +1,6 @@
+PASS speed/norm/equality: 211 conditioned random instances; max ratio 0.512073507552; relative residuals 1.222e-14, 9.473e-15
+PASS one-mode numerator: 4*J**2 = 4*J^2
+PASS diagonal relative entropy: f1(0)=0, f2(0)=1/49000, quadratic coefficient=1/98000
+PASS nonnegativity sanity check: 50 generic noncommuting full-rank pairs
+PASS exact saturating trajectory: m=1,2,3 and sigma=+-1
+These numerical/symbolic checks supplement, and do not replace, the proofs in proof.md.

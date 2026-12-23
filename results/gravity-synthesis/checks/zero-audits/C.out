@@ -1,0 +1,10 @@
+PASS offset norm/generator: |norm2(T)-2S|=1.535e-12; slack=8.827e+03
+PASS one-mode defect/equality: |defect-formula|=1.110e-16
+PASS saturation trajectory: |dot(tau)^2-4gS|=1.421e-14
+PASS entropy derivatives: different-reference coefficient and same-reference f''(0) exact
+PASS cut identities/orientation: E_B=1.480234
+PASS link sum: |lhs-rhs|=0.000e+00
+PASS population saturation: |lhs-rhs|=0.000e+00
+PASS operator-rate counterexample: E_B=0, dot(A)=-1, so proposed 1<=0 fails
+PASS negative-rate counterexample closed form
+ALL DETERMINISTIC CHECKS PASSED

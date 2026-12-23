@@ -1,0 +1,136 @@
+{
+  "axioms": {
+    "GravityReview.frobeniusSq_kept_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.frobeniusSq_rankOne_right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.frobeniusSq_twoH_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.hasDerivAt_keptPopulation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.hasDerivAt_norm_sq_of_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.hasDerivAt_twoV": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.hasDerivAt_twoV_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.hasDerivWithinAt_keptPopulation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.hasDerivWithinAt_norm_sq_of_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.kept_population_speed_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.kept_population_speed_limit_forward": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.kept_population_speed_limit_forward_frobenius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.kept_population_speed_limit_frobenius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.kept_speed_sq_le_of_norm_le_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.norm_sq_le_one_of_forward_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.norm_sq_le_one_of_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.selfAdjoint_twoH": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.twoLevel_forward_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.twoLevel_speed_limit_saturated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GravityReview.twoVp_eq_ode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "commands": [
+    {
+      "argv": [
+        "leanchecker",
+        "R37"
+      ],
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "leanchecker",
+        "R37Sharp"
+      ],
+      "returncode": 0
+    }
+  ],
+  "failures": [],
+  "integrated_verify": "OK: 38 theorems, standard-only axioms, 4 false controls rejected",
+  "lean_version": "Lean 4.35.0",
+  "source_sha256": {
+    "R37.lean": "b54b8f97ddc158a6e4167dae33d3ae1daa174d9263e521fa9acc10040444bb2e",
+    "R37Sharp.lean": "74e76776e771afccd6530905b3d3fc4e1cda69e6c776450b24b54bcab672f258"
+  },
+  "verdict": "PASS",
+  "followup_2026-12-23": {
+    "reason": "Branch-sensitive conversion repair for the pinned Lean build; theorem statements unchanged",
+    "build": "lake env lean -j1 -o .lake/build/lib/lean/R37Sharp.olean R37Sharp.lean: exit 0; two unused-rfl linter warnings",
+    "verify": "python3 scripts/verify.py: 38 theorems, standard-only axioms, four false controls rejected",
+    "r37_audit": "lake env lean R37Audit.lean: exit 0; 20 axiom inventories",
+    "leanchecker": "R37Sharp: exit 0",
+    "local_lean": "4.35.0; pinned 4.33.0 CI is a separate required check"
+  }
+}
